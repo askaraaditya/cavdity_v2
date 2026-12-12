@@ -1,0 +1,36 @@
+[crimson] web scans 69s, grids ['gate', 'off', 'win'], 6 rounds on 3 pages
+[crimson] r00 cta      {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 0 [] | win: 0 []
+[crimson] r00 (outside the roles: [])  [193s]
+[crimson] r01 cta      {"s": 0.99, "sp": 1.1}                               gate: 1 [416] | off: 1 [1108] | win: 0 []
+[crimson] r01 (outside the roles: [644])  [193s]
+[crimson]       outside key: h1.font-display.mt-2 "MohamadAdityaSubagja" [644]
+[crimson]       outside key: p.font-accent.text-4xl "Hello, I'm" [644]
+[crimson]       outside key: p.font-display.mt-5 "Software Engineer & Visual Designer" [644]
+[crimson]       outside key: p.sm:text-lg.[overflow-wrap:anywhere] "I build fast, accessible products an" [644]
+[crimson] r02 cta      {"s": 0.995, "sp": 1.1}                              gate: 1 [416] | off: 1 [1108] | win: 0 []
+[crimson] r02 (outside the roles: [644])  [193s]
+[crimson]       outside key: h1.font-display.mt-2 "MohamadAdityaSubagja" [644]
+[crimson]       outside key: p.font-accent.text-4xl "Hello, I'm" [644]
+[crimson]       outside key: p.font-display.mt-5 "Software Engineer & Visual Designer" [644]
+[crimson]       outside key: p.sm:text-lg.[overflow-wrap:anywhere] "I build fast, accessible products an" [644]
+[crimson] r03 cta      {"s": 1.005, "sp": 1.1}                              gate: 0 [] | off: 0 [] | win: 0 []
+[crimson] r03 (outside the roles: [])  [319s]
+[crimson] r04 cta      {"s": 1.01, "sp": 1.1}                               gate: 1 [1112] | off: 0 [] | win: 0 []
+[crimson] r04 (outside the roles: [644, 720])  [319s]
+[crimson]       outside key: h1.font-display.mt-2 "MohamadAdityaSubagja" [644]
+[crimson]       outside key: p.font-accent.text-4xl "Hello, I'm" [644]
+[crimson]       outside key: p.font-display.mt-5 "Software Engineer & Visual Designer" [644]
+[crimson]       outside key: p.sm:text-lg.[overflow-wrap:anywhere] "I build fast, accessible products an" [644]
+[crimson]       outside key: span.block "Aditya" [720]
+[crimson]       outside key: span.block "Mohamad" [720]
+[crimson] r05 cta      {"s": 1.0, "sp": 1.05}                               gate: 1 [416] | off: 1 [1108] | win: 0 []
+[crimson] r05 (outside the roles: [644])  [319s]
+[crimson]       outside key: h1.font-display.mt-2 "MohamadAdityaSubagja" [644]
+[crimson]       outside key: p.font-accent.text-4xl "Hello, I'm" [644]
+[crimson]       outside key: p.font-display.mt-5 "Software Engineer & Visual Designer" [644]
+[crimson]       outside key: p.sm:text-lg.[overflow-wrap:anywhere] "I build fast, accessible products an" [644]
+== best per role (fewest widths on the first grid)
+[crimson] best cta      {"s": 1.0, "sp": 1.1}: gate 0 | off 0 | win 0
+[crimson] best cta      {"s": 1.005, "sp": 1.1}: gate 0 | off 0 | win 0
+[crimson] best cta      {"s": 1.0, "sp": 1.05}: gate 1 | off 1 | win 0
+[crimson] best cta      {"s": 0.995, "sp": 1.1}: gate 1 | off 1 | win 0

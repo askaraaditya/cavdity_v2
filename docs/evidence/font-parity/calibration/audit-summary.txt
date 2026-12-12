@@ -1,0 +1,85 @@
+pairs 97 widths 89 templates 14
+
+## family
+  30  Inter Variable
+  25  Plus Jakarta Sans Variable
+  18  Instrument Sans Variable
+   6  Bricolage Grotesque Variable
+   4  Archivo Variable
+   4  Inter Tight Variable
+   4  DM Sans Variable
+   3  Instrument Serif
+   3  Albert Sans Variable
+
+## family+weight
+  25  ('Plus Jakarta Sans Variable', '800')
+  18  ('Instrument Sans Variable', '400')
+  12  ('Inter Variable', '400')
+   7  ('Inter Variable', '500')
+   6  ('Bricolage Grotesque Variable', '700')
+   6  ('Inter Variable', '600')
+   4  ('Archivo Variable', '800')
+   4  ('Inter Variable', '700')
+   4  ('Inter Tight Variable', '600')
+   4  ('DM Sans Variable', '700')
+   3  ('Instrument Serif', '400')
+   2  ('Albert Sans Variable', '700')
+   1  ('Inter Variable', '800')
+   1  ('Albert Sans Variable', '300')
+
+## size
+  23  16px
+  20  14px
+   5  12px
+   4  30px
+   3  18px
+   3  48px
+   3  40px
+   3  36px
+   2  44px
+   2  20px
+   1  60px
+   1  39.2px
+   1  76px
+   1  63.984px
+   1  64.48px
+   1  64.976px
+   1  65.472px
+   1  65.968px
+   1  66.464px
+   1  66.96px
+   1  67.456px
+   1  67.952px
+   1  68.448px
+   1  68.944px
+   1  69.44px
+   1  69.936px
+   1  70.432px
+   1  70.928px
+   1  71.424px
+   1  71.92px
+   1  72.416px
+   1  72.912px
+   1  73.408px
+   1  73.904px
+   1  132px
+   1  19.8px
+   1  36.288px
+   1  41.664px
+   1  45.76px
+
+## transform / tracking
+  44  none/tracked
+  41  none/untracked
+  12  uppercase/tracked
+
+## kind
+  82  text, one line
+  15  items+gaps
+
+## wrap vs sub-line
+  71  line wrap
+  26  sub-line
+
+natural width ratio web/fallback: min 0.9551 median 0.9949 max 1.5840
+ratio>1 (web wider): 20 ratio<1: 72

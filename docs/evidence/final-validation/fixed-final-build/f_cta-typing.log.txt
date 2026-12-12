@@ -1,0 +1,41 @@
+
+Running 34 tests using 1 worker
+
+[1/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › canopy light
+[2/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › canopy dark
+[3/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › sendapp light
+[4/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › sendapp dark
+[5/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › pipe light
+[6/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › pipe dark
+[7/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › sketch light
+[8/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › sketch dark
+[9/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › cape light
+[10/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › cape dark
+[11/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voltage light
+[12/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voltage dark
+[13/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › atelier light
+[14/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › atelier dark
+[15/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › cobalt light
+[16/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › cobalt dark
+[17/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › crimson light
+[18/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › crimson dark
+[19/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › folio light
+[20/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › folio dark
+[21/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › ember light
+[22/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › ember dark
+[23/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › showcase light
+[24/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › showcase dark
+[25/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › arcade light
+[26/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › arcade dark
+[27/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › lineup light
+[28/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › lineup dark
+[29/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › glacier light
+[30/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › glacier dark
+[31/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › meadow light
+[32/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › meadow dark
+[33/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voyage light
+[34/34] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voyage dark
+  Slow test file: [chromium] › tests/quality/cta-typing.spec.ts (20.3m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  34 passed (20.4m)
+exit=0 seconds=1222

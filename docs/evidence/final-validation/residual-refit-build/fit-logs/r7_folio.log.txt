@@ -1,0 +1,10 @@
+[folio] web scans 37s, grids ['gate', 'off', 'win'], 1 rounds on 1 pages
+[folio] r00 role     {"s": 0.9697450742366234, "sp": 1.0}                 gate: 0 [] | off: 0 [] | win: 0 []
+[folio] r00 (outside the roles: [768, 772])  [75s]
+[folio]       outside key: h1.font-display.text-[clamp(2rem,5.5vw,5rem)] "MohamadAdityaSubagja" [768]
+[folio]       outside key: h1.font-display.text-[clamp(2rem,5.5vw,5rem)] "MohamadAdityaSubagja" [772]
+[folio]       outside key: span.block "Aditya" [768]
+[folio]       outside key: span.block "Mohamad" [768]
+[folio]       outside key: span.block "Subagja" [768]
+== best per role (fewest widths on the first grid)
+[folio] best role     {"s": 0.9697450742366234, "sp": 1.0}: gate 0 | off 0 | win 0

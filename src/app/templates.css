@@ -1,0 +1,863 @@
+/* ==========================================================================
+   WEBSITE TEMPLATES
+
+   A template is a complete website design: its own palette, fonts, card and
+   button shape, hero and footer, carried through every section so the page
+   reads as one system from the first screen to the last. It is selected by
+   [data-template] on <html> (set on the server from the admin's saved look;
+   "classic" sets no attribute, so Theme, Components and Accent stay in charge).
+
+   This file is loaded AFTER globals.css, so a template block (same
+   specificity as a theme block) wins on source order. A template re-declares
+   the complete token set in BOTH modes: the theme's dark rule is more
+   specific than a template's light rule, so a half-defined dark mode would
+   mix two palettes.
+
+   Fonts: the first five templates share one display face (Bricolage Grotesque,
+   tight and heavy, the closest free match to a Coolvetica-style headline) and
+   differ in their accent face. The later ones pick the face their design calls
+   for (Archivo extended caps, Instrument Serif, Barlow Condensed with Anton,
+   Plus Jakarta Sans); the table is in docs/ARCHITECTURE.md. Coolvetica itself
+   is a licensed font and is not bundled; the same file says how to swap it in.
+
+   Contrast is enforced: `npm run check:contrast` replays this file for every
+   template x mode and fails below WCAG AA for each text role and for the
+   band (hero, call to action, footer) colours defined here.
+   ========================================================================== */
+
+/* ---------- Template-only tokens: neutral defaults for every look ---------- */
+:root,
+[data-theme] {
+  --font-accent: var(--font-heading);
+  --font-display-xl: var(--font-heading);
+  --heading-tracking: -0.025em;
+
+  /*
+   * Highlighted word inside a section title. Invisible unless a template styles it.
+   * The text properties are `initial`, not `inherit`: a value left unset makes the
+   * property fall back to the text around it, and `inherit` would instead copy the
+   * live site's template into every [data-theme] scope that sets no template of its
+   * own (the "classic" miniature in the admin showed the live template's dark
+   * highlight colour on a light thumbnail).
+   */
+  --title-hl-bg: transparent;
+  --title-hl-color: initial;
+  --title-hl-border: 0 solid transparent;
+  --title-hl-padding: 0;
+  --title-hl-radius: 0;
+  --title-hl-style: initial;
+  --title-hl-weight: initial;
+  --title-hl-font: initial;
+  --title-hl-transform: initial;
+  --title-hl-size: 1em;
+
+  /* Display face shape: set per template. Wide faces use font-stretch, caps faces use text-transform. */
+  --display-stretch: 100%;
+  --display-transform: none;
+
+  /* "Band": the hero, call to action and footer of the templates that paint them. */
+  --band-bg: var(--color-bg-elevated);
+  --band-bg-end: var(--band-bg);
+  --band-text: var(--color-text);
+  --band-text-muted: var(--color-text-muted);
+  --band-highlight: var(--color-link);
+  --band-border: var(--color-border);
+  --band-surface: var(--color-surface);
+  --band-on-surface: var(--color-text);
+  /* Fill and text of the main button when it sits on a band. Default: the inverse of the band. */
+  --band-cta-bg: var(--band-text);
+  --band-cta-fg: var(--band-bg);
+
+  --frame-gradient: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+
+  --deco-pink: var(--color-primary);
+  --deco-coral: var(--color-accent);
+  --deco-yellow: var(--color-link-2);
+  --deco-ink: var(--color-text);
+}
+
+/* ==========================================================================
+   CANOPY: minimalism and flat design 2.0
+   White space, one green, a highlight pill, rounded product cards.
+   ========================================================================== */
+
+[data-template="canopy"] {
+  --color-bg: #ffffff;
+  --color-bg-elevated: #f7f8f7;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.92);
+  --color-border: rgba(18, 18, 18, 0.1);
+  --color-border-strong: #121212;
+  --color-text: #121212;
+  --color-text-muted: #4b5563;
+  --color-text-subtle: #5f6672;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --color-primary: #0d7359;
+  --color-primary-hover: #0a5e49;
+  --color-accent: #0e7490;
+  --color-on-primary: #ffffff;
+  --color-link: #0d7359;
+  --color-link-2: #0e7490;
+
+  --shadow-xs: 0 1px 2px rgba(18, 18, 18, 0.05);
+  --shadow-sm: 0 2px 6px rgba(18, 18, 18, 0.06);
+  --shadow-md: 0 10px 28px rgba(18, 18, 18, 0.08);
+  --shadow-glass: 0 14px 40px rgba(18, 18, 18, 0.1);
+
+  --font-body: "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Bricolage Grotesque Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, sans-serif;
+  --font-accent: var(--font-heading);
+  --display-weight: 700;
+  --heading-tracking: -0.03em;
+
+  --eyebrow-transform: uppercase;
+  --eyebrow-tracking: 0.12em;
+  --eyebrow-size: 0.8125rem;
+  --eyebrow-weight: 600;
+  --eyebrow-style: normal;
+  --eyebrow-font: var(--font-body);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: transparent;
+  --eyebrow-padding: 0;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: 0;
+
+  --page-bg-content: none;
+  --page-bg-image: none;
+  --page-bg-size: auto;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  --card-bg: var(--color-surface);
+  --card-blur: none;
+  --card-border: 1px solid var(--color-border);
+  --card-shadow: var(--shadow-xs);
+  --card-shadow-hover: var(--shadow-md);
+  --card-hover-shift: 0 -3px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: none;
+  --btn-shadow-hover: var(--shadow-sm);
+  --btn-hover-shift: 0 -1px;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 500;
+  --btn-secondary-bg: var(--color-surface);
+  --btn-secondary-border: 1px solid var(--color-border);
+  --btn-secondary-hover-border: var(--color-border-strong);
+  --btn-secondary-shadow: none;
+
+  --chip-border: 1px solid var(--color-border);
+  --chip-bg: var(--color-bg-elevated);
+
+  --title-hl-bg: var(--color-primary);
+  --title-hl-color: var(--color-on-primary);
+  --title-hl-padding: 0.02em 0.28em;
+  --title-hl-radius: 0.2em;
+
+  --band-bg: #0d7359;
+  --band-bg-end: #0a5e49;
+  --band-text: #ffffff;
+  --band-text-muted: #d5f3ea;
+  --band-highlight: #ffffff;
+  --band-border: rgba(255, 255, 255, 0.22);
+  --band-surface: #ffffff;
+  --band-on-surface: #121212;
+
+  --frame-gradient: linear-gradient(135deg, #0d7359, #0e7490);
+  --deco-pink: #a5f3fc;
+  --deco-coral: #0d7359;
+  --deco-yellow: #0e7490;
+  --deco-ink: #121212;
+
+  color-scheme: light;
+}
+
+[data-template="canopy"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #0a0f0d;
+  --color-bg-elevated: #0f1512;
+  --color-surface: #131b17;
+  --color-surface-glass: rgba(19, 27, 23, 0.85);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-strong: #e5e7eb;
+  --color-text: #f3f5f4;
+  --color-text-muted: #a7b0ab;
+  --color-text-subtle: #8c958f;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --color-primary: #34d399;
+  --color-primary-hover: #6ee7b7;
+  --color-accent: #67e8f9;
+  --color-on-primary: #04211a;
+  --color-link: #34d399;
+  --color-link-2: #67e8f9;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-glass: 0 14px 40px rgba(0, 0, 0, 0.5);
+
+  --band-bg: #0f2a22;
+  --band-bg-end: #0a1d17;
+  --band-text: #f1faf6;
+  --band-text-muted: #b6cfc5;
+  --band-highlight: #6ee7b7;
+  --band-border: rgba(255, 255, 255, 0.14);
+  --band-surface: #131b17;
+  --band-on-surface: #f3f5f4;
+
+  --frame-gradient: linear-gradient(135deg, #34d399, #67e8f9);
+  --deco-pink: #134e4a;
+  --deco-coral: #34d399;
+  --deco-yellow: #67e8f9;
+  --deco-ink: #f3f5f4;
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   SENDAPP: playful neo-brutalism
+   Cream paper, outlined pills, hard offset shadows, plum and coral.
+   ========================================================================== */
+
+[data-template="sendapp"] {
+  --color-bg: #fff9f0;
+  --color-bg-elevated: #fffdf8;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.92);
+  --color-border: rgba(26, 26, 26, 0.2);
+  --color-border-strong: #1a1a1a;
+  --color-text: #1a1a1a;
+  --color-text-muted: #4a4452;
+  --color-text-subtle: #625b6b;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --color-primary: #68309b;
+  --color-primary-hover: #572785;
+  --color-accent: #d63a47;
+  --color-on-primary: #ffffff;
+  --color-link: #68309b;
+  --color-link-2: #b42336;
+
+  --shadow-xs: 2px 2px 0 var(--color-border-strong);
+  --shadow-sm: 3px 3px 0 var(--color-border-strong);
+  --shadow-md: 5px 5px 0 var(--color-border-strong);
+  --shadow-glass: 6px 6px 0 var(--color-border-strong);
+
+  --font-body: "Instrument Sans Variable", "Instrument Sans Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Bricolage Grotesque Variable Fallback", "Instrument Sans Variable", "Instrument Sans Variable Fallback", ui-sans-serif, sans-serif;
+  --font-accent: var(--font-heading);
+  --display-weight: 700;
+  --heading-tracking: -0.03em;
+
+  --eyebrow-transform: none;
+  --eyebrow-tracking: 0;
+  --eyebrow-size: 0.9375rem;
+  --eyebrow-weight: 600;
+  --eyebrow-style: normal;
+  --eyebrow-font: var(--font-body);
+  --eyebrow-color: var(--deco-ink);
+  --eyebrow-bg: var(--deco-pink);
+  --eyebrow-padding: 0.25rem 0.9rem;
+  --eyebrow-border: 2px solid var(--color-border-strong);
+  --eyebrow-radius: 9999px;
+
+  --page-bg-content: "";
+  --page-bg-image: radial-gradient(rgba(26, 26, 26, 0.12) 1px, transparent 1px);
+  --page-bg-size: 22px 22px;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --card-bg: var(--color-surface);
+  --card-blur: none;
+  --card-border: 2px solid var(--color-border-strong);
+  --card-shadow: 4px 4px 0 var(--color-border-strong);
+  --card-shadow-hover: 7px 7px 0 var(--color-border-strong);
+  --card-hover-shift: -3px -3px;
+
+  --btn-border: 2px solid var(--color-border-strong);
+  --btn-shadow: 3px 3px 0 var(--color-border-strong);
+  --btn-shadow-hover: 5px 5px 0 var(--color-border-strong);
+  --btn-hover-shift: -2px -2px;
+  --btn-active-shift: 3px 3px;
+  --btn-weight: 600;
+  --btn-secondary-bg: var(--color-surface);
+  --btn-secondary-border: 2px solid var(--color-border-strong);
+  --btn-secondary-hover-border: var(--color-border-strong);
+  --btn-secondary-shadow: 3px 3px 0 var(--color-border-strong);
+
+  --chip-border: 2px solid var(--color-border-strong);
+  --chip-bg: var(--color-surface);
+
+  --title-hl-bg: var(--deco-pink);
+  --title-hl-color: var(--deco-ink);
+  --title-hl-border: 2px solid var(--color-border-strong);
+  --title-hl-padding: 0.02em 0.32em;
+  --title-hl-radius: 9999px;
+
+  --band-bg: #68309b;
+  --band-bg-end: #4a2070;
+  --band-text: #ffffff;
+  --band-text-muted: #ecdff7;
+  --band-highlight: #f5c5c7;
+  --band-border: rgba(255, 255, 255, 0.28);
+  --band-surface: #ffffff;
+  --band-on-surface: #1a1a1a;
+
+  --frame-gradient: linear-gradient(135deg, #68309b, #ef505b);
+  --deco-pink: #f5c5c7;
+  --deco-coral: #ef505b;
+  --deco-yellow: #facc15;
+  --deco-ink: #1a1a1a;
+
+  color-scheme: light;
+}
+
+[data-template="sendapp"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #1b1122;
+  --color-bg-elevated: #231629;
+  --color-surface: #2b1a33;
+  --color-surface-glass: rgba(43, 26, 51, 0.9);
+  --color-border: rgba(253, 244, 255, 0.2);
+  --color-border-strong: #f5e9ff;
+  --color-text: #fdf4ff;
+  --color-text-muted: #d9c7e3;
+  --color-text-subtle: #b9a3c6;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --color-primary: #c9a4ff;
+  --color-primary-hover: #dbc0ff;
+  --color-accent: #ff8a93;
+  --color-on-primary: #1b1122;
+  --color-link: #d8b4fe;
+  --color-link-2: #fda4af;
+
+  --page-bg-image: radial-gradient(rgba(253, 244, 255, 0.1) 1px, transparent 1px);
+
+  --band-bg: #4a2070;
+  --band-bg-end: #321450;
+  --band-text: #ffffff;
+  --band-text-muted: #e6d6f5;
+  --band-highlight: #f5c5c7;
+  --band-border: rgba(255, 255, 255, 0.28);
+  --band-surface: #2b1a33;
+  --band-on-surface: #fdf4ff;
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   PIPE: gradient and bento
+   A blue hero band, floating white cards, soft layered shadows.
+   ========================================================================== */
+
+[data-template="pipe"] {
+  --color-bg: #f4f7fd;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.78);
+  --color-border: rgba(23, 37, 84, 0.1);
+  --color-border-strong: #1a1a2e;
+  --color-text: #111827;
+  --color-text-muted: #475569;
+  --color-text-subtle: #586377;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --color-primary: #2f5fd8;
+  --color-primary-hover: #264fb8;
+  --color-accent: #1a3db8;
+  --color-on-primary: #ffffff;
+  --color-link: #2a55c8;
+  --color-link-2: #1a3db8;
+
+  --shadow-xs: 0 1px 2px rgba(23, 37, 84, 0.06);
+  --shadow-sm: 0 4px 12px rgba(23, 37, 84, 0.08);
+  --shadow-md: 0 10px 32px rgba(33, 33, 38, 0.12), 0 1px 1px rgba(0, 0, 0, 0.05);
+  --shadow-glass: 0 24px 68px rgba(33, 33, 38, 0.14), 0 4px 6px rgba(33, 33, 38, 0.08);
+
+  --font-body: "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Bricolage Grotesque Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, sans-serif;
+  --font-accent: var(--font-heading);
+  --display-weight: 700;
+  --heading-tracking: -0.035em;
+
+  --eyebrow-transform: none;
+  --eyebrow-tracking: 0;
+  --eyebrow-size: 0.9375rem;
+  --eyebrow-weight: 600;
+  --eyebrow-style: normal;
+  --eyebrow-font: var(--font-body);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: transparent;
+  --eyebrow-padding: 0;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: 0;
+
+  --page-bg-content: none;
+  --page-bg-image: none;
+  --page-bg-size: auto;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --card-bg: var(--color-surface);
+  --card-blur: none;
+  --card-border: 1px solid var(--color-border);
+  --card-shadow: var(--shadow-sm);
+  --card-shadow-hover: var(--shadow-glass);
+  --card-hover-shift: 0 -4px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: var(--shadow-xs);
+  --btn-shadow-hover: var(--shadow-sm);
+  --btn-hover-shift: 0 -1px;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 600;
+  --btn-secondary-bg: var(--color-surface);
+  --btn-secondary-border: 1px solid var(--color-border);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: var(--shadow-xs);
+
+  --chip-border: 1px solid var(--color-border);
+  --chip-bg: var(--color-surface);
+
+  --title-hl-color: var(--color-link-2);
+
+  --band-bg: #2c58d2;
+  --band-bg-end: #1a3fae;
+  --band-text: #ffffff;
+  --band-text-muted: #e1ebff;
+  --band-highlight: #cfe4ff;
+  --band-border: rgba(255, 255, 255, 0.24);
+  --band-surface: #ffffff;
+  --band-on-surface: #111827;
+
+  --frame-gradient: linear-gradient(135deg, #2c58d2, #1a3fae);
+  --deco-pink: #e8edf5;
+  --deco-coral: #9db4e8;
+  --deco-yellow: #c5d3f0;
+  --deco-ink: #111827;
+
+  color-scheme: light;
+}
+
+[data-template="pipe"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #0a1020;
+  --color-bg-elevated: #0e162b;
+  --color-surface: #121b34;
+  --color-surface-glass: rgba(18, 27, 52, 0.8);
+  --color-border: rgba(190, 210, 255, 0.14);
+  --color-border-strong: #bcd0ff;
+  --color-text: #f1f5ff;
+  --color-text-muted: #aab8d6;
+  --color-text-subtle: #8e9dbf;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --color-primary: #6f9bff;
+  --color-primary-hover: #8fb2ff;
+  --color-accent: #a8d8ff;
+  --color-on-primary: #07112b;
+  --color-link: #8fb2ff;
+  --color-link-2: #a8d8ff;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glass: 0 24px 68px rgba(0, 0, 0, 0.55);
+
+  --band-bg: #1c3a99;
+  --band-bg-end: #0f2370;
+  --band-text: #f4f7ff;
+  --band-text-muted: #cfdcff;
+  --band-highlight: #cfe4ff;
+  --band-border: rgba(255, 255, 255, 0.2);
+  --band-surface: #121b34;
+  --band-on-surface: #f1f5ff;
+
+  --frame-gradient: linear-gradient(135deg, #6f9bff, #a8d8ff);
+  --deco-pink: #1b2a52;
+  --deco-coral: #4466b8;
+  --deco-yellow: #2a3f78;
+  --deco-ink: #f1f5ff;
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   SKETCH: soft light with gradient frames
+   Quiet greys, an italic accent word, ink buttons, gradient-framed previews.
+   ========================================================================== */
+
+[data-template="sketch"] {
+  --color-bg: #fafafa;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.82);
+  --color-border: rgba(26, 26, 26, 0.1);
+  --color-border-strong: #1a1a1a;
+  --color-text: #1a1a1a;
+  --color-text-muted: #55555c;
+  --color-text-subtle: #66666e;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --color-primary: #1a1a1a;
+  --color-primary-hover: #333333;
+  --color-accent: #7c3aed;
+  --color-on-primary: #ffffff;
+  --color-link: #1d6a9f;
+  --color-link-2: #6d28d9;
+
+  --shadow-xs: 0 1px 2px rgba(26, 26, 26, 0.05);
+  --shadow-sm: 0 2px 8px rgba(26, 26, 26, 0.06);
+  --shadow-md: 0 12px 30px rgba(26, 26, 26, 0.1);
+  --shadow-glass: 0 25px 50px -12px rgba(26, 26, 26, 0.25);
+
+  --font-body: "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Bricolage Grotesque Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, sans-serif;
+  --font-accent: "Instrument Serif", "Instrument Serif Fallback", "Iowan Old Style", Georgia, serif;
+  --display-weight: 700;
+  --heading-tracking: -0.035em;
+
+  --eyebrow-transform: none;
+  --eyebrow-tracking: 0;
+  --eyebrow-size: 1.0625rem;
+  --eyebrow-weight: 400;
+  --eyebrow-style: italic;
+  --eyebrow-font: var(--font-accent);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: transparent;
+  --eyebrow-padding: 0;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: 0;
+
+  --page-bg-content: none;
+  --page-bg-image: none;
+  --page-bg-size: auto;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  --card-bg: var(--color-surface);
+  --card-blur: none;
+  --card-border: 1px solid var(--color-border);
+  --card-shadow: var(--shadow-sm);
+  --card-shadow-hover: var(--shadow-md);
+  --card-hover-shift: 0 -4px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: none;
+  --btn-shadow-hover: var(--shadow-md);
+  --btn-hover-shift: 0 0;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 500;
+  --btn-secondary-bg: var(--color-surface);
+  --btn-secondary-border: 1px solid var(--color-border-strong);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: none;
+
+  --chip-border: 1px solid var(--color-border);
+  --chip-bg: var(--color-surface);
+
+  --title-hl-color: var(--color-link);
+  --title-hl-style: italic;
+  --title-hl-weight: 400;
+  --title-hl-font: var(--font-accent);
+
+  --band-bg: #1a1a1a;
+  --band-bg-end: #262626;
+  --band-text: #ffffff;
+  --band-text-muted: #c9c9cf;
+  --band-highlight: #80bee6;
+  --band-border: rgba(255, 255, 255, 0.16);
+  --band-surface: #ffffff;
+  --band-on-surface: #1a1a1a;
+
+  --frame-gradient: linear-gradient(135deg, #c084fc, #f472b6, #60a5fa);
+  --deco-pink: #f472b6;
+  --deco-coral: #c084fc;
+  --deco-yellow: #60a5fa;
+  --deco-ink: #1a1a1a;
+
+  color-scheme: light;
+}
+
+[data-template="sketch"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #0f0f11;
+  --color-bg-elevated: #151518;
+  --color-surface: #1a1a1e;
+  --color-surface-glass: rgba(26, 26, 30, 0.82);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-strong: #e5e5ea;
+  --color-text: #f5f5f6;
+  --color-text-muted: #b0b0b8;
+  --color-text-subtle: #92929c;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --color-primary: #f5f5f6;
+  --color-primary-hover: #dcdce0;
+  --color-accent: #c4b5fd;
+  --color-on-primary: #0f0f11;
+  --color-link: #80bee6;
+  --color-link-2: #d8b4fe;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.5);
+  --shadow-glass: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+
+  --band-bg: #1f1f24;
+  --band-bg-end: #151518;
+  --band-surface: #1a1a1e;
+  --band-on-surface: #f5f5f6;
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   CAPE: glassmorphism on dark
+   Cinematic black, serif italic accent, frosted panels, violet glow.
+   In light mode the page is warm paper; the hero, call to action and footer
+   stay dark in both modes.
+   ========================================================================== */
+
+[data-template="cape"] {
+  --color-bg: #f5f3ee;
+  --color-bg-elevated: #fffefb;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.72);
+  --color-border: rgba(10, 10, 10, 0.12);
+  --color-border-strong: #0a0a0a;
+  --color-text: #0a0a0a;
+  --color-text-muted: #45454d;
+  --color-text-subtle: #5b5b64;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --color-primary: #5b4de0;
+  --color-primary-hover: #4a3ccb;
+  --color-accent: #4338ca;
+  --color-on-primary: #ffffff;
+  --color-link: #4f46e5;
+  --color-link-2: #6d28d9;
+
+  --shadow-xs: 0 1px 2px rgba(10, 10, 10, 0.05);
+  --shadow-sm: 0 2px 10px rgba(10, 10, 10, 0.07);
+  --shadow-md: 0 12px 32px rgba(10, 10, 10, 0.1);
+  --shadow-glass: 0 8px 32px rgba(10, 10, 10, 0.14);
+
+  --font-body: "Instrument Sans Variable", "Instrument Sans Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Bricolage Grotesque Variable Fallback", "Instrument Sans Variable", "Instrument Sans Variable Fallback", ui-sans-serif, sans-serif;
+  --font-accent: "Instrument Serif", "Instrument Serif Fallback", "Iowan Old Style", Georgia, serif;
+  --display-weight: 600;
+  --heading-tracking: -0.03em;
+
+  --eyebrow-transform: none;
+  --eyebrow-tracking: 0;
+  --eyebrow-size: 1.0625rem;
+  --eyebrow-weight: 400;
+  --eyebrow-style: italic;
+  --eyebrow-font: var(--font-accent);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: transparent;
+  --eyebrow-padding: 0;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: 0;
+
+  --page-bg-content: "";
+  --page-bg-image:
+    radial-gradient(44rem 30rem at 6% -6%, color-mix(in oklab, var(--color-primary) 12%, transparent), transparent 62%),
+    radial-gradient(38rem 28rem at 98% 8%, color-mix(in oklab, var(--color-accent) 10%, transparent), transparent 62%);
+  --page-bg-size: auto;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --card-bg: var(--color-surface-glass);
+  --card-blur: blur(20px) saturate(160%);
+  --card-border: 1px solid var(--color-border);
+  --card-shadow: none;
+  --card-shadow-hover: var(--shadow-glass);
+  --card-hover-shift: 0 -4px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: 0 8px 24px -10px color-mix(in oklab, var(--color-primary) 60%, transparent);
+  --btn-shadow-hover: 0 14px 32px -10px color-mix(in oklab, var(--color-primary) 70%, transparent);
+  --btn-hover-shift: 0 -1px;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 600;
+  --btn-secondary-bg: color-mix(in oklab, var(--color-text) 4%, transparent);
+  --btn-secondary-border: 1px solid var(--color-border);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: none;
+
+  --chip-border: 1px solid var(--color-border);
+  --chip-bg: color-mix(in oklab, var(--color-text) 4%, transparent);
+
+  --title-hl-color: var(--color-link);
+  --title-hl-style: italic;
+  --title-hl-weight: 400;
+  --title-hl-font: var(--font-accent);
+
+  --band-bg: #0a0a0a;
+  --band-bg-end: #14121f;
+  --band-text: #f5f5f7;
+  --band-text-muted: #b4b4bd;
+  --band-highlight: #b9aefb;
+  --band-border: rgba(255, 255, 255, 0.14);
+  --band-surface: rgba(255, 255, 255, 0.08);
+  --band-on-surface: #f5f5f7;
+
+  --frame-gradient: linear-gradient(135deg, #8b7cf6, #6366f1);
+  --deco-pink: #8b7cf6;
+  --deco-coral: #6366f1;
+  --deco-yellow: #c4b5fd;
+  --deco-ink: #f5f5f7;
+
+  color-scheme: light;
+}
+
+[data-template="cape"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #0a0a0a;
+  --color-bg-elevated: #111113;
+  --color-surface: #161618;
+  --color-surface-glass: rgba(255, 255, 255, 0.07);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-strong: #e5e5ea;
+  --color-text: #f5f5f7;
+  --color-text-muted: #a1a1aa;
+  --color-text-subtle: #8b8b95;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --color-primary: #8b7cf6;
+  --color-primary-hover: #a094f8;
+  --color-accent: #818cf8;
+  --color-on-primary: #0a0a0a;
+  --color-link: #a99dfb;
+  --color-link-2: #c4b5fd;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.5);
+
+  --page-bg-image:
+    radial-gradient(44rem 30rem at 6% -6%, color-mix(in oklab, var(--color-primary) 22%, transparent), transparent 62%),
+    radial-gradient(38rem 28rem at 98% 8%, color-mix(in oklab, var(--color-accent) 18%, transparent), transparent 62%);
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   Shared pieces that read the tokens above
+   ========================================================================== */
+
+/* Display type: tracking comes from the template. Never inside the admin shell, which keeps its own look. */
+[data-template] .font-display:not([data-scope="admin"] .font-display),
+[data-scope="preview"][data-template] .font-display {
+  letter-spacing: var(--heading-tracking);
+  font-stretch: var(--display-stretch);
+  text-transform: var(--display-transform);
+}
+
+@layer components {
+  /* The highlighted word in a section title or hero headline. Styled only by templates. */
+  .title-highlight {
+    display: inline;
+    background: var(--title-hl-bg);
+    color: var(--title-hl-color);
+    border: var(--title-hl-border);
+    padding: var(--title-hl-padding);
+    border-radius: var(--title-hl-radius);
+    font-style: var(--title-hl-style);
+    font-weight: var(--title-hl-weight);
+    font-family: var(--title-hl-font);
+    text-transform: var(--title-hl-transform);
+    font-size: var(--title-hl-size);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  /* Hero, call to action and footer surface of the templates that paint one. */
+  .band {
+    background: linear-gradient(135deg, var(--band-bg), var(--band-bg-end));
+    color: var(--band-text);
+  }
+  .band-muted {
+    color: var(--band-text-muted);
+  }
+
+  /* Gradient border: wrap content in .frame-gradient and give the child its own surface. */
+  .frame-gradient {
+    background: var(--frame-gradient);
+    padding: 3px;
+    border-radius: var(--radius-xl);
+  }
+
+  /* Italic accent face used for emphasised words in a hero headline. */
+  .font-accent {
+    font-family: var(--font-accent);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+
+  /* Soft film grain over a dark band. A tiny inline SVG filter, no network request. */
+  .band-grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@layer components {
+  /*
+   * Two soft light pools behind a dark band, tinted by the template's own colours.
+   * background-image replaces the gradient that .band paints, so the band gradient
+   * is restated as the bottom layer; without it the band would be transparent.
+   */
+  .band-glow {
+    background-image:
+      radial-gradient(60rem 38rem at 82% 14%, color-mix(in oklab, var(--color-primary) 42%, transparent), transparent 62%),
+      radial-gradient(44rem 30rem at 6% 96%, color-mix(in oklab, var(--color-accent) 30%, transparent), transparent 62%),
+      linear-gradient(135deg, var(--band-bg), var(--band-bg-end));
+  }
+}

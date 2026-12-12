@@ -1,0 +1,20 @@
+[ember] web scans 39s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[ember] r00 name     {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 title    {"s": 1.0424, "sp": 0.8, "c_s": 0.9102, "c_V": 0.8, "c_n": 0.8935, "c_D": 1.0} gate: 1 [1032] | off: 0 [] | win: 0 []
+[ember] r00 cta      {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 chips    {"s": 0.985, "sp": null}                             gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 (outside the roles: [])  [95s]
+[ember] r01 name     {"s": 1.0, "sp": 1.05}                               gate: 1 [512] | off: 0 [] | win: 0 []
+[ember] r01 title    {"s": 1.0293, "sp": 0.8, "c_s": 0.8, "c_V": 0.8525, "c_n": 0.9731, "c_D": 1.1302} gate: 1 [1032] | off: 0 [] | win: 0 []
+[ember] r01 cta      {"s": 1.005, "sp": 1.1}                              gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r01 chips    {"s": 0.98, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r01 (outside the roles: [])  [95s]
+== best per role (fewest widths on the first grid)
+[ember] best name     {"s": 1.0, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best name     {"s": 1.0, "sp": 1.05}: gate 1 | off 0 | win 0
+[ember] best title    {"s": 1.0293, "sp": 0.8, "c_s": 0.8, "c_V": 0.8525, "c_n": 0.9731, "c_D": 1.1302}: gate 1 | off 0 | win 0
+[ember] best title    {"s": 1.0424, "sp": 0.8, "c_s": 0.9102, "c_V": 0.8, "c_n": 0.8935, "c_D": 1.0}: gate 1 | off 0 | win 0
+[ember] best cta      {"s": 1.0, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best cta      {"s": 1.005, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best chips    {"s": 0.985, "sp": null}: gate 0 | off 0 | win 0
+[ember] best chips    {"s": 0.98, "sp": null}: gate 0 | off 0 | win 0

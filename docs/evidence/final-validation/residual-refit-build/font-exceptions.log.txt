@@ -1,0 +1,10 @@
+
+Running 5 tests using 1 worker
+
+[1/5] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › voltage
+[2/5] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › folio
+[3/5] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › float
+[4/5] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › glacier
+[5/5] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › voyage
+  5 passed (44.9s)
+exit=0 seconds=46

@@ -1,0 +1,16 @@
+[ember] web scans 54s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[ember] r00 title    {"s": 1.0373, "sp": 0.7571, "c_s": 0.9181, "c_V": 0.8, "c_n": 0.9241, "c_D": 1.0} gate: 1 [384] | off: 0 [] | win: 0 []
+[ember] r00 (outside the roles: [416, 512, 1056, 1060])  [132s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1056]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1060]
+[ember] r01 title    {"s": 1.0662, "sp": 0.3477, "c_s": 1.045, "c_V": 0.8, "c_n": 0.9219, "c_D": 0.8} gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r01 (outside the roles: [416, 512, 1056, 1060])  [132s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1056]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1060]
+== best per role (fewest widths on the first grid)
+[ember] best title    {"s": 1.0662, "sp": 0.3477, "c_s": 1.045, "c_V": 0.8, "c_n": 0.9219, "c_D": 0.8}: gate 0 | off 0 | win 0
+[ember] best title    {"s": 1.0373, "sp": 0.7571, "c_s": 0.9181, "c_V": 0.8, "c_n": 0.9241, "c_D": 1.0}: gate 1 | off 0 | win 0

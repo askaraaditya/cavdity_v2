@@ -1,0 +1,24 @@
+
+Running 19 tests using 1 worker
+
+[1/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › classic
+[2/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › canopy
+[3/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › sendapp
+[4/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › pipe
+[5/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › sketch
+[6/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › cape
+[7/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › voltage
+[8/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › atelier
+[9/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › cobalt
+[10/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › crimson
+[11/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › folio
+[12/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › ember
+[13/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › float
+[14/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › showcase
+[15/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › arcade
+[16/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › lineup
+[17/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › glacier
+[18/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › meadow
+[19/19] [chromium] › tests/quality/font-exceptions.spec.ts:67:9 › synthetic italic: only the approved ones exist › voyage
+  19 passed (2.7m)
+exit=0 seconds=162

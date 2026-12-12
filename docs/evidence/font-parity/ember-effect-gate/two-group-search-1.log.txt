@@ -1,0 +1,18 @@
+group A: AMbdhjmy  group B: &DEVeflnrsw
+sA=None sB=None: win 3 [328, 1080, 1180]  gate 26   off 22 
+sA=101.0 sB=98.5: win 2 [320, 375]  gate 7   off 5 
+sA=101.0 sB=99.5: win 2 [375, 1080]  gate 12   off 8 
+sA=101.0 sB=100.5: win 2 [320, 1080]  gate 17   off 15 
+sA=101.0 sB=101.5: win 4 [320, 328, 1080, 1180]  gate 25   off 22 
+sA=102.0 sB=98.5: win 1 [375]  gate 6   off 4 
+sA=102.0 sB=99.5: win 2 [375, 1080]  gate 11   off 7 
+sA=102.0 sB=100.5: win 1 [1080]  gate 17   off 14 
+sA=102.0 sB=101.5: win 3 [328, 1080, 1180]  gate 24   off 21 
+sA=103.0 sB=98.5: win 2 [375, 720]  gate 6   off 4 
+sA=103.0 sB=99.5: win 2 [375, 1080]  gate 11   off 7 
+sA=103.0 sB=100.5: win 2 [720, 1080]  gate 17   off 14 
+sA=103.0 sB=101.5: win 3 [328, 1080, 1180]  gate 24   off 21 
+sA=104.0 sB=98.5: win 2 [375, 1024]  gate 6   off 4 
+sA=104.0 sB=99.5: win 3 [375, 1024, 1080]  gate 11   off 7 
+sA=104.0 sB=100.5: win 2 [1024, 1080]  gate 17   off 14 
+sA=104.0 sB=101.5: win 4 [328, 1024, 1080, 1180]  gate 24   off 21 

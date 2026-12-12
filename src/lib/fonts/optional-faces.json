@@ -1,0 +1,62 @@
+{
+  "schema": 2,
+  "policy": "font-display: optional for one web font family of one template, and only where the measurements below show that the page still moves by more than the layout-shift limit when that font replaces its fallback. It is never applied to every font and never to every template. The browser then draws the text in the metric-adjusted fallback face if the font file is not there within its short block period, and keeps that face until the next page, so the text cannot move. Where the file is there in time (a preloaded file nearly always is) the web font is used as before. The template names the font through an alias family (the family name followed by Optional) that has the same files, so no Fontsource face of the same name stays in play: a browser loads every face of one family name, and the swapping face would replace the fallback once it arrived. scripts/generate-optional-fonts.mjs writes src/app/font-optional.css from this list; the evidence is in docs/QUALITY-GATE.md, section 'Late web fonts'.",
+  "entries": [
+    {
+      "template": "arcade",
+      "family": "Montserrat Variable",
+      "measured": "name and role lines in Montserrat 800 wrap one line apart in the fallback and in the web font (widths 328, 390, 392, 1080)"
+    },
+    {
+      "template": "canopy",
+      "family": "Bricolage Grotesque Variable",
+      "measured": "name and role lines in Bricolage Grotesque 700 wrap one line apart in the fallback and in the web font (widths 375, 768)"
+    },
+    {
+      "template": "cape",
+      "family": "Instrument Sans Variable",
+      "measured": "the two hero buttons fit on one row in one face and wrap in the other (widths 412, 414)"
+    },
+    {
+      "template": "cape",
+      "family": "Instrument Serif",
+      "measured": "the role line in Instrument Serif italic 400 wraps one line apart in the fallback and in the web font (widths 412, 414)"
+    },
+    {
+      "template": "classic",
+      "theme": "default",
+      "family": "Poppins",
+      "measured": "name and role lines in Poppins 600 wrap one line apart in the fallback and in the web font (width 820)"
+    },
+    {
+      "template": "meadow",
+      "family": "Geist Variable",
+      "measured": "the hero paragraph in Geist 400 wraps one line apart in the fallback and in the web font (width 390)"
+    },
+    {
+      "template": "pipe",
+      "family": "Bricolage Grotesque Variable",
+      "measured": "the name line in Bricolage Grotesque 700 wraps one line apart in the fallback and in the web font (width 640)"
+    },
+    {
+      "template": "pipe",
+      "family": "Inter Variable",
+      "measured": "the two hero buttons fit on one row in one face and wrap in the other (width 414)"
+    },
+    {
+      "template": "showcase",
+      "family": "Instrument Serif",
+      "measured": "the role line in Instrument Serif italic 400 wraps one line apart in the fallback and in the web font (width 430)"
+    },
+    {
+      "template": "showcase",
+      "family": "Inter Variable",
+      "measured": "the hero paragraph in Inter 400 wraps one line apart in the fallback and in the web font (width 430)"
+    },
+    {
+      "template": "sketch",
+      "family": "Bricolage Grotesque Variable",
+      "measured": "the name line in Bricolage Grotesque 700 at 60 px wraps one line apart in the fallback and in the web font (width 768 at a height of 1024)"
+    }
+  ]
+}

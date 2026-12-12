@@ -1,0 +1,1258 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/claude/cavdity-portfolio/node_modules/.bin/playwright",
+      "test",
+      "tests/quality/font-parity.spec.ts",
+      "--reporter=json,line"
+    ],
+    "configFile": "/home/claude/cavdity-portfolio/playwright.config.ts",
+    "rootDir": "/home/claude/cavdity-portfolio/tests/quality",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/home/claude/cavdity-portfolio/tests/quality/global-setup.ts",
+    "globalTeardown": "/home/claude/cavdity-portfolio/tests/quality/global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/claude/cavdity-portfolio/quality-report/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/claude/cavdity-portfolio/tests/quality",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 1200000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ],
+      [
+        "line"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "font-parity.spec.ts",
+      "file": "font-parity.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "first-screen layout parity, fallback faces against web fonts",
+          "file": "font-parity.spec.ts",
+          "line": 99,
+          "column": 6,
+          "specs": [
+            {
+              "title": "classic",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 107731,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=classic mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-6.max-w-xl \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 146.3px tall in the web font and 117px in the fallback face at 1 of 199 widths: 448\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=classic mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-6.max-w-xl \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 146.3px tall in the web font and 117px in the fallback face at 1 of 199 widths: 448\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=classic mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-6.max-w-xl \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 146.3px tall in the web font and 117px in the fallback face at 1 of 199 widths: 448\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:46:45.718Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJjbGFzc2ljIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJwLm10LTYubWF4LXcteGwgXCJJIGJ1aWxkIGZhc3QsIGFjY2Vzc2libGUgcHJvZHVjdHMgYW5cIiIsCiAgICAibWVzc2FnZSI6ICJpcyAxNDYuM3B4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCAxMTdweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAxIG9mIDE5OSB3aWR0aHM6IDQ0OCIKICB9Cl0="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-310dd-s-against-web-fonts-classic-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-310dd-s-against-web-fonts-classic-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-74dc7ed3e0567ad1a4ee",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "canopy",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 93936,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=canopy mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-3.flex \\\"Design SystemFigmaNext.jsTailwind CS\\\"\u001b[39m\n\u001b[31m+     is 22px tall in the web font and 50px in the fallback face at 1 of 200 widths: 1040\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=canopy mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-3.flex \\\"Design SystemFigmaNext.jsTailwind CS\\\"\u001b[39m\n\u001b[31m+     is 22px tall in the web font and 50px in the fallback face at 1 of 200 widths: 1040\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=canopy mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-3.flex \\\"Design SystemFigmaNext.jsTailwind CS\\\"\u001b[39m\n\u001b[31m+     is 22px tall in the web font and 50px in the fallback face at 1 of 200 widths: 1040\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:48:38.995Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJjYW5vcHkiLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInVsLm10LTMuZmxleCBcIkRlc2lnbiBTeXN0ZW1GaWdtYU5leHQuanNUYWlsd2luZCBDU1wiIiwKICAgICJtZXNzYWdlIjogImlzIDIycHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDUwcHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAyMDAgd2lkdGhzOiAxMDQwIgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-d9e8f-es-against-web-fonts-canopy-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-d9e8f-es-against-web-fonts-canopy-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-1a9eb99f6845874695ff",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "sendapp",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 100690,
+                      "error": {
+                        "message": "Error: 3 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.block.pt-4 \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 80px tall in the web font and 48px in the fallback face at 1 of 197 widths: 336\",\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \\\"Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 52px tall in the web font and 88px in the fallback face at 2 of 197 widths: 344, 1032\",\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \\\"Software Engineer\\\"\u001b[39m\n\u001b[31m+     is 88px tall in the web font and 52px in the fallback face at 3 of 197 widths: 352, 1104-1112\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 3 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.block.pt-4 \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 80px tall in the web font and 48px in the fallback face at 1 of 197 widths: 336\",\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \\\"Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 52px tall in the web font and 88px in the fallback face at 2 of 197 widths: 344, 1032\",\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \\\"Software Engineer\\\"\u001b[39m\n\u001b[31m+     is 88px tall in the web font and 52px in the fallback face at 3 of 197 widths: 352, 1104-1112\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 3 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.block.pt-4 \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 80px tall in the web font and 48px in the fallback face at 1 of 197 widths: 336\",\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \\\"Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 52px tall in the web font and 88px in the fallback face at 2 of 197 widths: 344, 1032\",\u001b[39m\n\u001b[31m+   \"template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \\\"Software Engineer\\\"\u001b[39m\n\u001b[31m+     is 88px tall in the web font and 52px in the fallback face at 3 of 197 widths: 352, 1104-1112\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:50:17.839Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJzZW5kYXBwIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJzcGFuLmJsb2NrLnB0LTQgXCJNb2hhbWFkIEFkaXR5YSBTdWJhZ2phXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgODBweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgNDhweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAxIG9mIDE5NyB3aWR0aHM6IDMzNiIKICB9LAogIHsKICAgICJ0ZW1wbGF0ZSI6ICJzZW5kYXBwIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJzcGFuLmlubGluZS1ibG9jay5yb3VuZGVkLWZ1bGwgXCJWaXN1YWwgRGVzaWduZXJcIiIsCiAgICAibWVzc2FnZSI6ICJpcyA1MnB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA4OHB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDIgb2YgMTk3IHdpZHRoczogMzQ0LCAxMDMyIgogIH0sCiAgewogICAgInRlbXBsYXRlIjogInNlbmRhcHAiLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInNwYW4uaW5saW5lLWJsb2NrLnJvdW5kZWQtZnVsbCBcIlNvZnR3YXJlIEVuZ2luZWVyXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgODhweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgNTJweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAzIG9mIDE5NyB3aWR0aHM6IDM1MiwgMTEwNC0xMTEyIgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-67e6b-s-against-web-fonts-sendapp-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-67e6b-s-against-web-fonts-sendapp-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-3fecaf64579d22346874",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "pipe",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 102144,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:52:03.262Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-890b1521850e97dfe58d",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "sketch",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 94939,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=sketch mode=light viewport=320-1920 step 8 test=font-parity component=a.inline-flex.items-center \\\"View projects\\\"\u001b[39m\n\u001b[31m+     is 56px tall in the web font and 58px in the fallback face at 1 of 201 widths: 384\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=sketch mode=light viewport=320-1920 step 8 test=font-parity component=a.inline-flex.items-center \\\"View projects\\\"\u001b[39m\n\u001b[31m+     is 56px tall in the web font and 58px in the fallback face at 1 of 201 widths: 384\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=sketch mode=light viewport=320-1920 step 8 test=font-parity component=a.inline-flex.items-center \\\"View projects\\\"\u001b[39m\n\u001b[31m+     is 56px tall in the web font and 58px in the fallback face at 1 of 201 widths: 384\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:53:45.526Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJza2V0Y2giLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogImEuaW5saW5lLWZsZXguaXRlbXMtY2VudGVyIFwiVmlldyBwcm9qZWN0c1wiIiwKICAgICJtZXNzYWdlIjogImlzIDU2cHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDU4cHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAyMDEgd2lkdGhzOiAzODQiCiAgfQpd"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-d9a3b-es-against-web-fonts-sketch-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-d9a3b-es-against-web-fonts-sketch-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-6ef91bc67397b8dfed44",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "cape",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 148467,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:55:25.383Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-b47d9bb6484cf504b328",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "voltage",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 113863,
+                      "error": {
+                        "message": "Error: 2 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.-rotate-2 \\\"Software Engineer\\\"\u001b[39m\n\u001b[31m+     is 57.9px tall in the web font and 90.5px in the fallback face at 1 of 200 widths: 544\",\u001b[39m\n\u001b[31m+   \"template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 40.4px tall in the web font and 80.8px in the fallback face at 1 of 200 widths: 792\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 2 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.-rotate-2 \\\"Software Engineer\\\"\u001b[39m\n\u001b[31m+     is 57.9px tall in the web font and 90.5px in the fallback face at 1 of 200 widths: 544\",\u001b[39m\n\u001b[31m+   \"template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 40.4px tall in the web font and 80.8px in the fallback face at 1 of 200 widths: 792\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 2 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.-rotate-2 \\\"Software Engineer\\\"\u001b[39m\n\u001b[31m+     is 57.9px tall in the web font and 90.5px in the fallback face at 1 of 200 widths: 544\",\u001b[39m\n\u001b[31m+   \"template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 40.4px tall in the web font and 80.8px in the fallback face at 1 of 200 widths: 792\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:57:54.010Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJ2b2x0YWdlIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJzcGFuLmlubGluZS1ibG9jay4tcm90YXRlLTIgXCJTb2Z0d2FyZSBFbmdpbmVlclwiIiwKICAgICJtZXNzYWdlIjogImlzIDU3LjlweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgOTAuNXB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAwIHdpZHRoczogNTQ0IgogIH0sCiAgewogICAgInRlbXBsYXRlIjogInZvbHRhZ2UiLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInNwYW4uYmxvY2sgXCJNb2hhbWFkIEFkaXR5YSBTdWJhZ2phXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgNDAuNHB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA4MC44cHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAyMDAgd2lkdGhzOiA3OTIiCiAgfQpd"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-0ab17-s-against-web-fonts-voltage-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-0ab17-s-against-web-fonts-voltage-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-f7dcfbe095d9b600431c",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "atelier",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 94476,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=atelier mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 408\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=atelier mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 408\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=atelier mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 408\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T10:59:53.315Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJhdGVsaWVyIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJkaXYubXQtOC5mbGV4IFwiVmlldyBwcm9qZWN0c1N0YXJ0IGEgcHJvamVjdFwiIiwKICAgICJtZXNzYWdlIjogImlzIDEyNnB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA1OHB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAwIHdpZHRoczogNDA4IgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-a15a3-s-against-web-fonts-atelier-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-a15a3-s-against-web-fonts-atelier-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-f387f6388b76e795f871",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "cobalt",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 95581,
+                      "error": {
+                        "message": "Error: 2 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-3.max-w-xs \\\"Focused on Frontend Engineering, Bac\\\"\u001b[39m\n\u001b[31m+     is 68.3px tall in the web font and 91px in the fallback face at 2 of 197 widths: 824, 976\",\u001b[39m\n\u001b[31m+   \"template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-2.max-w-xs \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 91px tall in the web font and 68.3px in the fallback face at 1 of 197 widths: 864\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 2 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-3.max-w-xs \\\"Focused on Frontend Engineering, Bac\\\"\u001b[39m\n\u001b[31m+     is 68.3px tall in the web font and 91px in the fallback face at 2 of 197 widths: 824, 976\",\u001b[39m\n\u001b[31m+   \"template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-2.max-w-xs \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 91px tall in the web font and 68.3px in the fallback face at 1 of 197 widths: 864\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 2 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-3.max-w-xs \\\"Focused on Frontend Engineering, Bac\\\"\u001b[39m\n\u001b[31m+     is 68.3px tall in the web font and 91px in the fallback face at 2 of 197 widths: 824, 976\",\u001b[39m\n\u001b[31m+   \"template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-2.max-w-xs \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 91px tall in the web font and 68.3px in the fallback face at 1 of 197 widths: 864\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:01:32.626Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJjb2JhbHQiLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInAub3JkZXItMy5tYXgtdy14cyBcIkZvY3VzZWQgb24gRnJvbnRlbmQgRW5naW5lZXJpbmcsIEJhY1wiIiwKICAgICJtZXNzYWdlIjogImlzIDY4LjNweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgOTFweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAyIG9mIDE5NyB3aWR0aHM6IDgyNCwgOTc2IgogIH0sCiAgewogICAgInRlbXBsYXRlIjogImNvYmFsdCIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAicC5vcmRlci0yLm1heC13LXhzIFwiSSBidWlsZCBmYXN0LCBhY2Nlc3NpYmxlIHByb2R1Y3RzIGFuXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgOTFweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgNjguM3B4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMTk3IHdpZHRoczogODY0IgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-8f619-es-against-web-fonts-cobalt-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-8f619-es-against-web-fonts-cobalt-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-b536409453adca487e24",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "crimson",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 107604,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=crimson mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 128px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=crimson mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 128px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=crimson mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 128px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:03:13.098Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJjcmltc29uIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJkaXYubXQtOC5mbGV4IFwiVmlldyBwcm9qZWN0c1N0YXJ0IGEgcHJvamVjdFwiIiwKICAgICJtZXNzYWdlIjogImlzIDEyOHB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA1OHB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAwIHdpZHRoczogNDE2IgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-1a6b2-s-against-web-fonts-crimson-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-1a6b2-s-against-web-fonts-crimson-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-cffaa102199754e43f40",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "folio",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 100023,
+                      "error": {
+                        "message": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-1.text-sm \\\"Designer & Frontend Engineer · 2025\\\"\u001b[39m\n\u001b[31m+     is 20px tall in the web font and 40px in the fallback face at 1 of 199 widths: 344\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-7.max-w-sm \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 38.5px tall in the web font and 57.8px in the fallback face at 2 of 199 widths: 360-368\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 199 widths: 416\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.font-display.text-xl \\\"Cavdity Visual: Brand System\\\"\u001b[39m\n\u001b[31m+     is 28px tall in the web font and 56px in the fallback face at 1 of 199 widths: 440\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-1.text-sm \\\"Designer & Frontend Engineer · 2025\\\"\u001b[39m\n\u001b[31m+     is 20px tall in the web font and 40px in the fallback face at 1 of 199 widths: 344\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-7.max-w-sm \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 38.5px tall in the web font and 57.8px in the fallback face at 2 of 199 widths: 360-368\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 199 widths: 416\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.font-display.text-xl \\\"Cavdity Visual: Brand System\\\"\u001b[39m\n\u001b[31m+     is 28px tall in the web font and 56px in the fallback face at 1 of 199 widths: 440\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-1.text-sm \\\"Designer & Frontend Engineer · 2025\\\"\u001b[39m\n\u001b[31m+     is 20px tall in the web font and 40px in the fallback face at 1 of 199 widths: 344\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-7.max-w-sm \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 38.5px tall in the web font and 57.8px in the fallback face at 2 of 199 widths: 360-368\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 199 widths: 416\",\u001b[39m\n\u001b[31m+   \"template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.font-display.text-xl \\\"Cavdity Visual: Brand System\\\"\u001b[39m\n\u001b[31m+     is 28px tall in the web font and 56px in the fallback face at 1 of 199 widths: 440\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:05:05.771Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJmb2xpbyIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAicC5tdC0xLnRleHQtc20gXCJEZXNpZ25lciAmIEZyb250ZW5kIEVuZ2luZWVyIMK3IDIwMjVcIiIsCiAgICAibWVzc2FnZSI6ICJpcyAyMHB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA0MHB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMTk5IHdpZHRoczogMzQ0IgogIH0sCiAgewogICAgInRlbXBsYXRlIjogImZvbGlvIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJwLm10LTcubWF4LXctc20gXCJJIGJ1aWxkIGZhc3QsIGFjY2Vzc2libGUgcHJvZHVjdHMgYW5cIiIsCiAgICAibWVzc2FnZSI6ICJpcyAzOC41cHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDU3LjhweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAyIG9mIDE5OSB3aWR0aHM6IDM2MC0zNjgiCiAgfSwKICB7CiAgICAidGVtcGxhdGUiOiAiZm9saW8iLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogImRpdi5tdC04LmZsZXggXCJWaWV3IHByb2plY3RzU3RhcnQgYSBwcm9qZWN0XCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgMTI2cHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDU4cHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAxOTkgd2lkdGhzOiA0MTYiCiAgfSwKICB7CiAgICAidGVtcGxhdGUiOiAiZm9saW8iLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInAuZm9udC1kaXNwbGF5LnRleHQteGwgXCJDYXZkaXR5IFZpc3VhbDogQnJhbmQgU3lzdGVtXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgMjhweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgNTZweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAxIG9mIDE5OSB3aWR0aHM6IDQ0MCIKICB9Cl0="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-64d0b-ces-against-web-fonts-folio-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-64d0b-ces-against-web-fonts-folio-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-788920a811f156c1f4de",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "ember",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 115955,
+                      "error": {
+                        "message": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.title-highlight.mt-1 \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 124.8px tall in the web font and 166.4px in the fallback face at 24 of 200 widths: 328, 384, 1032-1200\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 83.2px tall in the web font and 41.6px in the fallback face at 1 of 200 widths: 512\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-8.flex \\\"Frontend EngineeringBackend & APIsSy\\\"\u001b[39m\n\u001b[31m+     is 104px tall in the web font and 162px in the fallback face at 1 of 200 widths: 1056\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.title-highlight.mt-1 \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 124.8px tall in the web font and 166.4px in the fallback face at 24 of 200 widths: 328, 384, 1032-1200\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 83.2px tall in the web font and 41.6px in the fallback face at 1 of 200 widths: 512\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-8.flex \\\"Frontend EngineeringBackend & APIsSy\\\"\u001b[39m\n\u001b[31m+     is 104px tall in the web font and 162px in the fallback face at 1 of 200 widths: 1056\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.title-highlight.mt-1 \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 124.8px tall in the web font and 166.4px in the fallback face at 24 of 200 widths: 328, 384, 1032-1200\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \\\"View projectsStart a project\\\"\u001b[39m\n\u001b[31m+     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 83.2px tall in the web font and 41.6px in the fallback face at 1 of 200 widths: 512\",\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-8.flex \\\"Frontend EngineeringBackend & APIsSy\\\"\u001b[39m\n\u001b[31m+     is 104px tall in the web font and 162px in the fallback face at 1 of 200 widths: 1056\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:06:50.359Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJlbWJlciIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAic3Bhbi50aXRsZS1oaWdobGlnaHQubXQtMSBcIlNvZnR3YXJlIEVuZ2luZWVyICYgVmlzdWFsIERlc2lnbmVyXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgMTI0LjhweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgMTY2LjRweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAyNCBvZiAyMDAgd2lkdGhzOiAzMjgsIDM4NCwgMTAzMi0xMjAwIgogIH0sCiAgewogICAgInRlbXBsYXRlIjogImVtYmVyIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJkaXYubXQtOC5mbGV4IFwiVmlldyBwcm9qZWN0c1N0YXJ0IGEgcHJvamVjdFwiIiwKICAgICJtZXNzYWdlIjogImlzIDEyNnB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA1OHB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAwIHdpZHRoczogNDE2IgogIH0sCiAgewogICAgInRlbXBsYXRlIjogImVtYmVyIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJzcGFuLmJsb2NrIFwiTW9oYW1hZCBBZGl0eWEgU3ViYWdqYVwiIiwKICAgICJtZXNzYWdlIjogImlzIDgzLjJweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgNDEuNnB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAwIHdpZHRoczogNTEyIgogIH0sCiAgewogICAgInRlbXBsYXRlIjogImVtYmVyIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJ1bC5tdC04LmZsZXggXCJGcm9udGVuZCBFbmdpbmVlcmluZ0JhY2tlbmQgJiBBUElzU3lcIiIsCiAgICAibWVzc2FnZSI6ICJpcyAxMDRweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgMTYycHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAyMDAgd2lkdGhzOiAxMDU2IgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-27891-ces-against-web-fonts-ember-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-27891-ces-against-web-fonts-ember-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-5b574966dc1bad16f560",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "float",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 88509,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=float mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \\\"Frontend Engineering-Backend & APIs-\\\"\u001b[39m\n\u001b[31m+     is 108px tall in the web font and 148px in the fallback face at 4 of 200 widths: 456, 536-552\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=float mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \\\"Frontend Engineering-Backend & APIs-\\\"\u001b[39m\n\u001b[31m+     is 108px tall in the web font and 148px in the fallback face at 4 of 200 widths: 456, 536-552\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=float mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \\\"Frontend Engineering-Backend & APIs-\\\"\u001b[39m\n\u001b[31m+     is 108px tall in the web font and 148px in the fallback face at 4 of 200 widths: 456, 536-552\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:08:52.498Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJmbG9hdCIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAidWwubXgtYXV0by5mbGV4IFwiRnJvbnRlbmQgRW5naW5lZXJpbmctQmFja2VuZCAmIEFQSXMtXCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgMTA4cHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDE0OHB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDQgb2YgMjAwIHdpZHRoczogNDU2LCA1MzYtNTUyIgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-143bf-ces-against-web-fonts-float-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-143bf-ces-against-web-fonts-float-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-cd6d8911fc8f989146d0",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "showcase",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 98242,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:10:25.039Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-350a7f2e5cbfabb5ace1",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "arcade",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 100380,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:12:03.415Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-624b944231d9dbb46463",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "lineup",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 91049,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:13:43.820Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-782adc30ecfd8b9236b4",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "glacier",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 106220,
+                      "error": {
+                        "message": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 116.6px tall in the web font and 77.8px in the fallback face at 3 of 201 widths: 336, 744-752\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"MSMohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 488\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-base.leading-relaxed \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 117px tall in the web font and 87.8px in the fallback face at 1 of 201 widths: 648\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-sm.font-semibold \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 33px tall in the web font and 52.9px in the fallback face at 1 of 201 widths: 784\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 116.6px tall in the web font and 77.8px in the fallback face at 3 of 201 widths: 336, 744-752\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"MSMohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 488\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-base.leading-relaxed \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 117px tall in the web font and 87.8px in the fallback face at 1 of 201 widths: 648\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-sm.font-semibold \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 33px tall in the web font and 52.9px in the fallback face at 1 of 201 widths: 784\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 4 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 116.6px tall in the web font and 77.8px in the fallback face at 3 of 201 widths: 336, 744-752\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"MSMohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 488\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-base.leading-relaxed \\\"I build fast, accessible products an\\\"\u001b[39m\n\u001b[31m+     is 117px tall in the web font and 87.8px in the fallback face at 1 of 201 widths: 648\",\u001b[39m\n\u001b[31m+   \"template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-sm.font-semibold \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 33px tall in the web font and 52.9px in the fallback face at 1 of 201 widths: 784\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:15:14.888Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJnbGFjaWVyIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJzcGFuLmJsb2NrIFwiU29mdHdhcmUgRW5naW5lZXIgJiBWaXN1YWwgRGVzaWduZXJcIiIsCiAgICAibWVzc2FnZSI6ICJpcyAxMTYuNnB4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA3Ny44cHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMyBvZiAyMDEgd2lkdGhzOiAzMzYsIDc0NC03NTIiCiAgfSwKICB7CiAgICAidGVtcGxhdGUiOiAiZ2xhY2llciIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAic3Bhbi5ibG9jayBcIk1TTW9oYW1hZCBBZGl0eWEgU3ViYWdqYVwiIiwKICAgICJtZXNzYWdlIjogImlzIDc3LjhweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgMzguOXB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAxIHdpZHRoczogNDg4IgogIH0sCiAgewogICAgInRlbXBsYXRlIjogImdsYWNpZXIiLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInAudGV4dC1iYXNlLmxlYWRpbmctcmVsYXhlZCBcIkkgYnVpbGQgZmFzdCwgYWNjZXNzaWJsZSBwcm9kdWN0cyBhblwiIiwKICAgICJtZXNzYWdlIjogImlzIDExN3B4IHRhbGwgaW4gdGhlIHdlYiBmb250IGFuZCA4Ny44cHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAyMDEgd2lkdGhzOiA2NDgiCiAgfSwKICB7CiAgICAidGVtcGxhdGUiOiAiZ2xhY2llciIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAicC50ZXh0LXNtLmZvbnQtc2VtaWJvbGQgXCJTb2Z0d2FyZSBFbmdpbmVlciAmIFZpc3VhbCBEZXNpZ25lclwiIiwKICAgICJtZXNzYWdlIjogImlzIDMzcHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDUyLjlweCBpbiB0aGUgZmFsbGJhY2sgZmFjZSBhdCAxIG9mIDIwMSB3aWR0aHM6IDc4NCIKICB9Cl0="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-18f7e-s-against-web-fonts-glacier-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-18f7e-s-against-web-fonts-glacier-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-83b63758ea92efafafa4",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "meadow",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 100493,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:17:06.900Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-a1b203fb36593eea464e",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            },
+            {
+              "title": "voyage",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 95255,
+                      "error": {
+                        "message": "Error: 3 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 116.6px tall in the web font and 155.5px in the fallback face at 2 of 201 widths: 328, 1040\",\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 496\",\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \\\"Frontend EngineeringBackend & APIsSy\\\"\u001b[39m\n\u001b[31m+     is 92px tall in the web font and 132px in the fallback face at 1 of 201 widths: 1208\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 3 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 116.6px tall in the web font and 155.5px in the fallback face at 2 of 201 widths: 328, 1040\",\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 496\",\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \\\"Frontend EngineeringBackend & APIsSy\\\"\u001b[39m\n\u001b[31m+     is 92px tall in the web font and 132px in the fallback face at 1 of 201 widths: 1208\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 3 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Software Engineer & Visual Designer\\\"\u001b[39m\n\u001b[31m+     is 116.6px tall in the web font and 155.5px in the fallback face at 2 of 201 widths: 328, 1040\",\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \\\"Mohamad Aditya Subagja\\\"\u001b[39m\n\u001b[31m+     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 496\",\u001b[39m\n\u001b[31m+   \"template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \\\"Frontend EngineeringBackend & APIsSy\\\"\u001b[39m\n\u001b[31m+     is 92px tall in the web font and 132px in the fallback face at 1 of 201 widths: 1208\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T11:18:47.542Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJ2b3lhZ2UiLAogICAgIm1vZGUiOiAibGlnaHQiLAogICAgInZpZXdwb3J0IjogIjMyMC0xOTIwIHN0ZXAgOCIsCiAgICAidGVzdCI6ICJmb250LXBhcml0eSIsCiAgICAiY29tcG9uZW50IjogInNwYW4uYmxvY2sgXCJTb2Z0d2FyZSBFbmdpbmVlciAmIFZpc3VhbCBEZXNpZ25lclwiIiwKICAgICJtZXNzYWdlIjogImlzIDExNi42cHggdGFsbCBpbiB0aGUgd2ViIGZvbnQgYW5kIDE1NS41cHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMiBvZiAyMDEgd2lkdGhzOiAzMjgsIDEwNDAiCiAgfSwKICB7CiAgICAidGVtcGxhdGUiOiAidm95YWdlIiwKICAgICJtb2RlIjogImxpZ2h0IiwKICAgICJ2aWV3cG9ydCI6ICIzMjAtMTkyMCBzdGVwIDgiLAogICAgInRlc3QiOiAiZm9udC1wYXJpdHkiLAogICAgImNvbXBvbmVudCI6ICJzcGFuLmJsb2NrIFwiTW9oYW1hZCBBZGl0eWEgU3ViYWdqYVwiIiwKICAgICJtZXNzYWdlIjogImlzIDc3LjhweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgMzguOXB4IGluIHRoZSBmYWxsYmFjayBmYWNlIGF0IDEgb2YgMjAxIHdpZHRoczogNDk2IgogIH0sCiAgewogICAgInRlbXBsYXRlIjogInZveWFnZSIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMzIwLTE5MjAgc3RlcCA4IiwKICAgICJ0ZXN0IjogImZvbnQtcGFyaXR5IiwKICAgICJjb21wb25lbnQiOiAidWwubXgtYXV0by5mbGV4IFwiRnJvbnRlbmQgRW5naW5lZXJpbmdCYWNrZW5kICYgQVBJc1N5XCIiLAogICAgIm1lc3NhZ2UiOiAiaXMgOTJweCB0YWxsIGluIHRoZSB3ZWIgZm9udCBhbmQgMTMycHggaW4gdGhlIGZhbGxiYWNrIGZhY2UgYXQgMSBvZiAyMDEgd2lkdGhzOiAxMjA4IgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-0ce57-es-against-web-fonts-voyage-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-parity-first-screen-l-0ce57-es-against-web-fonts-voyage-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27861cf48e09ba69d831-165e5fab69d48c1a30bd",
+              "file": "font-parity.spec.ts",
+              "line": 101,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T10:46:45.259Z",
+    "duration": 2021806.044,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 13,
+    "flaky": 0
+  }
+}

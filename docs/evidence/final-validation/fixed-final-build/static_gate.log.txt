@@ -1,0 +1,26 @@
+PASSED     typecheck (tsc --noEmit) (13s)
+PASSED     lint (eslint) (18s)
+PASSED     check:design
+           Design check OK: 245 checks across 19 templates and 45 reference slots.
+PASSED     check:contrast
+           Contrast OK: 3112 checks across 84 combinations (theme x mode x accent, plus template x mode), all at or above AA.
+PASSED     check:svg (1s)
+           120 passed, 0 failed
+PASSED     check:assets (1s)
+           183 passed, 0 failed
+PASSED     check:fonts
+           src/app/font-optional.css is up to date (11 entries)
+PASSED     check:font-registry (1s)
+           OK 19 templates x 2 modes, 18 families, 66 Fontsource faces, 69 fallback faces, 17 families in use
+PASSED     check:font-display
+           font display policy: 70 checks passed for 11 fonts in 8 of 19 templates
+PASSED     unit tests (node --test) (1s) [33 passed, 0 failed, 0 skipped of 33]
+PASSED     npm audit --omit=dev
+           found 0 vulnerabilities
+
+11 passed, 0 failed, 0 not tested.
+Report: quality-report/gate-report.json and summary.json (screenshots and traces are next to them).
+
+real	0m35.686s
+user	0m29.077s
+sys	0m2.132s

@@ -1,0 +1,42 @@
+[ember] web scans 51s, grids ['gate', 'off', 'win'], 6 rounds on 3 pages
+[ember] r00 name     {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 title    {"s": 1.0489, "sp": 1.0, "c_s": 0.8947, "c_V": 0.88, "c_n": 0.88, "c_D": 1.0091} gate: 15 [1032, 1040, 1048, 1056, 1064, 1072, 1080, 1088] | off: 16 [324, 1036, 1044, 1052, 1060, 1068, 1076, 1084] | win: 1 [1080]
+[ember] r00 cta      {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 chips    {"s": 0.98, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 (outside the roles: [])  [162s]
+[ember] r01 name     {"s": 0.99, "sp": 1.1}                               gate: 2 [320, 512] | off: 1 [508] | win: 1 [320]
+[ember] r01 title    {"s": 1.0508, "sp": 0.88, "c_s": 0.8902, "c_V": 0.88, "c_n": 0.88, "c_D": 1.0133} gate: 11 [1032, 1040, 1048, 1056, 1064, 1072, 1080, 1088] | off: 12 [324, 1036, 1044, 1052, 1060, 1068, 1076, 1084] | win: 1 [1080]
+[ember] r01 cta      {"s": 0.99, "sp": 1.1}                               gate: 1 [416] | off: 0 [] | win: 0 []
+[ember] r01 chips    {"s": 0.97, "sp": null}                              gate: 1 [1048] | off: 1 [1052] | win: 0 []
+[ember] r01 (outside the roles: [])  [162s]
+[ember] r02 name     {"s": 0.995, "sp": 1.1}                              gate: 1 [512] | off: 0 [] | win: 0 []
+[ember] r02 cta      {"s": 0.995, "sp": 1.1}                              gate: 1 [416] | off: 0 [] | win: 0 []
+[ember] r02 chips    {"s": 0.975, "sp": null}                             gate: 0 [] | off: 1 [1052] | win: 0 []
+[ember] r02 (outside the roles: [])  [162s]
+[ember] r03 name     {"s": 1.005, "sp": 1.1}                              gate: 2 [1024, 1032] | off: 1 [1028] | win: 1 [1024]
+[ember] r03 cta      {"s": 1.005, "sp": 1.1}                              gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r03 chips    {"s": 0.985, "sp": null}                             gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r03 (outside the roles: [])  [267s]
+[ember] r04 name     {"s": 1.01, "sp": 1.1}                               gate: 6 [1024, 1032, 1040, 1048, 1056, 1064] | off: 7 [324, 516, 1028, 1036, 1044, 1052, 1060] | win: 1 [1024]
+[ember] r04 cta      {"s": 1.01, "sp": 1.1}                               gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r04 chips    {"s": 0.99, "sp": null}                              gate: 1 [1056] | off: 0 [] | win: 0 []
+[ember] r04 (outside the roles: [644])  [267s]
+[ember] r05 name     {"s": 1.0, "sp": 1.05}                               gate: 1 [512] | off: 0 [] | win: 0 []
+[ember] r05 cta      {"s": 1.0, "sp": 1.05}                               gate: 1 [416] | off: 0 [] | win: 0 []
+[ember] r05 chips    {"s": 0.98, "sp": 0.9}                               gate: 0 [] | off: 1 [1052] | win: 0 []
+[ember] r05 (outside the roles: [])  [267s]
+== best per role (fewest widths on the first grid)
+[ember] best name     {"s": 1.0, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best name     {"s": 1.0, "sp": 1.05}: gate 1 | off 0 | win 0
+[ember] best name     {"s": 0.995, "sp": 1.1}: gate 1 | off 0 | win 0
+[ember] best name     {"s": 1.005, "sp": 1.1}: gate 2 | off 1 | win 1
+[ember] best title    {"s": 1.0508, "sp": 0.88, "c_s": 0.8902, "c_V": 0.88, "c_n": 0.88, "c_D": 1.0133}: gate 11 | off 12 | win 1
+[ember] best title    {"s": 1.0489, "sp": 1.0, "c_s": 0.8947, "c_V": 0.88, "c_n": 0.88, "c_D": 1.0091}: gate 15 | off 16 | win 1
+[ember] best cta      {"s": 1.0, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best cta      {"s": 1.005, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best cta      {"s": 1.01, "sp": 1.1}: gate 0 | off 0 | win 0
+[ember] best cta      {"s": 1.0, "sp": 1.05}: gate 1 | off 0 | win 0
+[ember] best chips    {"s": 0.985, "sp": null}: gate 0 | off 0 | win 0
+[ember] best chips    {"s": 0.98, "sp": null}: gate 0 | off 0 | win 0
+[ember] best chips    {"s": 0.98, "sp": 0.9}: gate 0 | off 1 | win 0
+[ember] best chips    {"s": 0.975, "sp": null}: gate 0 | off 1 | win 0

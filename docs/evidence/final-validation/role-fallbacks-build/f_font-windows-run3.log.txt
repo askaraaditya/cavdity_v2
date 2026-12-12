@@ -1,0 +1,26 @@
+
+Running 19 tests using 1 worker
+
+[1/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › classic
+[2/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › canopy
+[3/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › sendapp
+[4/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › pipe
+[5/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › sketch
+[6/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › cape
+[7/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › voltage
+[8/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › atelier
+[9/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › cobalt
+[10/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › crimson
+[11/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › folio
+[12/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › ember
+[13/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › float
+[14/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › showcase
+[15/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › arcade
+[16/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › lineup
+[17/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › glacier
+[18/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › meadow
+[19/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › voyage
+  Slow test file: [chromium] › tests/quality/font-windows.spec.ts (9.6m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  19 passed (9.7m)
+exit=0 seconds=580

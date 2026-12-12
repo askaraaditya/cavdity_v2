@@ -1,0 +1,38 @@
+[sendapp] web scans 44s, grids ['gate', 'off', 'win'], 6 rounds on 3 pages
+[sendapp] r00 name     {"s": 1.01, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[sendapp] r00 pill1    {"s": 1.02, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[sendapp] r00 pill2    {"s": 0.99, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[sendapp] r00 (outside the roles: [])  [144s]
+[sendapp] r01 name     {"s": 1.0, "sp": null}                               gate: 1 [336] | off: 0 [] | win: 0 []
+[sendapp] r01 pill1    {"s": 1.01, "sp": null}                              gate: 1 [1112] | off: 2 [356, 1108] | win: 0 []
+[sendapp] r01 pill2    {"s": 0.98, "sp": null}                              gate: 1 [1024] | off: 1 [1028] | win: 1 [1024]
+[sendapp] r01 (outside the roles: [])  [144s]
+[sendapp] r02 name     {"s": 1.005, "sp": null}                             gate: 1 [336] | off: 0 [] | win: 0 []
+[sendapp] r02 pill1    {"s": 1.015, "sp": null}                             gate: 1 [1112] | off: 1 [356] | win: 0 []
+[sendapp] r02 pill2    {"s": 0.985, "sp": null}                             gate: 0 [] | off: 1 [1028] | win: 0 []
+[sendapp] r02 (outside the roles: [])  [144s]
+[sendapp] r03 name     {"s": 1.015, "sp": null}                             gate: 0 [] | off: 0 [] | win: 0 []
+[sendapp] r03 pill1    {"s": 1.025, "sp": null}                             gate: 0 [] | off: 1 [1116] | win: 0 []
+[sendapp] r03 pill2    {"s": 0.995, "sp": null}                             gate: 2 [344, 1032] | off: 0 [] | win: 1 [344]
+[sendapp] r03 (outside the roles: [])  [248s]
+[sendapp] r04 name     {"s": 1.02, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[sendapp] r04 pill1    {"s": 1.03, "sp": null}                              gate: 1 [1120] | off: 1 [1116] | win: 0 []
+[sendapp] r04 pill2    {"s": 1.0, "sp": null}                               gate: 2 [344, 1032] | off: 1 [1036] | win: 1 [344]
+[sendapp] r04 (outside the roles: [])  [248s]
+[sendapp] r05 name     {"s": 1.01, "sp": 1.1}                               gate: 0 [] | off: 0 [] | win: 0 []
+[sendapp] r05 pill1    {"s": 1.02, "sp": 1.1}                               gate: 0 [] | off: 1 [1116] | win: 0 []
+[sendapp] r05 pill2    {"s": 0.99, "sp": 0.9}                               gate: 0 [] | off: 1 [1028] | win: 0 []
+[sendapp] r05 (outside the roles: [])  [248s]
+== best per role (fewest widths on the first grid)
+[sendapp] best name     {"s": 1.01, "sp": null}: gate 0 | off 0 | win 0
+[sendapp] best name     {"s": 1.01, "sp": 1.1}: gate 0 | off 0 | win 0
+[sendapp] best name     {"s": 1.015, "sp": null}: gate 0 | off 0 | win 0
+[sendapp] best name     {"s": 1.02, "sp": null}: gate 0 | off 0 | win 0
+[sendapp] best pill1    {"s": 1.02, "sp": null}: gate 0 | off 0 | win 0
+[sendapp] best pill1    {"s": 1.02, "sp": 1.1}: gate 0 | off 1 | win 0
+[sendapp] best pill1    {"s": 1.025, "sp": null}: gate 0 | off 1 | win 0
+[sendapp] best pill1    {"s": 1.01, "sp": null}: gate 1 | off 2 | win 0
+[sendapp] best pill2    {"s": 0.99, "sp": null}: gate 0 | off 0 | win 0
+[sendapp] best pill2    {"s": 0.99, "sp": 0.9}: gate 0 | off 1 | win 0
+[sendapp] best pill2    {"s": 0.985, "sp": null}: gate 0 | off 1 | win 0
+[sendapp] best pill2    {"s": 0.98, "sp": null}: gate 1 | off 1 | win 1

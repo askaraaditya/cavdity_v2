@@ -1,0 +1,306 @@
+/*
+ * Shapes and fills that belong to one template of the third batch (Arcade,
+ * Lineup, Glacier, Meadow, Voyage). Every colour, size and duration comes from
+ * the template's tokens in templates-v3.css; nothing here is a literal value
+ * the admin could not retheme. Loaded after section-layouts.css.
+ */
+
+/* ---------- Arcade (PDF page 19) ---------- */
+
+/* The faint perspective floor of the screen. It tilts away from the viewer and fades at the edges. */
+.arc-grid {
+  background-image:
+    linear-gradient(var(--arc-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--arc-grid) 1px, transparent 1px);
+  background-size: 56px 56px;
+  transform: perspective(520px) rotateX(58deg);
+  transform-origin: 50% 0;
+  -webkit-mask-image: radial-gradient(70% 80% at 50% 10%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(70% 80% at 50% 10%, #000 20%, transparent 75%);
+}
+
+.arc-card-1 { background-image: linear-gradient(160deg, var(--arc-c1), var(--arc-c1-end)); color: var(--arc-c1-ink); }
+.arc-card-2 { background-image: linear-gradient(160deg, var(--arc-c2), var(--arc-c2-end)); color: var(--arc-c2-ink); }
+.arc-card-3 { background-image: linear-gradient(160deg, var(--arc-c3), var(--arc-c3-end)); color: var(--arc-c3-ink); }
+.arc-card-4 { background-image: linear-gradient(160deg, var(--arc-c4), var(--arc-c4-end)); color: var(--arc-c4-ink); }
+.arc-card-5 { background-image: linear-gradient(160deg, var(--arc-c5), var(--arc-c5-end)); color: var(--arc-c5-ink); }
+
+/* ---------- Lineup (PDF page 28) ---------- */
+
+.lin-pill-1 { background-color: var(--lin-coral); }
+.lin-pill-2 { background-color: var(--lin-white); }
+.lin-pill-3 { background-color: var(--lin-cream); }
+.lin-pill-4 { background-color: var(--lin-periwinkle); }
+.lin-pill-5 { background-color: var(--lin-sky); }
+.lin-pill-6 { background-color: var(--lin-peach); }
+.lin-pill-7 { background-color: var(--lin-mint); }
+
+/* ---------- Reduced motion: every template block above is static already; nothing to switch off. ---------- */
+
+/* ---------- Pricing passes (Arcade and Voyage) ---------- */
+
+/*
+ * A ticket: two panels that meet at a tear line. Each panel cuts a half circle
+ * out of its own corners where they meet, so the notch stays on the tear
+ * whatever the height of the text, and it is a real hole (the page shows
+ * through) rather than a circle painted in the page colour.
+ */
+.pass {
+  --pass-notch: 14px;
+  filter: drop-shadow(0 10px 18px color-mix(in srgb, var(--color-text) 14%, transparent));
+}
+.pass-top,
+.pass-bottom {
+  position: relative;
+}
+.pass-top {
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  -webkit-mask-image:
+    radial-gradient(circle var(--pass-notch) at 0 100%, transparent 98%, #000 100%),
+    radial-gradient(circle var(--pass-notch) at 100% 100%, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle var(--pass-notch) at 0 100%, transparent 98%, #000 100%),
+    radial-gradient(circle var(--pass-notch) at 100% 100%, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+.pass-bottom {
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+  -webkit-mask-image:
+    radial-gradient(circle var(--pass-notch) at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle var(--pass-notch) at 100% 0, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle var(--pass-notch) at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle var(--pass-notch) at 100% 0, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+/* The dashed tear line along the top of the lower panel, between the two notches. */
+.pass-bottom::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: var(--pass-notch);
+  border-top: 2px dashed currentColor;
+  opacity: 0.3;
+}
+.pass-plain .pass-top,
+.pass-plain .pass-bottom {
+  background-color: var(--color-surface);
+  --pass-mark-bg: var(--color-primary);
+  --pass-mark-ink: var(--color-on-primary);
+}
+.pass-featured .pass-top,
+.pass-featured .pass-bottom {
+  background-image: linear-gradient(160deg, var(--color-primary), var(--color-primary-hover));
+  color: var(--color-on-primary);
+  --pass-mark-bg: var(--color-on-primary);
+  --pass-mark-ink: var(--color-primary);
+}
+
+/* ---------- Process Gantt bars (Lineup) ---------- */
+
+.lin-bar-1 { background-color: var(--lin-bar-blue); color: var(--lin-white); }
+.lin-bar-2 { background-color: var(--lin-bar-mint); }
+.lin-bar-3 { background-color: var(--lin-bar-peach); }
+.lin-bar-4 { background-color: var(--lin-bar-violet); }
+
+/* ---------- Surfaces that carry their own text colours ---------- */
+
+/*
+ * A dark panel (Arcade's player card). Like the contact frame it brings its
+ * own surface and the matching text colours, so the text inside never inherits
+ * a colour meant for the page behind it.
+ */
+.band-ink,
+.band-panel {
+  --color-text: var(--band-on-surface);
+  --color-text-muted: color-mix(in oklab, var(--band-on-surface) 76%, var(--band-surface));
+  --color-text-subtle: color-mix(in oklab, var(--band-on-surface) 68%, var(--band-surface));
+  --color-border: color-mix(in oklab, var(--band-on-surface) 16%, transparent);
+  --color-border-strong: var(--band-on-surface);
+  --color-link: var(--band-on-surface);
+  color: var(--band-on-surface);
+}
+.band-panel {
+  border-radius: var(--radius-xl);
+  background: var(--band-surface);
+  box-shadow: var(--shadow-md);
+}
+
+/* Lineup's pastel pills hold dark ink only, whichever fill they use and in either mode. */
+.lin-ink {
+  --color-text: var(--lin-pill-ink);
+  --color-text-muted: var(--lin-pill-ink);
+  --color-text-subtle: var(--lin-pill-ink);
+  color: var(--lin-pill-ink);
+}
+.lin-chip {
+  background-color: var(--lin-white);
+  color: var(--lin-pill-ink);
+}
+
+/* ---------- Glacier ---------- */
+
+/* The sky behind a portrait: edge blue at the top, fading to the pale tint. No text sits on it. */
+.gla-sky {
+  background-image: linear-gradient(180deg, var(--gla-sky-edge), var(--gla-sky-mid) 55%, var(--gla-sky-pale));
+}
+
+/* ---------- Tickets on a coloured band (the contact section) ---------- */
+
+/* Both panels take the band's surface, and the shadow is a shade of the band instead of the page text colour. */
+.pass-band {
+  filter: drop-shadow(0 10px 18px color-mix(in srgb, var(--band-bg-end) 55%, transparent));
+}
+.pass-band .pass-top,
+.pass-band .pass-bottom {
+  background-color: var(--band-surface);
+}
+
+/* ---------- Tickets without a lower stub ---------- */
+
+/* A pass with no stub is one rounded panel: no notches, no tear line. */
+.pass-single .pass-top {
+  border-radius: var(--radius-xl);
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* ---------- Experience: levels (Arcade) ---------- */
+
+.exp-levels {
+  --level-tile: 3.5rem;
+  counter-reset: exp-level;
+}
+.exp-levels > li {
+  counter-increment: exp-level;
+}
+.exp-level-tile {
+  display: grid;
+  place-items: center;
+  width: var(--level-tile);
+  height: var(--level-tile);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: var(--display-weight, 800);
+  font-variant-numeric: tabular-nums;
+}
+.exp-level-tile::before {
+  content: counter(exp-level, decimal-leading-zero);
+}
+@media (min-width: 640px) {
+  .exp-levels {
+    --level-tile: 4.5rem;
+  }
+  .exp-level-tile {
+    font-size: 1.5rem;
+  }
+}
+
+/* ---------- Experience: route (Voyage) ---------- */
+
+/*
+ * A dashed line with a ring for every stop. On a narrow screen the line runs
+ * down the left edge with the period above each card; from 768px the period
+ * moves to the left of the line and the card to the right.
+ */
+.exp-route {
+  --route-ring: 1.125rem;
+  --route-period: 9rem;
+  --route-gap: 2.5rem;
+  --route-top: 0.1rem;
+  --route-x: calc(var(--route-ring) / 2);
+  position: relative;
+  display: grid;
+  gap: var(--route-gap);
+}
+/* One dashed segment from each ring down to the next, so the line starts at the first stop and ends at the last. */
+.exp-route > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block-start: calc(var(--route-top) + var(--route-ring));
+  inset-block-end: calc(-1 * (var(--route-gap) + var(--route-top)));
+  inset-inline-start: calc(var(--route-x) - 1px);
+  border-inline-start: 2px dashed color-mix(in oklab, var(--color-primary) 50%, transparent);
+}
+.exp-route > li {
+  position: relative;
+  display: grid;
+  gap: 0.5rem;
+  padding-inline-start: calc(var(--route-ring) + 1rem);
+}
+.exp-route > li::before {
+  content: "";
+  position: absolute;
+  inset-block-start: var(--route-top);
+  inset-inline-start: 0;
+  width: var(--route-ring);
+  height: var(--route-ring);
+  border-radius: var(--radius-full);
+  border: 3px solid var(--color-primary);
+  background: var(--color-bg);
+}
+.exp-route > li:first-child::before {
+  background: var(--color-primary);
+}
+@media (min-width: 768px) {
+  .exp-route {
+    --route-x: calc(var(--route-period) + 1.5rem + var(--route-ring) / 2);
+  }
+  .exp-route > li {
+    grid-template-columns: var(--route-period) minmax(0, 1fr);
+    column-gap: calc(3rem + var(--route-ring));
+    align-items: start;
+    padding-inline-start: 0;
+  }
+  .exp-route > li::before {
+    inset-inline-start: calc(var(--route-period) + 1.5rem);
+  }
+  .exp-route-period {
+    text-align: end;
+  }
+}
+
+/* ---------- Contact: postcard (Meadow) ---------- */
+
+/* The airmail stripe along the top edge. */
+.postcard-stripe {
+  height: 0.5rem;
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--band-highlight) 0 0.75rem,
+    transparent 0.75rem 1.5rem,
+    var(--band-text) 1.5rem 2.25rem,
+    transparent 2.25rem 3rem
+  );
+}
+/* The stamp: a dashed frame with a ring in it. Decorative only. */
+.postcard-stamp {
+  display: block;
+  flex-shrink: 0;
+  width: 3.5rem;
+  aspect-ratio: 4 / 5;
+  border: 2px dashed var(--band-highlight);
+  border-radius: var(--radius-sm);
+  background: radial-gradient(circle at 50% 45%, transparent 0 0.55rem, var(--band-highlight) 0.55rem 0.7rem, transparent 0.7rem);
+}
+
+/* ---------- Lineup: the form card is white on the blue band ---------- */
+
+/*
+ * The band's own button is white, which would vanish on this white card, so
+ * inside the card the template keeps its normal buttons. The selector is the
+ * band rule plus the panel, which makes it the more specific of the two.
+ */
+html[data-template="lineup"] main[data-skin-contact="band"] #contact .band-panel :is(.ui-btn-primary, .ui-btn-glass):not(.glass *) {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-color: var(--color-primary);
+}
+html[data-template="lineup"] main[data-skin-contact="band"] #contact .band-panel .ui-btn-secondary:not(.glass *) {
+  background: transparent;
+  color: var(--band-on-surface);
+  border-color: var(--band-on-surface);
+}

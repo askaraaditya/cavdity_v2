@@ -1,0 +1,9 @@
+
+Running 4 tests using 1 worker
+
+[1/4] [chromium] › tests/quality/links.spec.ts:8:7 › links, crawler files and the not-found page › internal and external links
+[2/4] [chromium] › tests/quality/links.spec.ts:44:9 › links, crawler files and the not-found page › /robots.txt
+[3/4] [chromium] › tests/quality/links.spec.ts:44:9 › links, crawler files and the not-found page › /sitemap.xml
+[4/4] [chromium] › tests/quality/links.spec.ts:51:7 › links, crawler files and the not-found page › a missing page answers 404 with the not-found page
+  4 passed (2.2s)
+exit=0 seconds=3

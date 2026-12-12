@@ -1,0 +1,10 @@
+
+Running 5 tests using 1 worker
+
+[1/5] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › voltage
+[2/5] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › folio
+[3/5] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › float
+[4/5] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › glacier
+[5/5] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › voyage
+  5 passed (2.6m)
+exit=0 seconds=158

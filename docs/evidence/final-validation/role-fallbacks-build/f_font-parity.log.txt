@@ -1,0 +1,26 @@
+
+Running 19 tests using 1 worker
+
+[1/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › classic
+[2/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › canopy
+[3/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sendapp
+[4/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › pipe
+[5/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sketch
+[6/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › cape
+[7/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voltage
+[8/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › atelier
+[9/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › cobalt
+[10/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › crimson
+[11/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › folio
+[12/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › ember
+[13/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › float
+[14/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › showcase
+[15/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › arcade
+[16/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › lineup
+[17/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › glacier
+[18/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › meadow
+[19/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voyage
+  Slow test file: [chromium] › tests/quality/font-parity.spec.ts (30.2m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  19 passed (30.3m)
+exit=0 seconds=1822

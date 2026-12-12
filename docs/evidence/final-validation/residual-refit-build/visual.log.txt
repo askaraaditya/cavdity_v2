@@ -1,0 +1,15 @@
+
+Running 10 tests using 1 worker
+
+[1/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voltage light
+[2/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voltage dark
+[3/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › folio light
+[4/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › folio dark
+[5/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › float light
+[6/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › float dark
+[7/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › glacier light
+[8/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › glacier dark
+[9/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voyage light
+[10/10] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voyage dark
+  10 passed (1.8m)
+exit=0 seconds=109

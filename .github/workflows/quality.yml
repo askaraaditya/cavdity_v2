@@ -1,0 +1,72 @@
+# Runs the project's own checks on every push and pull request.
+#
+# STATUS: NOT VERIFIED. This workflow was written and checked for syntax only. It has not been run on GitHub, because the
+# project was built outside a GitHub repository. The commands it runs are the same ones that were run locally (see
+# docs/QUALITY-GATE.md); the first run on GitHub is the first proof that it works there.
+name: quality
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static:
+    name: Static gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # The Cypress binary is not needed for these checks and is not downloaded.
+      CYPRESS_INSTALL_BINARY: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Typecheck, lint, design check, contrast, svg, assets, fonts, font registry, font display, unit tests, npm audit.
+      - run: node scripts/quality-gate.mjs --only static
+
+  build:
+    name: Production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    needs: static
+    env:
+      CYPRESS_INSTALL_BINARY: "0"
+      DATABASE_URL: postgresql://postgres@localhost:5432/cavdity_ci
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          # A throwaway database that lives for this job only and is reachable only from the runner, so it needs no password.
+          POSTGRES_HOST_AUTH_METHOD: trust
+          POSTGRES_DB: cavdity_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Create a throwaway signing secret for this build only
+        run: |
+          signing_value="$(openssl rand -base64 32)"
+          echo "::add-mask::${signing_value}"
+          echo "AUTH_SECRET=${signing_value}" >> "$GITHUB_ENV"
+      - run: npm run db:migrate
+      - run: npm run build

@@ -1,0 +1,36 @@
+[ember] web scans 48s, grids ['gate', 'off', 'win'], 4 rounds on 3 pages
+[ember] r00 title    {"s": 1.0363, "sp": 0.78, "c_s": 0.9272, "c_V": 0.78, "c_n": 0.934, "c_D": 1.0} gate: 1 [1032] | off: 0 [] | win: 0 []
+[ember] r00 (outside the roles: [416, 512, 720, 1056, 1060])  [150s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: span.inline-block. "&" [720]
+[ember]       outside key: span.inline-block. "Aditya" [720]
+[ember]       outside key: span.inline-block. "Designer" [720]
+[ember]       outside key: span.inline-block. "Engineer" [720]
+[ember] r01 title    {"s": 1.03, "sp": 0.78, "c_s": 0.9037, "c_V": 0.78, "c_n": 0.9723, "c_D": 1.0406} gate: 1 [1032] | off: 0 [] | win: 0 []
+[ember] r01 (outside the roles: [416, 512, 720, 1056, 1060])  [150s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: span.inline-block. "&" [720]
+[ember]       outside key: span.inline-block. "Aditya" [720]
+[ember]       outside key: span.inline-block. "Designer" [720]
+[ember]       outside key: span.inline-block. "Engineer" [720]
+[ember] r02 title    {"s": 1.0355, "sp": 0.78, "c_s": 0.9275, "c_V": 0.78, "c_n": 0.9379, "c_D": 1.0} gate: 1 [1032] | off: 0 [] | win: 0 []
+[ember] r02 (outside the roles: [416, 512, 1056, 1060])  [150s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1056]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1060]
+[ember] r03 title    {"s": 1.0294, "sp": 0.78, "c_s": 0.9062, "c_V": 0.78, "c_n": 0.9747, "c_D": 1.0368} gate: 1 [1032] | off: 0 [] | win: 0 []
+[ember] r03 (outside the roles: [320, 416, 512, 720, 1056, 1060])  [199s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: span.inline-block. "&" [720]
+[ember]       outside key: span.inline-block. "Aditya" [320, 720]
+[ember]       outside key: span.inline-block. "Designer" [720]
+[ember]       outside key: span.inline-block. "Engineer" [720]
+== best per role (fewest widths on the first grid)
+[ember] best title    {"s": 1.0294, "sp": 0.78, "c_s": 0.9062, "c_V": 0.78, "c_n": 0.9747, "c_D": 1.0368}: gate 1 | off 0 | win 0
+[ember] best title    {"s": 1.03, "sp": 0.78, "c_s": 0.9037, "c_V": 0.78, "c_n": 0.9723, "c_D": 1.0406}: gate 1 | off 0 | win 0
+[ember] best title    {"s": 1.0355, "sp": 0.78, "c_s": 0.9275, "c_V": 0.78, "c_n": 0.9379, "c_D": 1.0}: gate 1 | off 0 | win 0
+[ember] best title    {"s": 1.0363, "sp": 0.78, "c_s": 0.9272, "c_V": 0.78, "c_n": 0.934, "c_D": 1.0}: gate 1 | off 0 | win 0

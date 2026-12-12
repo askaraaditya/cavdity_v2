@@ -1,0 +1,87 @@
+PASS services: new form opens
+PASS services: created and stored as published  [4c0f24fe-fe91-44c7-8f60-ae63106e5b19|PUBLISHED|]
+PASS services: appears in the admin list
+PASS pricing: new form opens
+PASS pricing: created and stored as published  [edf796af-b45a-4aa1-b4c4-46d8c31c441a|PUBLISHED|Rp 1.500.000]
+PASS pricing: appears in the admin list
+PASS process: new form opens
+PASS process: created and stored as published  [37af981d-872a-4765-923c-a5cef9977646|PUBLISHED|]
+PASS process: appears in the admin list
+PASS faq: new form opens
+PASS faq: created and stored as published  [08a4a4fd-a501-4d20-8cf0-67e3096cad14|PUBLISHED|]
+PASS faq: appears in the admin list
+PASS arcade/services: published item shows on the public page
+PASS arcade/services: points show
+PASS arcade/pricing: published item shows on the public page
+PASS arcade/pricing: price shows
+PASS arcade/pricing: points show
+PASS arcade/process: published item shows on the public page
+PASS arcade/process: points show
+PASS arcade/faq: published item shows on the public page
+PASS lineup/services: published item shows on the public page
+PASS lineup/services: points show
+PASS lineup/pricing: published item shows on the public page
+PASS lineup/pricing: price shows
+PASS lineup/pricing: points show
+PASS lineup/process: published item shows on the public page
+PASS lineup/process: points show
+PASS lineup/faq: published item shows on the public page
+PASS glacier/services: published item shows on the public page
+PASS glacier/services: points show
+PASS glacier/pricing: published item shows on the public page
+PASS glacier/pricing: price shows
+PASS glacier/pricing: points show
+PASS glacier/process: published item shows on the public page
+PASS glacier/process: points show
+PASS glacier/faq: published item shows on the public page
+PASS meadow/services: published item shows on the public page
+PASS meadow/services: points show
+PASS meadow/pricing: published item shows on the public page
+PASS meadow/pricing: price shows
+PASS meadow/pricing: points show
+PASS meadow/process: published item shows on the public page
+PASS meadow/process: points show
+PASS meadow/faq: published item shows on the public page
+PASS voyage/services: published item shows on the public page
+PASS voyage/services: points show
+PASS voyage/pricing: published item shows on the public page
+PASS voyage/pricing: price shows
+PASS voyage/pricing: points show
+PASS voyage/process: published item shows on the public page
+PASS voyage/process: points show
+PASS voyage/faq: published item shows on the public page
+PASS services: edit form is filled
+PASS services: edit saved  [ZQ-services edited]
+PASS pricing: edit form is filled
+PASS pricing: edit saved  [ZQ-pricing edited]
+PASS process: edit form is filled
+PASS process: edit saved  [ZQ-process edited]
+PASS faq: edit form is filled
+PASS faq: edit saved  [ZQ-faq edited]
+PASS arcade/services: edited title replaces the old one
+PASS arcade/pricing: edited title replaces the old one
+PASS arcade/process: edited title replaces the old one
+PASS arcade/faq: edited title replaces the old one
+PASS voyage/services: edited title replaces the old one
+PASS voyage/pricing: edited title replaces the old one
+PASS voyage/process: edited title replaces the old one
+PASS voyage/faq: edited title replaces the old one
+PASS services: a draft is hidden from visitors
+PASS pricing: a draft is hidden from visitors
+PASS process: a draft is hidden from visitors
+PASS faq: a draft is hidden from visitors
+PASS services: publishing again brings it back
+PASS pricing: publishing again brings it back
+PASS process: publishing again brings it back
+PASS faq: publishing again brings it back
+PASS a missing title is not saved
+PASS a javascript: button link is refused
+PASS markup in a title is shown as text, never run  [pwned=False injected=0]
+PASS the FAQ structured data escapes markup (no raw angle brackets) and still parses
+PASS markup in a title is escaped in the admin list too
+PASS the delete control is on the row
+PASS an item can be deleted from the admin list  [2 -> 1]
+PASS projects, skills, testimonials and timeline were not touched  [{'projects': '4', 'skills': '24', 'testimonials': '0', 'timeline_entries': '3'} vs {'projects': '4', 'skills': '24', 'testimonials': '0', 'timeline_entries': '3'}]
+PASS no uncaught page errors in the admin
+
+85 passed, 0 failed

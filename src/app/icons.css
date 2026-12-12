@@ -1,0 +1,204 @@
+/*
+ * Icon and illustration tokens.
+ *
+ * One set of built-in icons has to look right in nineteen templates and four
+ * themes, so the geometry is fixed and only these four numbers change per
+ * template: the stroke weight, how line ends are capped, how corners are
+ * joined, and how strongly closed shapes are tinted (0 is a pure outline).
+ * Components never set a stroke width themselves; they use <Icon>, which
+ * reads these tokens (src/components/icons/Icon.tsx).
+ *
+ * Sizes are fixed by purpose in Icon.tsx (inline 14, sm 16, md 20, nav 24,
+ * lg 32, feature 64). A line that is right at 24px is too heavy at 64px and
+ * too faint at 14px, so each tier scales the stroke to keep the same look.
+ */
+
+:root {
+  --icon-stroke: 1.75;
+  --icon-cap: round;
+  --icon-join: round;
+  --icon-tint: 0;
+
+  /* Stroke multiplier per size tier. */
+  --icon-scale-inline: 1.2;
+  --icon-scale-sm: 1.1;
+  --icon-scale-lg: 0.95;
+  --icon-scale-feature: 0.7;
+
+  /* Illustrations draw with these, so they follow the theme and the colour mode. */
+  --art-line: var(--color-text-muted);
+  --art-line-strong: var(--color-text);
+  --art-accent: var(--color-primary);
+  --art-surface: var(--color-bg-elevated);
+  --art-wash: color-mix(in oklab, var(--color-primary) 12%, transparent);
+}
+
+/* Classic follows its theme; every other template sets its own values below. */
+html:not([data-template])[data-theme="brutal"] {
+  --icon-stroke: 2.2;
+  --icon-cap: square;
+  --icon-join: miter;
+}
+
+html:not([data-template])[data-theme="aurora"] {
+  --icon-tint: 0.16;
+}
+
+html:not([data-template])[data-theme="editorial"] {
+  --icon-stroke: 1.25;
+  --icon-cap: butt;
+  --icon-join: miter;
+}
+
+html[data-template="canopy"] {
+  --icon-tint: 0.12;
+}
+
+html[data-template="sendapp"] {
+  --icon-stroke: 2.2;
+  --icon-tint: 0.22;
+}
+
+html[data-template="pipe"] {
+  --icon-tint: 0.12;
+}
+
+html[data-template="sketch"] {
+  --icon-stroke: 1.5;
+  --icon-tint: 0.1;
+}
+
+html[data-template="cape"] {
+  --icon-stroke: 1.5;
+  --icon-tint: 0.14;
+}
+
+html[data-template="voltage"] {
+  --icon-stroke: 1.9;
+  --icon-cap: square;
+  --icon-join: miter;
+}
+
+html[data-template="atelier"] {
+  --icon-stroke: 1.25;
+}
+
+html[data-template="cobalt"] {
+  --icon-stroke: 2.1;
+  --icon-cap: square;
+  --icon-join: miter;
+}
+
+html[data-template="crimson"] {
+  --icon-stroke: 1.4;
+  --icon-cap: butt;
+  --icon-join: miter;
+}
+
+html[data-template="folio"] {
+  --icon-stroke: 2;
+  --icon-tint: 0.16;
+}
+
+html[data-template="ember"] {
+  --icon-tint: 0.14;
+}
+
+html[data-template="float"] {
+  --icon-stroke: 1.25;
+  --icon-cap: butt;
+  --icon-join: miter;
+  --icon-tint: 0.08;
+}
+
+html[data-template="showcase"] {
+  --icon-stroke: 2;
+  --icon-cap: square;
+  --icon-join: miter;
+  --icon-tint: 0.18;
+}
+
+html[data-template="arcade"] {
+  --icon-stroke: 2.25;
+  --icon-cap: round;
+  --icon-join: round;
+  --icon-tint: 0.22;
+}
+
+html[data-template="lineup"] {
+  --icon-stroke: 1.5;
+  --icon-cap: round;
+  --icon-join: round;
+  --icon-tint: 0;
+}
+
+html[data-template="glacier"] {
+  --icon-stroke: 1.75;
+  --icon-cap: round;
+  --icon-join: round;
+  --icon-tint: 0.1;
+}
+
+html[data-template="meadow"] {
+  --icon-stroke: 1.4;
+  --icon-cap: round;
+  --icon-join: round;
+  --icon-tint: 0.06;
+}
+
+html[data-template="voyage"] {
+  --icon-stroke: 1.9;
+  --icon-cap: round;
+  --icon-join: round;
+  --icon-tint: 0.12;
+}
+
+.icon {
+  stroke-width: var(--icon-stroke);
+  stroke-linecap: var(--icon-cap);
+  stroke-linejoin: var(--icon-join);
+}
+
+.icon[data-icon-size="inline"] {
+  stroke-width: calc(var(--icon-stroke) * var(--icon-scale-inline));
+}
+
+.icon[data-icon-size="sm"] {
+  stroke-width: calc(var(--icon-stroke) * var(--icon-scale-sm));
+}
+
+.icon[data-icon-size="lg"] {
+  stroke-width: calc(var(--icon-stroke) * var(--icon-scale-lg));
+}
+
+.icon[data-icon-size="feature"] {
+  stroke-width: calc(var(--icon-stroke) * var(--icon-scale-feature));
+}
+
+/* Closed shapes the icon marks as tintable get a soft fill in the templates that ask for one. */
+.icon .icon-tinted {
+  fill: currentColor;
+  fill-opacity: var(--icon-tint);
+}
+
+/* Illustrations: strokes follow the template weight, scaled for their large size. */
+.art {
+  stroke-width: calc(var(--icon-stroke) * var(--icon-scale-feature));
+  stroke-linecap: var(--icon-cap);
+  stroke-linejoin: var(--icon-join);
+}
+
+/*
+ * Windows high-contrast mode redraws colours itself; keep strokes visible there.
+ * forced-color-adjust is left at its default so the system palette applies.
+ */
+@media (forced-colors: active) {
+  .icon,
+  .art {
+    stroke: CanvasText;
+  }
+
+  .brand-mark {
+    fill: CanvasText;
+  }
+}

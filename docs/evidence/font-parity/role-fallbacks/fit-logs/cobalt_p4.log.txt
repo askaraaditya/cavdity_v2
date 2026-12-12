@@ -1,0 +1,12 @@
+[cobalt] web scans 38s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[cobalt] r00 tag      {"s": 1.0368, "sp": 0.9076, "c_B": 0.8376, "c_E": 0.8} gate: 0 [] | off: 0 [] | win: 0 []
+[cobalt] r00 note     {"s": 0.99, "sp": 0.9}                               gate: 0 [] | off: 1 [972] | win: 0 []
+[cobalt] r00 (outside the roles: [])  [85s]
+[cobalt] r01 tag      {"s": 1.0399, "sp": 0.8647, "c_B": 0.8029, "c_E": 0.8} gate: 0 [] | off: 0 [] | win: 0 []
+[cobalt] r01 note     {"s": 0.98, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[cobalt] r01 (outside the roles: [])  [85s]
+== best per role (fewest widths on the first grid)
+[cobalt] best tag      {"s": 1.0368, "sp": 0.9076, "c_B": 0.8376, "c_E": 0.8}: gate 0 | off 0 | win 0
+[cobalt] best tag      {"s": 1.0399, "sp": 0.8647, "c_B": 0.8029, "c_E": 0.8}: gate 0 | off 0 | win 0
+[cobalt] best note     {"s": 0.99, "sp": 0.9}: gate 0 | off 1 | win 0
+[cobalt] best note     {"s": 0.98, "sp": null}: gate 0 | off 0 | win 0

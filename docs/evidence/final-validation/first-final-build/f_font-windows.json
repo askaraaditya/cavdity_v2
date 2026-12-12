@@ -1,0 +1,778 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/claude/cavdity-portfolio/node_modules/.bin/playwright",
+      "test",
+      "tests/quality/font-windows.spec.ts",
+      "--reporter=json,line"
+    ],
+    "configFile": "/home/claude/cavdity-portfolio/playwright.config.ts",
+    "rootDir": "/home/claude/cavdity-portfolio/tests/quality",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/home/claude/cavdity-portfolio/tests/quality/global-setup.ts",
+    "globalTeardown": "/home/claude/cavdity-portfolio/tests/quality/global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/claude/cavdity-portfolio/quality-report/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/claude/cavdity-portfolio/tests/quality",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 1200000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ],
+      [
+        "line"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "font-windows.spec.ts",
+      "file": "font-windows.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "font swap scan across widths",
+          "file": "font-windows.spec.ts",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "classic",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:54:32.618Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-133e0c6f0b8bf00d16d9",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "canopy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30959,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:55:02.470Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-d970dd060570f3f234c3",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "sendapp",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28241,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:55:33.472Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-505333c8f8531046d681",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "pipe",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30409,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:56:01.729Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-e2a84eb8189ddbd571a5",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "sketch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28220,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:56:32.188Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-f62f939b986a18d34010",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "cape",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29931,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:57:00.419Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-25c0f9e325e11d032d30",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "voltage",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30987,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:57:30.404Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-30e8f7151344f2270fbf",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "atelier",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29642,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:58:01.416Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-8adb07d9334fbd6c0a17",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "cobalt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29492,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:58:31.091Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-2ac7457e187989bff452",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "crimson",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30784,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:59:00.599Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-8e4d12b2733e74aaf26b",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "folio",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27514,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:59:31.424Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-191fd7c19c6a2e558527",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "ember",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 29380,
+                      "error": {
+                        "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=1180x900 test=font-swap-scan component=svg | div.relative screenshot=quality-report/screenshots/ember-light-1180-font-swap.png\u001b[39m\n\u001b[31m+     layout shift 0.1313 is above 0.1 when the web fonts arrive late; largest single shift 0.1313\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=1180x900 test=font-swap-scan component=svg | div.relative screenshot=quality-report/screenshots/ember-light-1180-font-swap.png\u001b[39m\n\u001b[31m+     layout shift 0.1313 is above 0.1 when the web fonts arrive late; largest single shift 0.1313\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-windows.spec.ts:52:7",
+                        "location": {
+                          "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                          "column": 80,
+                          "line": 38
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                            "column": 80,
+                            "line": 38
+                          },
+                          "message": "Error: 1 problem(s) found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 4\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"template=ember mode=light viewport=1180x900 test=font-swap-scan component=svg | div.relative screenshot=quality-report/screenshots/ember-light-1180-font-swap.png\u001b[39m\n\u001b[31m+     layout shift 0.1313 is above 0.1 when the web fonts arrive late; largest single shift 0.1313\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n   at support/findings.ts:38\n\n  36 |     await testInfo.attach(\"findings.json\", { body: JSON.stringify(findings, null, 2), contentType: \"application/json\" });\n  37 |   }\n> 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);\n     |                                                                                ^\n  39 | }\n  40 |\n  41 | const METRICS_PATH = join(\"quality-report\", \"metrics.jsonl\");\n    at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)\n    at /home/claude/cavdity-portfolio/tests/quality/font-windows.spec.ts:52:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T08:59:58.954Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "findings.json",
+                          "contentType": "application/json",
+                          "body": "WwogIHsKICAgICJ0ZW1wbGF0ZSI6ICJlbWJlciIsCiAgICAibW9kZSI6ICJsaWdodCIsCiAgICAidmlld3BvcnQiOiAiMTE4MHg5MDAiLAogICAgInRlc3QiOiAiZm9udC1zd2FwLXNjYW4iLAogICAgImNvbXBvbmVudCI6ICJzdmcgfCBkaXYucmVsYXRpdmUiLAogICAgIm1lc3NhZ2UiOiAibGF5b3V0IHNoaWZ0IDAuMTMxMyBpcyBhYm92ZSAwLjEgd2hlbiB0aGUgd2ViIGZvbnRzIGFycml2ZSBsYXRlOyBsYXJnZXN0IHNpbmdsZSBzaGlmdCAwLjEzMTMiLAogICAgInNjcmVlbnNob3QiOiAicXVhbGl0eS1yZXBvcnQvc2NyZWVuc2hvdHMvZW1iZXItbGlnaHQtMTE4MC1mb250LXN3YXAucG5nIgogIH0KXQ=="
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-windows-font-swap-scan-across-widths-ember-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/claude/cavdity-portfolio/quality-report/artifacts/font-windows-font-swap-scan-across-widths-ember-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/claude/cavdity-portfolio/tests/quality/support/findings.ts",
+                        "column": 80,
+                        "line": 38
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-f10ab95f28e6c0def3d4",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "float",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27388,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:00:31.753Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-5dc9b406bd2f5779103c",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "showcase",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27468,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:00:59.252Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-76759ba96a9468bf133b",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "arcade",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27747,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:01:26.730Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-d3ae868bf45883c92a74",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "lineup",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28566,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:01:54.492Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-068ebf797014dfa2ad5b",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "glacier",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28273,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:02:23.076Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-755453bbeccb09df83e3",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "meadow",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 27926,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:02:51.362Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-69bd19d1c97b89dad878",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            },
+            {
+              "title": "voyage",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1200000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29789,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T09:03:19.306Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37ea9b36c0506d381e5f-8c4f47d1038f8ded6db1",
+              "file": "font-windows.spec.ts",
+              "line": 18,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T08:54:32.068Z",
+    "duration": 557410.6429999999,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,393 @@
+/* ==========================================================================
+   SCROLL BEHAVIOUR
+
+   Three things move while a visitor scrolls, and each has its own switch in
+   the admin (Appearance > Motion):
+
+   1. Entrance effect   content eases into place as it scrolls into view.
+                        Twelve characters, one per template; the admin can
+                        pin a different one. Driven by <Reveal> (a shared
+                        IntersectionObserver) and the keyframes below.
+   2. Depth             images drift inside their frames (parallax) and a line
+                        draws itself down the page. Both follow the scroll
+                        position and only use transform and opacity.
+   3. Scrollbar         the bar itself is themed from the colour tokens.
+
+   Rules every effect follows:
+   - Progressive enhancement. Content is visible in the server HTML. A node is
+     only hidden once script has run and the node is below the fold, so no
+     JavaScript, print and search crawlers all see the full page.
+   - Nothing is left behind. Every keyframe uses animation-fill-mode:
+     backwards, so after the animation the element is back to its own style.
+     No lingering filter, clip-path or opacity (those would make the element a
+     backdrop root and stop glass cards inside it from blurring).
+   - Only transform, opacity and (for wipes) clip-path are animated, so
+     scrolling stays on the compositor and never forces layout.
+   - Reduced motion and the admin's "off" level switch all of it off; "subtle"
+     replaces every effect with one short fade.
+   ========================================================================== */
+
+:root {
+  /* Distances, durations and easings shared by every effect. */
+  --scroll-distance: 28px;
+  --scroll-distance-long: 56px;
+  --scroll-duration: 0.7s;
+  --scroll-duration-long: 1.1s;
+  --scroll-duration-quick: 0.5s;
+  --scroll-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --scroll-ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --scroll-ease-sharp: cubic-bezier(0.7, 0, 0.2, 1);
+  --scroll-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Parallax: how far an image drifts inside its frame, and the scale that hides the frame's edges while it does. */
+  --parallax-shift: 5%;
+  --parallax-scale: 1.12;
+
+  /* The self-drawing line. Width is in the stroke's own units (its box is about 1300 wide), not px. */
+  --scroll-trail-width: 20;
+  --scroll-trail-opacity: 0.4;
+  --scroll-trail-cap: round;
+  --scroll-trail-join: round;
+  /* The page's content column (Container "content" is max-w-6xl, 72rem) and the soft edge where the line fades out beside it. */
+  --scroll-trail-column: 72rem;
+  --scroll-trail-fade: 1.5rem;
+
+  /* The effect every node uses until the active one below says otherwise. */
+  --reveal-name: reveal-rise;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-out);
+}
+
+/* ---------- Which effect is active (set from the admin on <html>) ---------- */
+
+html[data-scroll-effect="rise"] {
+  --reveal-name: reveal-rise;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-out);
+}
+html[data-scroll-effect="zoom"] {
+  --reveal-name: reveal-zoom;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-soft);
+  --scroll-trail-width: 22;
+}
+html[data-scroll-effect="stamp"] {
+  --reveal-name: reveal-stamp;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-out);
+  --scroll-trail-width: 30;
+  --scroll-trail-cap: butt;
+  --scroll-trail-join: miter;
+}
+html[data-scroll-effect="slide"] {
+  --reveal-name: reveal-slide-left;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-out);
+}
+html[data-scroll-effect="pop"] {
+  --reveal-name: reveal-pop;
+  --reveal-duration: var(--scroll-duration-quick);
+  --reveal-ease: var(--scroll-ease-out);
+  --scroll-trail-width: 26;
+}
+html[data-scroll-effect="wipe"] {
+  --reveal-name: reveal-wipe;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-sharp);
+}
+html[data-scroll-effect="snap"] {
+  --reveal-name: reveal-snap;
+  --reveal-duration: var(--scroll-duration-quick);
+  --reveal-ease: var(--scroll-ease-out);
+  --scroll-trail-width: 24;
+  --scroll-trail-cap: square;
+  --scroll-trail-join: miter;
+}
+html[data-scroll-effect="drift"] {
+  --reveal-name: reveal-drift;
+  --reveal-duration: var(--scroll-duration-long);
+  --reveal-ease: var(--scroll-ease-soft);
+  --scroll-trail-width: 6;
+  --scroll-trail-opacity: 0.55;
+}
+html[data-scroll-effect="curtain"] {
+  --reveal-name: reveal-curtain;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-sharp);
+}
+html[data-scroll-effect="tilt"] {
+  --reveal-name: reveal-tilt;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-out);
+  --scroll-trail-width: 12;
+}
+html[data-scroll-effect="slice"] {
+  --reveal-name: reveal-slice;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-sharp);
+  --scroll-trail-width: 28;
+  --scroll-trail-cap: square;
+  --scroll-trail-join: miter;
+}
+html[data-scroll-effect="swing"] {
+  --reveal-name: reveal-swing;
+  --reveal-duration: var(--scroll-duration);
+  --reveal-ease: var(--scroll-ease-spring);
+}
+
+/* "Subtle" motion: one short fade whatever the effect. Two attributes beat the one above. */
+html[data-motion="subtle"][data-scroll-effect] {
+  --reveal-name: reveal-subtle;
+  --reveal-duration: 0.35s;
+  --reveal-ease: var(--scroll-ease-out);
+}
+
+/* ---------- The reveal itself ---------- */
+
+/* Below the fold and waiting. Set by <Reveal> in the browser, never in the server HTML. */
+[data-reveal="pending"] {
+  opacity: 0;
+}
+
+/* Scrolled into view: play the active effect once, then <Reveal> marks the node done. */
+[data-reveal="shown"] {
+  animation: var(--reveal-name) var(--reveal-duration) var(--reveal-ease) var(--reveal-delay, 0s) backwards;
+}
+
+/* Slide alternates direction so a grid fans in from both sides. */
+html[data-scroll-effect="slide"] [data-reveal="shown"]:nth-child(even) {
+  animation-name: reveal-slide-right;
+}
+
+@keyframes reveal-subtle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+}
+
+@keyframes reveal-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--scroll-distance), 0);
+  }
+}
+
+@keyframes reveal-zoom {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0) scale(0.94);
+  }
+}
+
+/* Drops in a little turned, overshoots, settles: a rubber stamp. */
+@keyframes reveal-stamp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 36px, 0) rotate(-1.5deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -4px, 0) rotate(0.4deg);
+  }
+}
+
+@keyframes reveal-slide-left {
+  from {
+    opacity: 0;
+    transform: translate3d(-48px, 0, 0);
+  }
+}
+
+@keyframes reveal-slide-right {
+  from {
+    opacity: 0;
+    transform: translate3d(48px, 0, 0);
+  }
+}
+
+@keyframes reveal-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes reveal-wipe {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes reveal-snap {
+  0% {
+    opacity: 0;
+    transform: translate3d(-24px, 0, 0) skewX(-6deg);
+  }
+  55% {
+    opacity: 1;
+    transform: translate3d(5px, 0, 0) skewX(1deg);
+  }
+}
+
+@keyframes reveal-drift {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--scroll-distance-long), 0);
+  }
+}
+
+@keyframes reveal-curtain {
+  from {
+    opacity: 0;
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes reveal-tilt {
+  from {
+    opacity: 0;
+    transform: perspective(900px) translate3d(0, 24px, 0) rotateX(12deg);
+    transform-origin: 50% 100%;
+  }
+}
+
+/* Both polygons have four points so the browser can interpolate between them. */
+@keyframes reveal-slice {
+  from {
+    opacity: 0;
+    clip-path: polygon(0 0, 0 0, -30% 100%, -30% 100%);
+  }
+  to {
+    opacity: 1;
+    clip-path: polygon(0 0, 130% 0, 100% 100%, -30% 100%);
+  }
+}
+
+@keyframes reveal-swing {
+  from {
+    opacity: 0;
+    transform: translate3d(-24px, 40px, 0) rotate(-3deg);
+    transform-origin: 0 100%;
+  }
+}
+
+/* ---------- Depth: parallax ----------
+   An image inside an overflow-hidden frame drifts as the frame crosses the
+   screen. The browser runs it from the scroll position (a CSS view timeline),
+   so there is no scroll handler and nothing on the main thread. Browsers
+   without view timelines simply show the still image. */
+
+@keyframes parallax-frame {
+  from {
+    transform: translate3d(0, calc(var(--parallax-shift) * -1), 0) scale(var(--parallax-scale));
+  }
+  to {
+    transform: translate3d(0, var(--parallax-shift), 0) scale(var(--parallax-scale));
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-scroll-depth="on"][data-motion="full"] [data-parallax="frame"] {
+      animation: parallax-frame linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+}
+
+/* ---------- The self-drawing line ----------
+   It is drawn in the margins only: a mask clears the content column, so the
+   line is never behind text (a visible line under small text cannot keep AA
+   contrast for every theme: see docs/ARCHITECTURE.md, "Scroll behaviour").
+   The mask fades over a short distance, so the line seems to slip behind the
+   content instead of being cut off. */
+
+.scroll-trail {
+  --trail-half-column: calc(var(--scroll-trail-column) / 2);
+  --trail-mask: linear-gradient(
+    to right,
+    #000 0,
+    #000 calc(50% - var(--trail-half-column) - var(--scroll-trail-fade)),
+    transparent calc(50% - var(--trail-half-column)),
+    transparent calc(50% + var(--trail-half-column)),
+    #000 calc(50% + var(--trail-half-column) + var(--scroll-trail-fade)),
+    #000 100%
+  );
+}
+
+/* The mask sits on each repeat, not on the whole run: a mask on a page-tall box
+   re-rasterises all of it whenever the stroke grows, while a mask per repeat
+   only redraws the one that is on screen (measured: about half the slow frames). */
+.scroll-trail-repeat {
+  -webkit-mask-image: var(--trail-mask);
+  mask-image: var(--trail-mask);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-trail {
+    display: none;
+  }
+}
+
+.scroll-trail-track,
+.scroll-trail-line {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: var(--scroll-trail-width);
+  stroke-linecap: var(--scroll-trail-cap);
+  stroke-linejoin: var(--scroll-trail-join);
+}
+
+.scroll-trail-track {
+  opacity: calc(var(--scroll-trail-opacity) * 0.35);
+}
+
+.scroll-trail-line {
+  opacity: var(--scroll-trail-opacity);
+}
+
+/* ---------- Scrollbar ---------- */
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, var(--color-text) 38%, transparent) transparent;
+}
+
+/* ---------- Never hide content from someone who cannot or must not see motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal="pending"] {
+    opacity: 1;
+  }
+  [data-reveal="shown"] {
+    animation: none;
+  }
+}
+
+html[data-motion="off"] [data-reveal="pending"] {
+  opacity: 1;
+}
+
+@media print {
+  [data-reveal="pending"] {
+    opacity: 1;
+  }
+  [data-reveal="shown"] {
+    animation: none;
+  }
+}

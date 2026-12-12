@@ -1,0 +1,42 @@
+[glacier] web scans 45s, grids ['gate', 'off', 'win'], 6 rounds on 3 pages
+[glacier] r00 intro    {"s": 0.99, "sp": 1.1}                               gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r00 sub      {"s": 1.0, "sp": 0.9}                                gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r00 name     {"s": 1.01, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r00 title    {"s": 1.0113, "sp": 1.0, "c_&": 0.9617}              gate: 7 [608, 744, 752, 760, 768, 776, 784] | off: 8 [604, 740, 748, 756, 764, 772, 780, 788] | win: 1 [768]
+[glacier] r00 (outside the roles: [])  [144s]
+[glacier] r01 intro    {"s": 0.98, "sp": 1.1}                               gate: 2 [336, 648] | off: 2 [532, 644] | win: 0 []
+[glacier] r01 sub      {"s": 0.99, "sp": 0.9}                               gate: 0 [] | off: 1 [780] | win: 0 []
+[glacier] r01 name     {"s": 1.0, "sp": null}                               gate: 1 [488] | off: 1 [484] | win: 0 []
+[glacier] r01 title    {"s": 1.0113, "sp": 1.12, "c_&": 0.9428}             gate: 12 [608, 744, 752, 760, 768, 776, 784, 792] | off: 12 [604, 612, 740, 748, 756, 764, 772, 780] | win: 2 [768, 820]
+[glacier] r01 (outside the roles: [])  [144s]
+[glacier] r02 intro    {"s": 0.985, "sp": 1.1}                              gate: 2 [336, 648] | off: 1 [532] | win: 0 []
+[glacier] r02 sub      {"s": 0.995, "sp": 0.9}                              gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r02 name     {"s": 1.005, "sp": null}                             gate: 1 [488] | off: 0 [] | win: 0 []
+[glacier] r02 (outside the roles: [])  [144s]
+[glacier] r03 intro    {"s": 0.995, "sp": 1.1}                              gate: 0 [] | off: 1 [420] | win: 0 []
+[glacier] r03 sub      {"s": 1.005, "sp": 0.9}                              gate: 1 [784] | off: 0 [] | win: 0 []
+[glacier] r03 name     {"s": 1.015, "sp": null}                             gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r03 (outside the roles: [])  [235s]
+[glacier] r04 intro    {"s": 1.0, "sp": 1.1}                                gate: 1 [536] | off: 2 [420, 652] | win: 0 []
+[glacier] r04 sub      {"s": 1.01, "sp": 0.9}                               gate: 1 [784] | off: 1 [788] | win: 0 []
+[glacier] r04 name     {"s": 1.02, "sp": null}                              gate: 0 [] | off: 1 [492] | win: 0 []
+[glacier] r04 (outside the roles: [])  [235s]
+[glacier] r05 intro    {"s": 0.99, "sp": 1.05}                              gate: 2 [336, 648] | off: 1 [532] | win: 0 []
+[glacier] r05 sub      {"s": 1.0, "sp": 0.85}                               gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r05 name     {"s": 1.01, "sp": 1.1}                               gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r05 (outside the roles: [])  [235s]
+== best per role (fewest widths on the first grid)
+[glacier] best intro    {"s": 0.995, "sp": 1.1}: gate 0 | off 1 | win 0
+[glacier] best intro    {"s": 0.99, "sp": 1.1}: gate 0 | off 0 | win 0
+[glacier] best intro    {"s": 1.0, "sp": 1.1}: gate 1 | off 2 | win 0
+[glacier] best intro    {"s": 0.99, "sp": 1.05}: gate 2 | off 1 | win 0
+[glacier] best sub      {"s": 1.0, "sp": 0.9}: gate 0 | off 0 | win 0
+[glacier] best sub      {"s": 1.0, "sp": 0.85}: gate 0 | off 0 | win 0
+[glacier] best sub      {"s": 0.995, "sp": 0.9}: gate 0 | off 0 | win 0
+[glacier] best sub      {"s": 0.99, "sp": 0.9}: gate 0 | off 1 | win 0
+[glacier] best name     {"s": 1.01, "sp": null}: gate 0 | off 0 | win 0
+[glacier] best name     {"s": 1.01, "sp": 1.1}: gate 0 | off 0 | win 0
+[glacier] best name     {"s": 1.015, "sp": null}: gate 0 | off 0 | win 0
+[glacier] best name     {"s": 1.02, "sp": null}: gate 0 | off 1 | win 0
+[glacier] best title    {"s": 1.0113, "sp": 1.0, "c_&": 0.9617}: gate 7 | off 8 | win 1
+[glacier] best title    {"s": 1.0113, "sp": 1.12, "c_&": 0.9428}: gate 12 | off 12 | win 2

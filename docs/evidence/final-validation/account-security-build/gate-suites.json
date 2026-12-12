@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "date": "2026-12-10T21:13:58.861Z",
+  "templates": "all",
+  "totals": {
+    "steps": 8,
+    "passed": 8,
+    "failed": 0,
+    "notTested": 0,
+    "tests": {
+      "total": 939,
+      "passed": 939,
+      "failed": 0,
+      "skipped": 0
+    },
+    "seconds": 678
+  },
+  "steps": [
+    {
+      "name": "suite: empty-projects",
+      "status": "PASSED",
+      "seconds": 166,
+      "tests": {
+        "total": 266,
+        "passed": 266,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the first-run state of the public site with no published project, 19 templates at two widths (empty message, one h1, no overflow, axe)",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: admin-sections",
+      "status": "PASSED",
+      "seconds": 73,
+      "tests": {
+        "total": 85,
+        "passed": 85,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin flow through the real admin forms, with its own records removed at the end",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: manager-actions",
+      "status": "PASSED",
+      "seconds": 48,
+      "tests": {
+        "total": 35,
+        "passed": 35,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin flow through the real admin forms, with its own records removed at the end",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: manager-mobile",
+      "status": "PASSED",
+      "seconds": 202,
+      "tests": {
+        "total": 448,
+        "passed": 448,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin flow through the real admin forms, with its own records removed at the end",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: account-security",
+      "status": "PASSED",
+      "seconds": 138,
+      "tests": {
+        "total": 68,
+        "passed": 68,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin account security flow with a temporary account of its own, removed at the end",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: sidebar-reach",
+      "status": "PASSED",
+      "seconds": 7,
+      "tests": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin account security flow with a temporary account of its own, removed at the end",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: reset-password-cli",
+      "status": "PASSED",
+      "seconds": 41,
+      "tests": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin account security flow with a temporary account of its own, removed at the end",
+      "failures": [],
+      "report": null
+    },
+    {
+      "name": "suite: admin-flow: upload-guard",
+      "status": "PASSED",
+      "seconds": 3,
+      "tests": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      },
+      "detail": "the admin account security flow with a temporary account of its own, removed at the end",
+      "failures": [],
+      "report": null
+    }
+  ]
+}

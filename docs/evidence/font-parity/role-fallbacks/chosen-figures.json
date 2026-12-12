@@ -1,0 +1,323 @@
+[
+ {
+  "hook": "ember-name",
+  "template": "ember",
+  "weights": [
+   800
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 1.1
+  }
+ },
+ {
+  "hook": "ember-title",
+  "template": "ember",
+  "weights": [
+   800
+  ],
+  "scales": {
+   "s": 1.057,
+   "sp": 0.7,
+   "c_s": 1.0041,
+   "c_V": 0.8,
+   "c_n": 0.8215,
+   "c_D": 0.8646
+  }
+ },
+ {
+  "hook": "ember-cta",
+  "template": "ember",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 1.1
+  }
+ },
+ {
+  "hook": "ember-chips",
+  "template": "ember",
+  "weights": [
+   600
+  ],
+  "scales": {
+   "s": 0.985,
+   "sp": null
+  }
+ },
+ {
+  "hook": "glacier-intro",
+  "template": "glacier",
+  "weights": [
+   400,
+   600
+  ],
+  "scales": {
+   "s": 0.99,
+   "sp": 1.1
+  }
+ },
+ {
+  "hook": "glacier-sub",
+  "template": "glacier",
+  "weights": [
+   600
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 0.9
+  }
+ },
+ {
+  "hook": "glacier-name",
+  "template": "glacier",
+  "weights": [
+   600
+  ],
+  "scales": {
+   "s": 1.01,
+   "sp": null
+  }
+ },
+ {
+  "hook": "glacier-title",
+  "template": "glacier",
+  "weights": [
+   600
+  ],
+  "scales": {
+   "s": 0.995,
+   "sp": 1.0,
+   "c_&": 0.8803,
+   "c_S": 1.1598
+  }
+ },
+ {
+  "hook": "voltage-name",
+  "template": "voltage",
+  "weights": [
+   800
+  ],
+  "scales": {
+   "s": 1.0062,
+   "sp": 1.0,
+   "c_B": 0.8615
+  }
+ },
+ {
+  "hook": "voltage-pill",
+  "template": "voltage",
+  "weights": [
+   800
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 0.9
+  }
+ },
+ {
+  "hook": "voyage-name",
+  "template": "voyage",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 1.1
+  }
+ },
+ {
+  "hook": "voyage-title",
+  "template": "voyage",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 0.9997,
+   "sp": 0.9992,
+   "c_V": 0.8816,
+   "c_&": 0.9535
+  }
+ },
+ {
+  "hook": "voyage-chips",
+  "template": "voyage",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 0.9
+  }
+ },
+ {
+  "hook": "sketch-cta",
+  "template": "sketch",
+  "weights": [
+   500
+  ],
+  "scales": {
+   "s": 1.0335,
+   "sp": 1.0
+  }
+ },
+ {
+  "hook": "float-chips",
+  "template": "float",
+  "weights": [
+   400
+  ],
+  "scales": {
+   "s": 0.9247,
+   "sp": 1.2004
+  }
+ },
+ {
+  "hook": "folio-cta",
+  "template": "folio",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 1.1
+  }
+ },
+ {
+  "hook": "folio-brand",
+  "template": "folio",
+  "weights": [
+   800
+  ],
+  "scales": {
+   "s": 0.99,
+   "sp": 0.9
+  }
+ },
+ {
+  "hook": "folio-role",
+  "template": "folio",
+  "weights": [
+   400
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 0.9
+  }
+ },
+ {
+  "hook": "folio-tag",
+  "template": "folio",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 0.9618,
+   "sp": 1.0338
+  }
+ },
+ {
+  "hook": "cobalt-tag",
+  "template": "cobalt",
+  "weights": [
+   600
+  ],
+  "scales": {
+   "s": 1.0368,
+   "sp": 0.9076,
+   "c_B": 0.8376,
+   "c_E": 0.8
+  }
+ },
+ {
+  "hook": "cobalt-note",
+  "template": "cobalt",
+  "weights": [
+   400
+  ],
+  "scales": {
+   "s": 0.98,
+   "sp": null
+  }
+ },
+ {
+  "hook": "atelier-cta",
+  "template": "atelier",
+  "weights": [
+   500
+  ],
+  "scales": {
+   "s": 1.0407,
+   "sp": 1.0
+  }
+ },
+ {
+  "hook": "canopy-chips",
+  "template": "canopy",
+  "weights": [
+   400
+  ],
+  "scales": {
+   "s": 0.99,
+   "sp": null
+  }
+ },
+ {
+  "hook": "classic-intro",
+  "template": "classic",
+  "weights": [
+   400,
+   500
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 1.05
+  }
+ },
+ {
+  "hook": "crimson-cta",
+  "template": "crimson",
+  "weights": [
+   600
+  ],
+  "scales": {
+   "s": 1.0,
+   "sp": 1.1
+  }
+ },
+ {
+  "hook": "sendapp-name",
+  "template": "sendapp",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 1.015,
+   "sp": null
+  }
+ },
+ {
+  "hook": "sendapp-pill1",
+  "template": "sendapp",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 1.02,
+   "sp": null
+  }
+ },
+ {
+  "hook": "sendapp-pill2",
+  "template": "sendapp",
+  "weights": [
+   700
+  ],
+  "scales": {
+   "s": 0.99,
+   "sp": null
+  }
+ }
+]

@@ -1,0 +1,8 @@
+[float] web scans 28s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[float] r00 chips    {"s": 0.9247, "sp": 1.2004}                          gate: 0 [] | off: 2 [452, 532] | win: 0 []
+[float] r00 (outside the roles: [])  [68s]
+[float] r01 chips    {"s": 0.9219, "sp": 1.25}                            gate: 0 [] | off: 2 [452, 532] | win: 0 []
+[float] r01 (outside the roles: [])  [68s]
+== best per role (fewest widths on the first grid)
+[float] best chips    {"s": 0.9247, "sp": 1.2004}: gate 0 | off 2 | win 0
+[float] best chips    {"s": 0.9219, "sp": 1.25}: gate 0 | off 2 | win 0

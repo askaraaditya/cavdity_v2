@@ -1,0 +1,11 @@
+[voltage] web scans 69s, grids ['gate', 'off', 'win'], 1 rounds on 1 pages
+[voltage] r00 name     {"s": 1.0055050080281367, "sp": 1.0124627265081427, "c_B": 0.8636745928587812} gate: 0 [] | off: 0 [] | win: 0 []
+[voltage] r00 (outside the roles: [788, 1092])  [139s]
+[voltage]       outside key: a.font-display.text-lg "Cavdity Visual" [788]
+[voltage]       outside key: li "About" [788]
+[voltage]       outside key: li "Contact" [788]
+[voltage]       outside key: li "Experience" [788]
+[voltage]       outside key: li "Projects" [788]
+[voltage]       outside key: li "Skills" [788]
+== best per role (fewest widths on the first grid)
+[voltage] best name     {"s": 1.0055050080281367, "sp": 1.0124627265081427, "c_B": 0.8636745928587812}: gate 0 | off 0 | win 0

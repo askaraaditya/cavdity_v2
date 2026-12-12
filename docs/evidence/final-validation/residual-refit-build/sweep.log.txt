@@ -1,0 +1,17 @@
+
+Running 10 tests using 1 worker
+
+[1/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › voltage light
+[2/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › voltage dark
+[3/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › folio light
+[4/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › folio dark
+[5/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › float light
+[6/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › float dark
+[7/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › glacier light
+[8/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › glacier dark
+[9/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › voyage light
+[10/10] [chromium] › tests/quality/sweep.spec.ts:116:11 › template sweep: layout shift, fonts, overflow, assets, reveal, console, network and accessibility › voyage dark
+  Slow test file: [chromium] › tests/quality/sweep.spec.ts (5.5m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  10 passed (5.6m)
+exit=0 seconds=335

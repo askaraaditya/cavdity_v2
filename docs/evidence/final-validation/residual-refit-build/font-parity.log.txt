@@ -1,0 +1,12 @@
+
+Running 5 tests using 1 worker
+
+[1/5] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voltage
+[2/5] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › folio
+[3/5] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › float
+[4/5] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › glacier
+[5/5] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voyage
+  Slow test file: [chromium] › tests/quality/font-parity.spec.ts (9.0m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  5 passed (9.1m)
+exit=0 seconds=547

@@ -1,0 +1,17 @@
+
+Running 10 tests using 1 worker
+
+[1/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voltage light
+[2/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voltage dark
+[3/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › folio light
+[4/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › folio dark
+[5/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › float light
+[6/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › float dark
+[7/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › glacier light
+[8/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › glacier dark
+[9/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voyage light
+[10/10] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voyage dark
+  Slow test file: [chromium] › tests/quality/fonts-delayed.spec.ts (7.6m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  10 passed (7.7m)
+exit=0 seconds=461

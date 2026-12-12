@@ -1,0 +1,19 @@
+[lineup] web scan 13s, grid gate 320..1920
+[lineup] baseline                     widths broken   2  scanned 200  li.flex.list-none "DDesign & Visua x1; ul.mt-8.flex "FFrontend Engineerin x1  (13s)
+[lineup] Albert600-900=95.4           widths broken   2  scanned 200  ul.mt-8.flex "FFrontend Engineerin x2  (13s)
+[lineup] Albert600-900=95.8           widths broken   2  scanned 200  ul.mt-8.flex "FFrontend Engineerin x2  (13s)
+[lineup] Albert600-900=96.0           widths broken   0  scanned 200    (14s)
+[lineup] Albert600-900=96.3           widths broken   0  scanned 200    (13s)
+[cobalt] web scan 18s, grid gate 320..1920
+[cobalt] baseline                     widths broken   7  scanned 198  p.order-2.max-w-xs "I build fast,  x3; p.order-3.max-w-xs "Focused on Fro x4  (19s)
+[cobalt] InterCobalt100-400=105.8     widths broken   5  scanned 198  p.order-2.max-w-xs "I build fast,  x3; p.order-3.max-w-xs "Focused on Fro x2  (18s)
+[cobalt] InterCobalt100-400=106.2     widths broken   5  scanned 198  p.order-2.max-w-xs "I build fast,  x3; p.order-3.max-w-xs "Focused on Fro x2  (18s)
+[cobalt] InterCobalt100-400=106.6     widths broken   5  scanned 198  p.order-2.max-w-xs "I build fast,  x3; p.order-3.max-w-xs "Focused on Fro x2  (18s)
+[cobalt] IC400=106.2 +600=98.4        widths broken   3  scanned 197  p.order-3.max-w-xs "Focused on Fro x2; p.order-2.max-w-xs "I build fast,  x1  (19s)
+[voltage] web scan 18s, grid gate 320..1920
+[voltage] baseline                     widths broken   3  scanned 200  span.inline-block.-rotate-2 "Softw x1; a.font-display.text-lg "Cavdity Vi x1; li "About" x1; li "Skills" x1; li "Experience" x1; li "Projects" x1; li "Contact" x1; span.inline-flex.min-w-0 "Let's ta x1; span.block "Mohamad Aditya Subagja x1  (17s)
+[voltage] InterVolt500=106.0           widths broken   3  scanned 200  span.inline-block.-rotate-2 "Softw x1; a.font-display.text-lg "Cavdity Vi x1; li "About" x1; li "Skills" x1; li "Experience" x1; li "Projects" x1; li "Contact" x1; span.inline-flex.min-w-0 "Let's ta x1; span.block "Mohamad Aditya Subagja x1  (19s)
+[voltage] InterVolt500=106.5           widths broken   2  scanned 200  span.inline-block.-rotate-2 "Softw x1; span.block "Mohamad Aditya Subagja x1  (19s)
+[voltage] InterVolt500=107.0           widths broken   2  scanned 200  span.inline-block.-rotate-2 "Softw x1; span.block "Mohamad Aditya Subagja x1  (20s)
+[voltage] InterVolt500=107.5           widths broken   2  scanned 200  span.inline-block.-rotate-2 "Softw x1; span.block "Mohamad Aditya Subagja x1  (21s)
+BATCH DONE

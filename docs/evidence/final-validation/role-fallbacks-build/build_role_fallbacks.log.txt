@@ -1,0 +1,85 @@
+
+> cavdity-portfolio@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 352ms
+- Experiments (use with caution):
+  · serverActions
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 33.4s
+  Running TypeScript ...
+  Finished TypeScript in 8.2s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/8) ...
+  Generating static pages using 1 worker (2/8) 
+  Generating static pages using 1 worker (4/8) 
+  Generating static pages using 1 worker (6/8) 
+✓ Generating static pages using 1 worker (8/8) in 139ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /admin
+├ ƒ /admin/appearance
+├ ƒ /admin/assets
+├ ƒ /admin/assets/[id]
+├ ƒ /admin/assets/library
+├ ƒ /admin/assets/new
+├ ƒ /admin/content
+├ ƒ /admin/experience
+├ ƒ /admin/experience/[id]
+├ ƒ /admin/experience/new
+├ ƒ /admin/faq
+├ ƒ /admin/faq/[id]
+├ ƒ /admin/faq/new
+├ ƒ /admin/login
+├ ƒ /admin/pricing
+├ ƒ /admin/pricing/[id]
+├ ƒ /admin/pricing/new
+├ ƒ /admin/process
+├ ƒ /admin/process/[id]
+├ ƒ /admin/process/new
+├ ƒ /admin/profile
+├ ƒ /admin/projects
+├ ƒ /admin/projects/[id]
+├ ƒ /admin/projects/new
+├ ƒ /admin/services
+├ ƒ /admin/services/[id]
+├ ƒ /admin/services/new
+├ ƒ /admin/skills
+├ ƒ /admin/skills/categories/[id]
+├ ƒ /admin/skills/categories/new
+├ ƒ /admin/templates
+├ ƒ /admin/templates/[template]
+├ ƒ /admin/templates/compare
+├ ƒ /admin/templates/manager
+├ ƒ /admin/testimonials
+├ ƒ /admin/testimonials/[id]
+├ ƒ /admin/testimonials/new
+├ ƒ /api/assets/[slug]
+├ ƒ /api/auth/[...nextauth]
+├ ƒ /api/contact
+├ ƒ /api/site-version
+├ ƒ /api/upload
+├ ƒ /apple-icon
+├ ƒ /icon
+├ ƒ /opengraph-image/[__metadata_id__]
+├ ƒ /preview/[template]
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ƒ /twitter-image/[__metadata_id__]
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+real	0m47.282s
+user	0m16.251s
+sys	0m3.198s

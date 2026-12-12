@@ -1,0 +1,37 @@
+PASS anonymous /admin/templates/manager goes to the login  [http://localhost:3100/admin/login?callbackUrl=%2Fadmin%2Ftemplates%2Fmanager]
+PASS anonymous /admin/templates/meadow goes to the login  [http://localhost:3100/admin/login?callbackUrl=%2Fadmin%2Ftemplates%2Fmeadow]
+PASS anonymous /admin/templates/compare goes to the login  [http://localhost:3100/admin/login?callbackUrl=%2Fadmin%2Ftemplates%2Fcompare]
+PASS anonymous /preview/meadow does not draw the preview  [200 http://localhost:3100/admin/login?callbackUrl=%2Fpreview%2Fmeadow]
+PASS apply: the template is stored  [meadow]
+PASS apply without the box leaves the layouts alone  [bar grid f]
+PASS apply: a visitor sees the template
+PASS apply with the box: template stored
+PASS apply with the box: recommended layouts stored (bar, depth, chips, wall)  [bar depth chips wall]
+PASS forged template value is refused and nothing changes  [arcade]
+PASS the settings table still exists
+PASS order saved under the template's own key  [{"meadow": {"order": ["about", "services", "skills", "experience", "process", "projects", "gallery", "faq", "pricing", "testimonials"], "hidden": ["pricing"]}}]
+PASS pricing is stored as hidden  [["pricing"]]
+PASS pricing is gone from the public page  [['top', 'about', 'skills', 'experience', 'projects', 'pricing', 'faq', 'contact'] -> ['top', 'about', 'skills', 'experience', 'projects', 'faq', 'contact']]
+PASS the stored order has FAQ two places higher  [["about", "services", "skills", "experience", "process", "projects", "gallery", "faq", "pricing", "testimonials"]]
+PASS the public page follows the stored order  [['about', 'skills', 'experience', 'projects', 'faq'] vs ['about', 'skills', 'experience', 'projects', 'faq']]
+PASS no other template's order was touched
+PASS switching away and back keeps the order  [['top', 'about', 'skills', 'experience', 'projects', 'faq', 'contact'] vs ['top', 'about', 'skills', 'experience', 'projects', 'faq', 'contact']]
+PASS another template shows its own default order  [['top', 'about', 'skills', 'experience', 'projects', 'pricing', 'faq', 'contact']]
+PASS reset removes the template's entry  [{}]
+PASS after reset the public order is the default again
+PASS a forged order cannot add sections a template has no design for  [{"order": ["about", "skills", "experience", "projects", "gallery", "testimonials"], "hidden": []}]
+PASS duplicate stores a preset  [1]
+PASS the preset is based on the template it was made from  [voyage]
+PASS the preset carries the saved section order  [{"order": ["about", "services", "skills", "process", "experience", "projects", "gallery", "pricing", "testimonials", "faq"], "hidden": []}]
+PASS the preset is listed in the manager
+PASS markup in a preset name is shown as text and never run  [pwned=False injected=0]
+PASS rename is stored
+PASS the old name is gone
+PASS apply preset sets the base template  [voyage]
+PASS apply preset restores the section order  [{"voyage": {"order": ["about", "services", "skills", "process", "experience", "projects", "gallery", "pricing", "testimonials", "faq"], "hidden": []}}]
+PASS a 200 character name is refused
+PASS delete removes the preset
+PASS projects, skills, testimonials, timeline and section items were not touched  [{'projects': '4', 'skills': '24', 'testimonials': '0', 'timeline_entries': '3', 'section_items': '0'} vs {'projects': '4', 'skills': '24', 'testimonials': '0', 'timeline_entries': '3', 'section_items': '0'}]
+PASS no uncaught page errors in the admin
+
+35 passed, 0 failed

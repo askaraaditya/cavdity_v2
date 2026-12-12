@@ -1,0 +1,18 @@
+[canopy] web scans 36s, grids ['gate', 'off', 'win'], 6 rounds on 3 pages
+[canopy] r00 chips    {"s": 0.99, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[canopy] r00 (outside the roles: [])  [112s]
+[canopy] r01 chips    {"s": 0.98, "sp": null}                              gate: 0 [] | off: 0 [] | win: 0 []
+[canopy] r01 (outside the roles: [])  [112s]
+[canopy] r02 chips    {"s": 0.985, "sp": null}                             gate: 0 [] | off: 0 [] | win: 0 []
+[canopy] r02 (outside the roles: [])  [112s]
+[canopy] r03 chips    {"s": 0.995, "sp": null}                             gate: 0 [] | off: 0 [] | win: 0 []
+[canopy] r03 (outside the roles: [])  [192s]
+[canopy] r04 chips    {"s": 1.0, "sp": null}                               gate: 1 [1040] | off: 0 [] | win: 0 []
+[canopy] r04 (outside the roles: [])  [192s]
+[canopy] r05 chips    {"s": 0.99, "sp": 0.9}                               gate: 0 [] | off: 0 [] | win: 0 []
+[canopy] r05 (outside the roles: [])  [192s]
+== best per role (fewest widths on the first grid)
+[canopy] best chips    {"s": 0.995, "sp": null}: gate 0 | off 0 | win 0
+[canopy] best chips    {"s": 0.99, "sp": null}: gate 0 | off 0 | win 0
+[canopy] best chips    {"s": 0.99, "sp": 0.9}: gate 0 | off 0 | win 0
+[canopy] best chips    {"s": 0.985, "sp": null}: gate 0 | off 0 | win 0

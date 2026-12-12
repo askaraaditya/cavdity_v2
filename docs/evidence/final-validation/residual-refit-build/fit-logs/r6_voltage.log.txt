@@ -1,0 +1,11 @@
+[voltage] web scans 40s, grids ['gate', 'off', 'win'], 1 rounds on 1 pages
+[voltage] r00 name     {"s": 1.0055, "sp": 1.0, "c_B": 0.8637}              gate: 0 [] | off: 1 [636] | win: 0 []
+[voltage] r00 (outside the roles: [648, 788, 1092])  [83s]
+[voltage]       outside key: a.font-display.text-lg "Cavdity Visual" [788]
+[voltage]       outside key: h1.font-display.text-[clamp(2rem,5vw,3.75rem)] "Mohamad Aditya SubagjaSoftware Engin" [648]
+[voltage]       outside key: li "About" [788]
+[voltage]       outside key: li "Contact" [788]
+[voltage]       outside key: li "Experience" [788]
+[voltage]       outside key: li "Projects" [788]
+== best per role (fewest widths on the first grid)
+[voltage] best name     {"s": 1.0055, "sp": 1.0, "c_B": 0.8637}: gate 0 | off 1 | win 0

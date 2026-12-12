@@ -1,0 +1,144 @@
+/* ==========================================================================
+   SECTION LAYOUTS: the arrangements a template can give the sections under
+   its hero (src/lib/section-layouts.ts).
+
+   Most of the arrangements are plain utility classes in their components. This
+   file holds only what utilities cannot say: a drawn rail with counted markers,
+   and type that scales with the screen. Everything reads the design tokens, so
+   each layout follows the colours, radii and fonts of whichever template is
+   active, in light and dark.
+   ========================================================================== */
+
+:root {
+  /* The oversized brand name of the wordmark footer. It scales with the screen and stops at a reading limit. */
+  --text-wordmark: clamp(2.75rem, 11vw, 9rem);
+  /* The email of the invitation contact layout. */
+  --text-invitation: clamp(1.5rem, 5vw, 3.5rem);
+  --rail-marker: 2.5rem;
+  --rail-gap: 1.5rem;
+}
+
+/* ---------- Experience: rail ---------- */
+
+.exp-rail {
+  position: relative;
+  counter-reset: exp-rail;
+  display: grid;
+  gap: 3rem;
+}
+
+/* The line runs through the middle of the markers. */
+.exp-rail::before {
+  content: "";
+  position: absolute;
+  inset-block: calc(var(--rail-marker) / 2);
+  inset-inline-start: calc(var(--rail-marker) / 2 - 1px);
+  width: 2px;
+  background: var(--color-border-strong);
+  opacity: 0.3;
+}
+
+.exp-rail > li {
+  position: relative;
+  counter-increment: exp-rail;
+  padding-inline-start: calc(var(--rail-marker) + var(--rail-gap));
+}
+
+.exp-rail > li::before {
+  content: counter(exp-rail, decimal-leading-zero);
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  display: grid;
+  place-items: center;
+  width: var(--rail-marker);
+  height: var(--rail-marker);
+  border-radius: var(--radius-xl);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Footer: wordmark ---------- */
+
+.footer-wordmark {
+  font-family: var(--font-heading);
+  font-size: var(--text-wordmark);
+  font-weight: var(--display-weight, 700);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Contact: invitation ---------- */
+
+.contact-invitation-email {
+  font-family: var(--font-heading);
+  font-size: var(--text-invitation);
+  font-weight: var(--display-weight, 600);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Contact: frame ---------- */
+
+/*
+ * The frame is a surface of its own, like a card: when the contact section is a
+ * coloured band the page text colours are the band's light ones, so the frame
+ * brings the template's own surface and its matching text colours with it and
+ * never inherits light-on-light text.
+ */
+.contact-frame {
+  --color-text: var(--band-on-surface);
+  --color-text-muted: color-mix(in oklab, var(--band-on-surface) 76%, var(--band-surface));
+  --color-text-subtle: color-mix(in oklab, var(--band-on-surface) 68%, var(--band-surface));
+  --color-border: color-mix(in oklab, var(--band-on-surface) 16%, transparent);
+  --color-border-strong: var(--band-on-surface);
+  --color-link: var(--ink-link, var(--color-primary));
+  border: 2px solid var(--band-on-surface);
+  border-radius: var(--radius-lg);
+  background: var(--band-surface);
+  color: var(--band-on-surface);
+  box-shadow: var(--shadow-md);
+  overflow: clip;
+}
+
+.contact-frame-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 2px solid var(--band-on-surface);
+  background: color-mix(in oklab, var(--color-primary) 12%, var(--band-surface));
+}
+
+.contact-frame-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  border: 2px solid var(--band-on-surface);
+}
+
+/* ---------- Projects: editorial rows ---------- */
+
+.project-row {
+  transition: background-color var(--duration-base) var(--ease-out-expo);
+}
+
+.project-row:hover {
+  background: color-mix(in oklab, var(--color-primary) 5%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-row {
+    transition: none;
+  }
+}

@@ -1,0 +1,12 @@
+[voltage] web scans 41s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[voltage] r00 name     {"s": 1.0062, "sp": 1.0, "c_B": 0.8615}              gate: 0 [] | off: 1 [788] | win: 0 []
+[voltage] r00 pill     {"s": 1.0, "sp": 0.9}                                gate: 0 [] | off: 0 [] | win: 0 []
+[voltage] r00 (outside the roles: [648, 788, 1092])  [101s]
+[voltage] r01 name     {"s": 1.0009, "sp": 1.1778, "c_B": 0.8206}           gate: 0 [] | off: 1 [636] | win: 0 []
+[voltage] r01 pill     {"s": 0.99, "sp": 1.1}                               gate: 0 [] | off: 0 [] | win: 0 []
+[voltage] r01 (outside the roles: [460, 648, 788, 1092])  [101s]
+== best per role (fewest widths on the first grid)
+[voltage] best name     {"s": 1.0009, "sp": 1.1778, "c_B": 0.8206}: gate 0 | off 1 | win 0
+[voltage] best name     {"s": 1.0062, "sp": 1.0, "c_B": 0.8615}: gate 0 | off 1 | win 0
+[voltage] best pill     {"s": 1.0, "sp": 0.9}: gate 0 | off 0 | win 0
+[voltage] best pill     {"s": 0.99, "sp": 1.1}: gate 0 | off 0 | win 0

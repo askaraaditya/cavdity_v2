@@ -1,0 +1,5 @@
+[voyage] web scans 43s, grids ['gate', 'off', 'win'], 1 rounds on 1 pages
+[voyage] r00 chips    {"s": 0.9847, "sp": 1.0, "c_m": 1.1342}              gate: 0 [] | off: 0 [] | win: 0 []
+[voyage] r00 (outside the roles: [])  [85s]
+== best per role (fewest widths on the first grid)
+[voyage] best chips    {"s": 0.9847, "sp": 1.0, "c_m": 1.1342}: gate 0 | off 0 | win 0

@@ -1,0 +1,890 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   DESIGN TOKENS: single source of truth for the whole app.
+
+   Every colour, radius, shadow and font used anywhere in the UI resolves
+   back to a variable defined here. Nothing in a component hardcodes a hex
+   value.
+
+   The look is the product of three independent token layers, each selected
+   by an attribute on an element (normally <html>, set on the server from
+   the admin's saved Appearance):
+
+     [data-theme]       palette, fonts, shadows, page background
+     [data-components]  radii and the shape of cards and buttons
+     [data-accent]      brand colour (fill, text-safe link colour, on-colour)
+
+   plus [data-mode="light|dark"], which next-themes sets on <html>.
+
+   Because the layers are plain attribute selectors they work on ANY
+   element, which is how the admin shell (data-scope="admin") keeps one
+   stable look no matter what the public site uses, and how the Appearance
+   page renders live samples of a look without touching the page itself.
+   Every scope element re-declares the whole token set, so nothing leaks in
+   from an ancestor.
+
+   Contrast is enforced, not assumed: `npm run check:contrast` reads this
+   file and fails if any theme x mode x accent combination drops below WCAG
+   AA for the text roles it defines.
+   ========================================================================== */
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-accent: var(--color-accent);
+  --color-on-primary: var(--color-on-primary);
+  --color-link: var(--color-link);
+  --color-link-2: var(--color-link-2);
+
+  --color-bg: var(--color-bg);
+  --color-bg-elevated: var(--color-bg-elevated);
+  --color-surface: var(--color-surface);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+  --color-text: var(--color-text);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-subtle: var(--color-text-subtle);
+
+  --color-success: var(--color-success);
+  --color-danger: var(--color-danger);
+
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-glass: var(--shadow-glass);
+}
+
+/* ---------- Fixed tokens (identical in every look) ---------- */
+:root,
+[data-theme] {
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 450ms;
+
+  --container-max: 1440px;
+  --container-content: 1200px;
+  --container-reading: 760px;
+
+  --color-info: var(--color-link);
+}
+
+/* ==========================================================================
+   THEMES: palette, fonts, shadows, page background
+   ========================================================================== */
+
+/* ---- Cavdity (default) · light. Also the fallback when no attribute is set. ---- */
+:root,
+[data-theme="default"] {
+  --color-bg: #f8fafc;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.6);
+  --color-border: rgba(15, 23, 42, 0.08);
+  --color-border-strong: #0f172a;
+  --color-text: #111827;
+  --color-text-muted: #4b5563;
+  --color-text-subtle: #6b7280;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-glass: 0 8px 32px rgba(15, 23, 42, 0.1);
+
+  --font-body: "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Poppins", "Poppins Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, sans-serif;
+  --display-weight: 600;
+
+  --eyebrow-transform: uppercase;
+  --eyebrow-tracking: 0.14em;
+  --eyebrow-size: 0.875rem;
+  --eyebrow-weight: 600;
+  --eyebrow-style: normal;
+  --eyebrow-font: var(--font-body);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: transparent;
+  --eyebrow-padding: 0;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: 0;
+
+  --page-bg-content: none;
+  --page-bg-image: none;
+  --page-bg-size: auto;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 1;
+
+  color-scheme: light;
+}
+
+[data-theme="default"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #09090b;
+  --color-bg-elevated: #0f0f12;
+  --color-surface: #18181b;
+  --color-surface-glass: rgba(24, 24, 27, 0.6);
+  --color-border: rgba(250, 250, 250, 0.08);
+  --color-border-strong: #d4d4d8;
+  --color-text: #fafafa;
+  --color-text-muted: #a1a1aa;
+  --color-text-subtle: #8b8b95;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.35);
+
+  color-scheme: dark;
+}
+
+/* ---- Concrete (neo-brutalism) · light ---- */
+[data-theme="brutal"] {
+  --color-bg: #e4e4e7;
+  --color-bg-elevated: #f4f4f5;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.92);
+  --color-border: rgba(10, 10, 10, 0.2);
+  --color-border-strong: #0a0a0a;
+  --color-text: #0a0a0a;
+  --color-text-muted: #3f3f46;
+  --color-text-subtle: #52525b;
+  --color-success: #166534;
+  --color-danger: #991b1b;
+
+  --shadow-xs: 2px 2px 0 var(--color-border-strong);
+  --shadow-sm: 3px 3px 0 var(--color-border-strong);
+  --shadow-md: 5px 5px 0 var(--color-border-strong);
+  --shadow-glass: 6px 6px 0 var(--color-border-strong);
+
+  --font-body: "Space Grotesk", "Space Grotesk Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Space Grotesk", "Space Grotesk Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, sans-serif;
+  --display-weight: 700;
+
+  --eyebrow-transform: uppercase;
+  --eyebrow-tracking: 0.08em;
+  --eyebrow-size: 0.8125rem;
+  --eyebrow-weight: 700;
+  --eyebrow-style: normal;
+  --eyebrow-font: var(--font-body);
+  --eyebrow-color: var(--color-on-primary);
+  --eyebrow-bg: var(--color-primary);
+  --eyebrow-padding: 0.25rem 0.65rem;
+  --eyebrow-border: 2px solid var(--color-border-strong);
+  --eyebrow-radius: var(--radius-sm);
+
+  /* Graph paper: a nod to instrumentation work and to raw construction drawings. */
+  --page-bg-content: "";
+  --page-bg-image:
+    linear-gradient(to right, rgba(10, 10, 10, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 10, 10, 0.07) 1px, transparent 1px);
+  --page-bg-size: 32px 32px;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  color-scheme: light;
+}
+
+[data-theme="brutal"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #0a0a0a;
+  --color-bg-elevated: #111111;
+  --color-surface: #171717;
+  --color-surface-glass: rgba(23, 23, 23, 0.92);
+  --color-border: rgba(244, 244, 245, 0.2);
+  --color-border-strong: #f4f4f5;
+  --color-text: #f4f4f5;
+  --color-text-muted: #c7c7cf;
+  --color-text-subtle: #a1a1ab;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --page-bg-image:
+    linear-gradient(to right, rgba(244, 244, 245, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 244, 245, 0.07) 1px, transparent 1px);
+
+  color-scheme: dark;
+}
+
+/* ---- Aurora · light ---- */
+[data-theme="aurora"] {
+  --color-bg: #f6f4ff;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.55);
+  --color-border: rgba(76, 29, 149, 0.14);
+  --color-border-strong: #2e1065;
+  --color-text: #1c1535;
+  --color-text-muted: #4c4570;
+  --color-text-subtle: #635b8a;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --shadow-xs: 0 1px 2px rgba(76, 29, 149, 0.06);
+  --shadow-sm: 0 2px 10px rgba(76, 29, 149, 0.08);
+  --shadow-md: 0 10px 30px rgba(76, 29, 149, 0.12);
+  --shadow-glass: 0 12px 40px rgba(76, 29, 149, 0.14);
+
+  --font-body: "Instrument Sans Variable", "Instrument Sans Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Bricolage Grotesque Variable Fallback", "Instrument Sans Variable", "Instrument Sans Variable Fallback", ui-sans-serif, sans-serif;
+  --display-weight: 650;
+
+  --eyebrow-transform: none;
+  --eyebrow-tracking: 0.01em;
+  --eyebrow-size: 0.9375rem;
+  --eyebrow-weight: 600;
+  --eyebrow-style: normal;
+  --eyebrow-font: var(--font-body);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: color-mix(in oklab, var(--color-primary) 10%, transparent);
+  --eyebrow-padding: 0.3rem 0.8rem;
+  --eyebrow-border: 1px solid color-mix(in oklab, var(--color-primary) 22%, transparent);
+  --eyebrow-radius: 9999px;
+
+  --page-bg-content: "";
+  --page-bg-image:
+    radial-gradient(48rem 34rem at 8% -8%, color-mix(in oklab, var(--color-primary) 24%, transparent), transparent 62%),
+    radial-gradient(42rem 30rem at 96% 6%, color-mix(in oklab, var(--color-accent) 20%, transparent), transparent 62%),
+    radial-gradient(46rem 34rem at 50% 108%, color-mix(in oklab, var(--color-primary) 14%, transparent), transparent 62%);
+  --page-bg-size: auto;
+  --page-bg-animation: aurora-drift 36s ease-in-out infinite alternate;
+  --hero-glow-opacity: 0.45;
+
+  color-scheme: light;
+}
+
+[data-theme="aurora"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #07060f;
+  --color-bg-elevated: #0d0b1a;
+  --color-surface: #15122b;
+  --color-surface-glass: rgba(21, 18, 43, 0.55);
+  --color-border: rgba(196, 181, 253, 0.14);
+  --color-border-strong: #c4b5fd;
+  --color-text: #f5f3ff;
+  --color-text-muted: #b9b3dd;
+  --color-text-subtle: #9890c4;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-glass: 0 12px 40px rgba(0, 0, 0, 0.5);
+
+  --page-bg-image:
+    radial-gradient(48rem 34rem at 8% -8%, color-mix(in oklab, var(--color-primary) 34%, transparent), transparent 62%),
+    radial-gradient(42rem 30rem at 96% 6%, color-mix(in oklab, var(--color-accent) 28%, transparent), transparent 62%),
+    radial-gradient(46rem 34rem at 50% 108%, color-mix(in oklab, var(--color-primary) 20%, transparent), transparent 62%);
+
+  color-scheme: dark;
+}
+
+/* ---- Editorial · light ---- */
+[data-theme="editorial"] {
+  --color-bg: #fbfbf9;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.82);
+  --color-border: rgba(20, 20, 20, 0.16);
+  --color-border-strong: #141414;
+  --color-text: #141414;
+  --color-text-muted: #404040;
+  --color-text-subtle: #595959;
+  --color-success: #166534;
+  --color-danger: #b91c1c;
+
+  --shadow-xs: none;
+  --shadow-sm: 0 1px 0 rgba(20, 20, 20, 0.06);
+  --shadow-md: 0 6px 20px rgba(20, 20, 20, 0.08);
+  --shadow-glass: 0 10px 30px rgba(20, 20, 20, 0.1);
+
+  --font-body: "Instrument Sans Variable", "Instrument Sans Variable Fallback", "Inter Variable", "Inter Variable Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Instrument Serif", "Instrument Serif Fallback", "Iowan Old Style", Georgia, serif;
+  --display-weight: 400;
+
+  --eyebrow-transform: none;
+  --eyebrow-tracking: 0;
+  --eyebrow-size: 1.0625rem;
+  --eyebrow-weight: 400;
+  --eyebrow-style: italic;
+  --eyebrow-font: var(--font-heading);
+  --eyebrow-color: var(--color-link);
+  --eyebrow-bg: transparent;
+  --eyebrow-padding: 0;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: 0;
+
+  --page-bg-content: none;
+  --page-bg-image: none;
+  --page-bg-size: auto;
+  --page-bg-animation: none;
+  --hero-glow-opacity: 0;
+
+  color-scheme: light;
+}
+
+[data-theme="editorial"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-bg: #101010;
+  --color-bg-elevated: #151515;
+  --color-surface: #181818;
+  --color-surface-glass: rgba(24, 24, 24, 0.82);
+  --color-border: rgba(242, 242, 238, 0.16);
+  --color-border-strong: #f2f2ee;
+  --color-text: #f2f2ee;
+  --color-text-muted: #c2c2bb;
+  --color-text-subtle: #9d9d96;
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+  --shadow-glass: 0 10px 30px rgba(0, 0, 0, 0.45);
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   ACCENTS: fill colours, the text-safe link colours, and the colour that
+   sits on top of a fill. `link` is what text and focus rings use, so a
+   bright fill (amber) never becomes unreadable text.
+   ========================================================================== */
+
+:root,
+[data-accent="blue"] {
+  --color-primary: #0a66ff;
+  --color-primary-hover: #0b57d6;
+  --color-accent: #6d28d9;
+  --color-on-primary: #ffffff;
+  --color-link: #0b57d0;
+  --color-link-2: #6d28d9;
+}
+[data-accent="blue"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]),
+:root[data-mode="dark"]:not([data-accent]) {
+  --color-accent: #7c3aed;
+  --color-link: #6ea8ff;
+  --color-link-2: #b794f6;
+}
+
+[data-accent="violet"] {
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --color-accent: #db2777;
+  --color-on-primary: #ffffff;
+  --color-link: #6d28d9;
+  --color-link-2: #be185d;
+}
+[data-accent="violet"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-link: #c4b5fd;
+  --color-link-2: #f9a8d4;
+}
+
+[data-accent="emerald"] {
+  --color-primary: #047857;
+  --color-primary-hover: #065f46;
+  --color-accent: #0e7490;
+  --color-on-primary: #ffffff;
+  --color-link: #065f46;
+  --color-link-2: #155e75;
+}
+[data-accent="emerald"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-link: #34d399;
+  --color-link-2: #67e8f9;
+}
+
+[data-accent="amber"] {
+  --color-primary: #f59e0b;
+  --color-primary-hover: #d97706;
+  --color-accent: #fb923c;
+  --color-on-primary: #1c1917;
+  --color-link: #92400e;
+  --color-link-2: #9a3412;
+}
+[data-accent="amber"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-link: #fbbf24;
+  --color-link-2: #fb923c;
+}
+
+[data-accent="rose"] {
+  --color-primary: #e11d48;
+  --color-primary-hover: #be123c;
+  --color-accent: #c026d3;
+  --color-on-primary: #ffffff;
+  --color-link: #be123c;
+  --color-link-2: #a21caf;
+}
+[data-accent="rose"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-link: #fda4af;
+  --color-link-2: #f0abfc;
+}
+
+[data-accent="ink"] {
+  --color-primary: #0a0a0a;
+  --color-primary-hover: #27272a;
+  --color-accent: #52525b;
+  --color-on-primary: #ffffff;
+  --color-link: #0a0a0a;
+  --color-link-2: #52525b;
+}
+[data-accent="ink"]:is([data-mode="dark"], html[data-mode="dark"] [data-scope="admin"]) {
+  --color-primary: #fafafa;
+  --color-primary-hover: #e4e4e7;
+  --color-accent: #a1a1aa;
+  --color-on-primary: #09090b;
+  --color-link: #fafafa;
+  --color-link-2: #a1a1aa;
+}
+
+/* ==========================================================================
+   COMPONENT VARIANTS: radii and the shape of cards and buttons.
+   "full" is the pill radius token; a variant may make it less than a pill.
+   ========================================================================== */
+
+:root,
+[data-components="glass"] {
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --card-bg: var(--color-surface-glass);
+  --card-blur: blur(20px) saturate(160%);
+  --card-border: 1px solid var(--color-border);
+  --card-shadow: none;
+  --card-shadow-hover: var(--shadow-glass);
+  --card-hover-shift: 0 -4px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: var(--shadow-sm);
+  --btn-shadow-hover: var(--shadow-md);
+  --btn-hover-shift: 0 0;
+  --btn-active-shift: 0 0;
+  --btn-weight: 500;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-border: 1px solid var(--color-border);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: none;
+
+  --chip-border: 1px solid var(--color-border);
+  --chip-bg: transparent;
+}
+
+[data-components="solid"] {
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 12px;
+
+  --card-bg: var(--color-surface);
+  --card-blur: none;
+  --card-border: 1px solid var(--color-border);
+  --card-shadow: var(--shadow-sm);
+  --card-shadow-hover: var(--shadow-md);
+  --card-hover-shift: 0 -3px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: var(--shadow-xs);
+  --btn-shadow-hover: var(--shadow-sm);
+  --btn-hover-shift: 0 -1px;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 600;
+  --btn-secondary-bg: var(--color-surface);
+  --btn-secondary-border: 1px solid var(--color-border);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: var(--shadow-xs);
+
+  --chip-border: 1px solid var(--color-border);
+  --chip-bg: var(--color-bg-elevated);
+}
+
+[data-components="outline"] {
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-full: 6px;
+
+  --card-bg: transparent;
+  --card-blur: none;
+  --card-border: 1.5px solid var(--color-border-strong);
+  --card-shadow: none;
+  --card-shadow-hover: none;
+  --card-hover-shift: 0 -2px;
+
+  --btn-border: 1.5px solid var(--color-border-strong);
+  --btn-shadow: none;
+  --btn-shadow-hover: none;
+  --btn-hover-shift: 0 -1px;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 600;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-border: 1.5px solid var(--color-border-strong);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: none;
+
+  --chip-border: 1.5px solid var(--color-border-strong);
+  --chip-bg: transparent;
+}
+
+[data-components="brutal"] {
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-full: 4px;
+
+  --card-bg: var(--color-surface);
+  --card-blur: none;
+  --card-border: 3px solid var(--color-border-strong);
+  --card-shadow: 6px 6px 0 var(--color-border-strong);
+  --card-shadow-hover: 9px 9px 0 var(--color-border-strong);
+  --card-hover-shift: -3px -3px;
+
+  --btn-border: 3px solid var(--color-border-strong);
+  --btn-shadow: 4px 4px 0 var(--color-border-strong);
+  --btn-shadow-hover: 6px 6px 0 var(--color-border-strong);
+  --btn-hover-shift: -2px -2px;
+  --btn-active-shift: 4px 4px;
+  --btn-weight: 700;
+  --btn-secondary-bg: var(--color-surface);
+  --btn-secondary-border: 3px solid var(--color-border-strong);
+  --btn-secondary-hover-border: var(--color-border-strong);
+  --btn-secondary-shadow: 4px 4px 0 var(--color-border-strong);
+
+  --chip-border: 2px solid var(--color-border-strong);
+  --chip-bg: var(--color-surface);
+}
+
+[data-components="soft"] {
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  --card-bg: color-mix(in oklab, var(--color-primary) 5%, var(--color-surface));
+  --card-blur: none;
+  --card-border: 1px solid color-mix(in oklab, var(--color-primary) 14%, transparent);
+  --card-shadow: 0 20px 50px -26px color-mix(in oklab, var(--color-primary) 45%, transparent);
+  --card-shadow-hover: 0 28px 60px -24px color-mix(in oklab, var(--color-primary) 55%, transparent);
+  --card-hover-shift: 0 -6px;
+
+  --btn-border: 0 solid transparent;
+  --btn-shadow: 0 10px 24px -12px color-mix(in oklab, var(--color-primary) 70%, transparent);
+  --btn-shadow-hover: 0 14px 30px -12px color-mix(in oklab, var(--color-primary) 80%, transparent);
+  --btn-hover-shift: 0 -2px;
+  --btn-active-shift: 0 1px;
+  --btn-weight: 600;
+  --btn-secondary-bg: color-mix(in oklab, var(--color-primary) 6%, transparent);
+  --btn-secondary-border: 1px solid color-mix(in oklab, var(--color-primary) 22%, transparent);
+  --btn-secondary-hover-border: var(--color-link);
+  --btn-secondary-shadow: none;
+
+  --chip-border: 1px solid color-mix(in oklab, var(--color-primary) 18%, transparent);
+  --chip-bg: color-mix(in oklab, var(--color-primary) 6%, transparent);
+}
+
+/* ==========================================================================
+   BASE
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* The admin turned animation off for the public site. The admin shell keeps its own motion. */
+html[data-motion="off"] *:not([data-scope="admin"], [data-scope="admin"] *),
+html[data-motion="off"] *:not([data-scope="admin"], [data-scope="admin"] *)::before,
+html[data-motion="off"] *:not([data-scope="admin"], [data-scope="admin"] *)::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* In-page links land below the sticky or floating navigation instead of under it. */
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Every word on the site is editable in the admin, so a very long word or link must wrap inside
+     its box instead of widening the page. Text that fits is not affected. */
+  overflow-wrap: anywhere;
+}
+
+/* Page background layer (graph paper, aurora glow). Fixed, behind content, never intercepts input. */
+body::before {
+  content: var(--page-bg-content, none);
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--page-bg-image, none);
+  background-size: var(--page-bg-size, auto);
+  animation: var(--page-bg-animation, none);
+}
+
+/* Heading weight comes from the theme (a serif display face has one weight). Unlayered so it beats utilities. */
+.font-display {
+  font-weight: var(--display-weight, 600);
+}
+
+/* Consistent, visible focus ring everywhere. Uses the link colour so it stays visible on any accent. */
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+/* Utility for hiding content visually but keeping it for screen readers. */
+.sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* A subtree that carries its own look (admin shell, live samples). Re-establishes the page defaults. */
+.theme-scope {
+  background-color: var(--color-bg);
+  background-image: var(--page-bg-image, none);
+  background-size: var(--page-bg-size, auto);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+@keyframes aurora-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(2%, 3%, 0) scale(1.08);
+  }
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* ==========================================================================
+   COMPONENT CLASSES (in the components layer so utilities can still override)
+   ========================================================================== */
+
+@layer components {
+  /* Floating surface: cards, the dock, menus. Shaped entirely by the active component variant. */
+  .glass {
+    background: var(--card-bg);
+    /*
+      Only the unprefixed property is written. The build adds the -webkit- form
+      for Safari itself; writing it by hand as well made the minifier keep ONLY
+      the prefixed line, which Chrome and Edge ignore, so no panel was blurred there.
+    */
+    backdrop-filter: var(--card-blur);
+    border: var(--card-border);
+    box-shadow: var(--card-shadow);
+  }
+
+  .ui-card-interactive {
+    transition-property: translate, box-shadow, background-color, border-color;
+  }
+  .ui-card-interactive:hover,
+  .ui-card-interactive:focus-within {
+    translate: var(--card-hover-shift);
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .ui-btn-primary {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    border: var(--btn-border);
+    box-shadow: var(--btn-shadow);
+  }
+  .ui-btn-primary:hover {
+    background: var(--color-primary-hover);
+    box-shadow: var(--btn-shadow-hover);
+    translate: var(--btn-hover-shift);
+  }
+  .ui-btn-primary:active {
+    translate: var(--btn-active-shift);
+    box-shadow: none;
+  }
+
+  .ui-btn-secondary {
+    background: var(--btn-secondary-bg);
+    color: var(--color-text);
+    border: var(--btn-secondary-border);
+    box-shadow: var(--btn-secondary-shadow);
+  }
+  .ui-btn-secondary:hover {
+    border-color: var(--btn-secondary-hover-border);
+    color: var(--color-link);
+    translate: var(--btn-hover-shift);
+  }
+  .ui-btn-secondary:active {
+    translate: var(--btn-active-shift);
+    box-shadow: none;
+  }
+
+  .ui-btn-ghost {
+    background: transparent;
+    color: var(--color-text);
+  }
+  .ui-btn-ghost:hover {
+    background: var(--color-border);
+  }
+
+  .ui-btn-glass {
+    color: var(--color-text);
+  }
+  .ui-btn-glass:hover {
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  /* Small label chips (project tags, skill chips). */
+  .ui-chip {
+    border: var(--chip-border);
+    background: var(--chip-bg);
+    border-radius: var(--radius-full);
+  }
+
+  /* Label above a section heading. Its look is a theme decision, not a per-section one. */
+  .eyebrow {
+    display: block;
+    width: fit-content;
+    margin-bottom: 0.75rem;
+    font-family: var(--eyebrow-font);
+    font-size: var(--eyebrow-size);
+    font-weight: var(--eyebrow-weight);
+    font-style: var(--eyebrow-style);
+    text-transform: var(--eyebrow-transform);
+    letter-spacing: var(--eyebrow-tracking);
+    color: var(--eyebrow-color);
+    background: var(--eyebrow-bg);
+    padding: var(--eyebrow-padding);
+    border: var(--eyebrow-border);
+    border-radius: var(--eyebrow-radius);
+  }
+
+  /* Portrait frame: follows the card variant so it matches the cards around it. */
+  .ui-photo-frame {
+    border: var(--card-border);
+    box-shadow: var(--card-shadow, none);
+    border-radius: var(--radius-xl);
+  }
+
+  .marquee-track {
+    animation: marquee-scroll var(--marquee-duration, 48s) linear infinite;
+    will-change: transform;
+  }
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+/* Decorative glow behind the hero and portrait. Themes that draw their own background turn it down or off. */
+.hero-glow {
+  opacity: var(--hero-glow-opacity, 1);
+}
+
+/* Without animation the ticker becomes a wrapped, centred list and the duplicate copy is dropped. */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: auto;
+  }
+  .marquee-dup {
+    display: none;
+  }
+  body::before {
+    animation: none;
+  }
+}
+html[data-motion="off"] .marquee-track {
+  flex-wrap: wrap;
+  justify-content: center;
+  width: auto;
+}
+html[data-motion="off"] .marquee-dup {
+  display: none;
+}
+
+/* The typing cursor of the call-to-action sentence (TypewriterText): a 3 px bar one em tall, 2 px after the typed letters.
+   It lies out of the text flow, at the top left of its line, and the component moves it to the end of the typed letters with
+   a transform that puts the middle of the letter box on the top edge; the negative top margin then centres the bar on it.
+   A transform never counts as a layout shift. It stays hidden until the component has placed it, so it never shows at the
+   corner of the line while the page hydrates. */
+.typed-caret {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 1em;
+  margin-left: 0.125rem;
+  margin-top: -0.5em;
+  background: currentColor;
+}
+.typed-caret:not([data-placed]) {
+  visibility: hidden;
+}
+
+/* The part of the typed word that has not been typed yet. The word is one complete text node, so the browser lays it out as
+   it will look when finished; these letters are only made transparent, which moves nothing. The rule for it,
+   ::highlight(typed-rest), is added by TypewriterText.tsx as a constructed stylesheet, because the build's CSS compiler reports
+   the ::highlight() pseudo-element as a warning. */
+
+/* The room the cursor would have taken, kept in front of the full stop in every layer of the sentence. It lies at the end of
+   the text, where it never changes line, and it puts the stop 5 px after the word as the cursor did. Where the live line shows
+   no cursor, because the visitor prefers reduced motion or the admin turned animation off, the stop follows the word directly. */
+.typed-caret-gap {
+  margin-left: calc(0.125rem + 3px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .typed-caret-gap {
+    margin-left: 0;
+  }
+}
+html[data-motion="off"] .typed-caret-gap {
+  margin-left: 0;
+}

@@ -1,0 +1,10 @@
+[ember] web scans 49s, grids ['gate', 'off', 'win'], 1 rounds on 3 pages
+[ember] r00 title    {"s": 1.057, "sp": 0.7, "c_s": 1.0041, "c_V": 0.8, "c_n": 0.8215, "c_D": 0.8646} gate: 0 [] | off: 0 [] | win: 0 []
+[ember] r00 (outside the roles: [416, 512, 644, 1056, 1060])  [98s]
+[ember]       outside key: div.mt-8.flex "View projectsStart a project" [416]
+[ember]       outside key: p.text-base.leading-relaxed "I build fast, accessible products an" [644]
+[ember]       outside key: span.block "Mohamad Aditya Subagja" [512]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1056]
+[ember]       outside key: ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" [1060]
+== best per role (fewest widths on the first grid)
+[ember] best title    {"s": 1.057, "sp": 0.7, "c_s": 1.0041, "c_V": 0.8, "c_n": 0.8215, "c_D": 0.8646}: gate 0 | off 0 | win 0

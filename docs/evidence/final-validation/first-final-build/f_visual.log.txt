@@ -1,0 +1,45 @@
+
+Running 38 tests using 1 worker
+
+[1/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › classic light
+[2/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › classic dark
+[3/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › canopy light
+[4/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › canopy dark
+[5/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › sendapp light
+[6/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › sendapp dark
+[7/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › pipe light
+[8/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › pipe dark
+[9/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › sketch light
+[10/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › sketch dark
+[11/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › cape light
+[12/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › cape dark
+[13/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voltage light
+[14/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voltage dark
+[15/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › atelier light
+[16/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › atelier dark
+[17/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › cobalt light
+[18/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › cobalt dark
+[19/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › crimson light
+[20/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › crimson dark
+[21/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › folio light
+[22/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › folio dark
+[23/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › ember light
+[24/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › ember dark
+[25/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › float light
+[26/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › float dark
+[27/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › showcase light
+[28/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › showcase dark
+[29/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › arcade light
+[30/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › arcade dark
+[31/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › lineup light
+[32/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › lineup dark
+[33/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › glacier light
+[34/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › glacier dark
+[35/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › meadow light
+[36/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › meadow dark
+[37/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voyage light
+[38/38] [chromium] › tests/quality/visual.spec.ts:52:11 › visual regression against the baseline build › voyage dark
+  Slow test file: [chromium] › tests/quality/visual.spec.ts (6.4m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  38 passed (6.4m)
+exit=0 seconds=387

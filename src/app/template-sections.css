@@ -1,0 +1,572 @@
+/* ==========================================================================
+   TEMPLATE SECTIONS: carrying the hero's design down the page
+
+   Until now a template changed the palette, type and shape of the page but
+   every section under the hero kept one shared layout, so the composition of
+   the hero stopped at the first screen. This file gives each template its own
+   rhythm below the hero:
+
+   1. SURFACES  A section sits on `plain` (the page), `tint` (a soft panel in
+      the template's primary colour) or `band` (the coloured surface the hero
+      and footer use). `TEMPLATE_SECTION_SKIN` in lib/appearance.ts chooses per
+      template and section; it reaches this file as `data-skin-<section>` on
+      <main>. Nothing here is chosen by section id alone.
+   2. MOTIFS    Each template repeats a signature of its hero in the sections:
+      plus marks, dots, a stripe, a folder tab, a ring, ghost numerals.
+      Motifs are pseudo-elements built from gradients and the template's own
+      tokens. They hold no words, take no clicks and are hidden from assistive
+      technology by being generated content with an empty text alternative.
+
+   Everything is token-driven (no raw colours), so every template follows its
+   own light and dark values. Classic has no `data-template`, so none of this
+   applies to it.
+   ========================================================================== */
+
+/* The page's own text colours, remembered before a band overrides them for its headings. */
+html[data-template] {
+  --ink: var(--color-text);
+  --ink-muted: var(--color-text-muted);
+  --ink-subtle: var(--color-text-subtle);
+  --ink-border: var(--color-border);
+  --ink-link: var(--color-link);
+}
+
+/* Section numbers, used by the templates that print them. */
+html[data-template] main {
+  counter-reset: skin-section;
+}
+
+html[data-template] main :is(#about, #skills, #experience, #projects, #testimonials, #contact) {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  counter-increment: skin-section;
+}
+
+/* ==========================================================================
+   SURFACE: TINT
+   ========================================================================== */
+
+html[data-template] main[data-skin-about="tint"] #about,
+html[data-template] main[data-skin-skills="tint"] #skills,
+html[data-template] main[data-skin-experience="tint"] #experience,
+html[data-template] main[data-skin-projects="tint"] #projects,
+html[data-template] main[data-skin-testimonials="tint"] #testimonials {
+  background: color-mix(in oklab, var(--color-primary) 6%, var(--color-bg));
+  border-block: 1px solid var(--ink-border);
+}
+
+/* ==========================================================================
+   SURFACE: BAND
+   The section takes the hero's coloured surface. Its own headings and copy
+   switch to the band's text colours; cards inside keep a readable surface of
+   their own, so a card never inherits light-on-light text.
+   ========================================================================== */
+
+html[data-template] main[data-skin-about="band"] #about,
+html[data-template] main[data-skin-skills="band"] #skills,
+html[data-template] main[data-skin-experience="band"] #experience,
+html[data-template] main[data-skin-projects="band"] #projects,
+html[data-template] main[data-skin-testimonials="band"] #testimonials,
+html[data-template] main[data-skin-contact="band"] #contact {
+  background: linear-gradient(135deg, var(--band-bg), var(--band-bg-end));
+  color: var(--band-text);
+
+  --color-text: var(--band-text);
+  --color-text-muted: var(--band-text-muted);
+  --color-text-subtle: var(--band-text-muted);
+  --color-border: var(--band-border);
+  --color-link: var(--band-text);
+
+  /* Labels and the highlighted word use the pair the template guarantees to contrast on a band. */
+  --eyebrow-bg: var(--band-cta-bg);
+  --eyebrow-color: var(--band-cta-fg);
+  --eyebrow-padding: 0.3rem 0.8rem;
+  --eyebrow-border: 0 solid transparent;
+  --eyebrow-radius: var(--radius-full);
+  --title-hl-bg: var(--band-cta-bg);
+  --title-hl-color: var(--band-cta-fg);
+  --title-hl-border: 0 solid transparent;
+}
+
+/* A card on a band: its own light surface and its own dark text. */
+html[data-template] main :is(
+    [data-skin-about="band"] #about,
+    [data-skin-skills="band"] #skills,
+    [data-skin-experience="band"] #experience,
+    [data-skin-projects="band"] #projects,
+    [data-skin-testimonials="band"] #testimonials,
+    [data-skin-contact="band"] #contact
+  ) .glass {
+  --card-bg: var(--band-surface);
+  --card-blur: none;
+  --color-text: var(--band-on-surface);
+  --color-text-muted: color-mix(in oklab, var(--band-on-surface) 76%, var(--band-surface));
+  --color-text-subtle: color-mix(in oklab, var(--band-on-surface) 68%, var(--band-surface));
+  --color-border: color-mix(in oklab, var(--band-on-surface) 16%, transparent);
+  --color-link: var(--ink-link, var(--color-primary));
+  color: var(--band-on-surface);
+}
+
+/*
+ * Form fields in a contact section that is painted as a band. Whatever surface
+ * the field sits on (the band itself, a card, a framed panel or a translucent
+ * panel), the page's elevated fill is a fixed light or dark colour that does not
+ * follow that surface, so a field keeping it can read light-on-light. The field
+ * is instead a faint tint of its own text colour over whatever is behind it, so
+ * the text always sits on the surface the gate already checks it against. An
+ * invalid field keeps its danger border.
+ */
+html[data-template] main :is([data-skin-contact="band"] #contact) :is(input, textarea):not([aria-invalid="true"]) {
+  background-color: color-mix(in oklab, var(--color-text) 5%, transparent);
+  border-color: color-mix(in oklab, var(--color-text) 50%, transparent);
+}
+
+/* Buttons on a band follow the band's call-to-action pair, except inside a card. */
+html[data-template] main :is(
+    [data-skin-about="band"] #about,
+    [data-skin-skills="band"] #skills,
+    [data-skin-experience="band"] #experience,
+    [data-skin-projects="band"] #projects,
+    [data-skin-testimonials="band"] #testimonials,
+    [data-skin-contact="band"] #contact
+  ) :is(.ui-btn-primary, .ui-btn-glass):not(.glass *) {
+  background: var(--band-cta-bg);
+  color: var(--band-cta-fg);
+  border-color: var(--band-cta-bg);
+}
+
+html[data-template] main :is(
+    [data-skin-about="band"] #about,
+    [data-skin-skills="band"] #skills,
+    [data-skin-experience="band"] #experience,
+    [data-skin-projects="band"] #projects,
+    [data-skin-testimonials="band"] #testimonials,
+    [data-skin-contact="band"] #contact
+  ) .ui-btn-secondary:not(.glass *) {
+  background: transparent;
+  color: var(--band-text);
+  border-color: var(--band-border);
+}
+
+/* ==========================================================================
+   MOTIF HELPERS
+   Every motif is generated content with an empty alternative, drawn behind
+   the section's own content (z-index -1 inside the section's own stacking
+   context) and never receives pointer events.
+   ========================================================================== */
+
+html[data-template] main :is(#about, #skills, #experience, #projects, #testimonials, #contact)::before,
+html[data-template] main :is(#about, #skills, #experience, #projects, #testimonials, #contact)::after {
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   CANOPY: flat blocks and plus marks
+   ========================================================================== */
+
+html[data-template="canopy"] main :is(#about, #projects)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 3.5rem;
+  inset-inline-end: clamp(1rem, 8vw, 7rem);
+  width: 5.5rem;
+  aspect-ratio: 1;
+  opacity: 0.3;
+  background:
+    linear-gradient(var(--color-primary) 0 0) center / 100% 3px no-repeat,
+    linear-gradient(var(--color-primary) 0 0) center / 3px 100% no-repeat;
+}
+
+html[data-template="canopy"] main #skills {
+  margin-inline: clamp(0.75rem, 3vw, 2.5rem);
+  border-radius: var(--radius-xl);
+  border: 0;
+}
+
+html[data-template="canopy"] main #contact {
+  margin-inline: clamp(0.75rem, 3vw, 2.5rem);
+  margin-block-end: 2rem;
+  border-radius: var(--radius-xl);
+}
+
+/* ==========================================================================
+   SENDAPP: dotted paper, thick rules, confetti
+   ========================================================================== */
+
+html[data-template="sendapp"] main :is(#about, #experience, #projects)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.5;
+  background: radial-gradient(color-mix(in oklab, var(--color-border-strong) 28%, transparent) 1.3px, transparent 1.6px) 0 0 / 24px 24px;
+  mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
+}
+
+html[data-template="sendapp"] main :is(#skills, #testimonials, #contact) {
+  border-block: 2px solid var(--color-border-strong);
+}
+
+html[data-template="sendapp"] main[data-skin-skills="tint"] #skills {
+  background: color-mix(in oklab, var(--deco-pink) 26%, var(--color-bg));
+}
+
+html[data-template="sendapp"] main[data-skin-testimonials="tint"] #testimonials {
+  background: color-mix(in oklab, var(--deco-yellow) 30%, var(--color-bg));
+}
+
+/* In dark mode the same decorative colours are mixed in more lightly, so muted text stays AA. */
+html[data-template="sendapp"][data-mode="dark"] main[data-skin-skills="tint"] #skills {
+  background: color-mix(in oklab, var(--deco-pink) 12%, var(--color-bg));
+}
+
+html[data-template="sendapp"][data-mode="dark"] main[data-skin-testimonials="tint"] #testimonials {
+  background: color-mix(in oklab, var(--deco-yellow) 12%, var(--color-bg));
+}
+
+html[data-template="sendapp"] main :is(#skills, #testimonials)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(circle at 94% 16%, var(--deco-coral) 0 0.9rem, transparent calc(0.9rem + 1px)),
+    radial-gradient(circle at 90% 30%, var(--deco-ink) 0 0.4rem, transparent calc(0.4rem + 1px)),
+    radial-gradient(circle at 4% 84%, var(--deco-yellow) 0 0.7rem, transparent calc(0.7rem + 1px));
+}
+
+/* ==========================================================================
+   PIPE: floating gradient light
+   ========================================================================== */
+
+html[data-template="pipe"] main #skills::before,
+html[data-template="pipe"] main #contact::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(46rem 24rem at 88% 0%, rgb(255 255 255 / 0.2), transparent 70%),
+    radial-gradient(34rem 20rem at 6% 100%, rgb(255 255 255 / 0.12), transparent 70%);
+}
+
+html[data-template="pipe"] main[data-skin-projects="tint"] #projects {
+  background:
+    radial-gradient(52rem 26rem at 100% 0%, color-mix(in oklab, var(--color-primary) 14%, transparent), transparent 70%),
+    color-mix(in oklab, var(--color-primary) 4%, var(--color-bg));
+}
+
+/* ==========================================================================
+   SKETCH: dashed frames, tilted labels, hand-set cards
+   ========================================================================== */
+
+html[data-template="sketch"] main :is(#skills, #testimonials, #contact) {
+  border-block: 2px dashed color-mix(in oklab, var(--color-primary) 45%, transparent);
+}
+
+html[data-template="sketch"] main .eyebrow {
+  rotate: -2deg;
+  transform-origin: left center;
+}
+
+html[data-template="sketch"] main #projects article:nth-child(odd) {
+  rotate: -0.5deg;
+}
+
+html[data-template="sketch"] main #projects article:nth-child(even) {
+  rotate: 0.5deg;
+}
+
+html[data-template="sketch"] main #about::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 2.5rem;
+  inset-inline-end: clamp(1rem, 6vw, 5rem);
+  width: 9rem;
+  height: 9rem;
+  border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%;
+  background: var(--frame-gradient);
+  opacity: 0.16;
+}
+
+/* ==========================================================================
+   CAPE: dark glass, soft light pools
+   ========================================================================== */
+
+html[data-template="cape"] main #skills::before,
+html[data-template="cape"] main #contact::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(48rem 28rem at 84% 10%, color-mix(in oklab, var(--color-primary) 38%, transparent), transparent 64%),
+    radial-gradient(34rem 24rem at 4% 98%, color-mix(in oklab, var(--color-accent) 26%, transparent), transparent 64%);
+}
+
+html[data-template="cape"] main[data-skin-about="tint"] #about {
+  background:
+    radial-gradient(40rem 22rem at 100% 0%, color-mix(in oklab, var(--color-accent) 16%, transparent), transparent 70%),
+    color-mix(in oklab, var(--color-primary) 5%, var(--color-bg));
+}
+
+/* ==========================================================================
+   VOLTAGE: blueprint grid, hazard stripe, numbered labels
+   ========================================================================== */
+
+html[data-template="voltage"] main #skills::before,
+html[data-template="voltage"] main #contact::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.1) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+html[data-template="voltage"] main :is(#skills, #contact)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-inline: 0;
+  top: 0;
+  height: 0.75rem;
+  background: repeating-linear-gradient(135deg, var(--band-highlight, var(--band-cta-bg)) 0 14px, var(--deco-ink) 14px 28px);
+}
+
+html[data-template="voltage"] main[data-skin-experience="tint"] #experience {
+  background:
+    linear-gradient(to right, color-mix(in oklab, var(--color-primary) 9%, transparent) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-primary) 9%, transparent) 1px, transparent 1px) 0 0 / 56px 56px,
+    color-mix(in oklab, var(--color-primary) 5%, var(--color-bg));
+}
+
+html[data-template="voltage"] main .eyebrow::before {
+  content: counter(skin-section, decimal-leading-zero) " / " / "";
+}
+
+/* ==========================================================================
+   ATELIER: editorial hairlines and ghost numerals
+   ========================================================================== */
+
+html[data-template="atelier"] main :is(#about, #skills, #experience, #projects, #testimonials)::after {
+  content: counter(skin-section, decimal-leading-zero) / "";
+  position: absolute;
+  z-index: -1;
+  top: 0.5rem;
+  inset-inline-end: clamp(0.5rem, 5vw, 4rem);
+  font-family: var(--font-heading);
+  font-size: clamp(8rem, 22vw, 18rem);
+  font-style: italic;
+  line-height: 1;
+  color: color-mix(in oklab, var(--color-text) 6%, transparent);
+}
+
+html[data-template="atelier"] main :is(#skills, #contact) {
+  border-block: 1px solid var(--ink-border);
+}
+
+html[data-template="atelier"] main .eyebrow::before {
+  content: counter(skin-section, decimal-leading-zero) "  " / "";
+  font-style: italic;
+}
+
+/* ==========================================================================
+   COBALT: pale cobalt wash, a heavy bottom edge
+   ========================================================================== */
+
+html[data-template="cobalt"] main[data-skin-experience="tint"] #experience {
+  background: color-mix(in oklab, var(--color-primary) 9%, var(--color-bg));
+}
+
+html[data-template="cobalt"] main :is(#skills, #contact) {
+  border-bottom: 0.6rem solid color-mix(in oklab, var(--band-text) 90%, var(--band-bg));
+}
+
+html[data-template="cobalt"] main :is(#about, #projects)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 3rem;
+  inset-inline-end: clamp(1rem, 6vw, 5rem);
+  width: 7rem;
+  aspect-ratio: 1;
+  border-radius: var(--radius-full);
+  background: radial-gradient(circle at 30% 30%, color-mix(in oklab, var(--color-primary) 30%, transparent), transparent 70%);
+}
+
+/* ==========================================================================
+   CRIMSON: thin red rules, square numerals, condensed ghost numbers
+   ========================================================================== */
+
+html[data-template="crimson"] main :is(#skills, #contact) {
+  border-block: 3px solid var(--color-primary);
+}
+
+html[data-template="crimson"] main :is(#about, #projects, #experience)::after {
+  content: counter(skin-section, decimal-leading-zero) / "";
+  position: absolute;
+  z-index: -1;
+  top: 1rem;
+  inset-inline-end: clamp(0.5rem, 4vw, 3rem);
+  font-family: var(--font-heading);
+  font-size: clamp(8rem, 20vw, 16rem);
+  font-weight: 700;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px color-mix(in oklab, var(--color-primary) 40%, transparent);
+}
+
+html[data-template="crimson"] main .eyebrow::before {
+  content: counter(skin-section, decimal-leading-zero) "  " / "";
+}
+
+/* ==========================================================================
+   FOLIO: ruled paper and folder tabs
+   ========================================================================== */
+
+html[data-template="folio"] main :is(#about, #projects, #testimonials)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: 0.55;
+  background: linear-gradient(transparent 2.4rem, color-mix(in oklab, var(--color-border-strong, var(--color-border)) 18%, transparent) calc(2.4rem + 1px)) 0 0 / 100% 2.5rem;
+  mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
+}
+
+html[data-template="folio"] main :is(#skills, #experience, #contact) {
+  margin-top: 2.25rem;
+  overflow-y: visible;
+}
+
+/* The tab on top of a folder section. It has the folder's own colour, so it reads as one shape. */
+html[data-template="folio"] main :is(#skills, #experience, #contact)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -2.25rem;
+  inset-inline-start: clamp(1.5rem, 6vw, 5rem);
+  width: clamp(9rem, 22vw, 14rem);
+  height: 2.25rem;
+  border-radius: 0.9rem 0.9rem 0 0;
+  background: inherit;
+  border: inherit;
+  border-bottom: 0;
+}
+
+html[data-template="folio"] main[data-skin-skills="band"] #skills::before,
+html[data-template="folio"] main[data-skin-contact="band"] #contact::before {
+  background: var(--band-bg);
+}
+
+html[data-template="folio"] main[data-skin-experience="tint"] #experience::before {
+  background: color-mix(in oklab, var(--color-primary) 6%, var(--color-bg));
+  border: 1px solid var(--ink-border);
+  border-bottom: 0;
+}
+
+/* ==========================================================================
+   EMBER: warm glows and a slow ring
+   ========================================================================== */
+
+html[data-template="ember"] main :is(#about, #experience, #projects)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(38rem 24rem at 96% 6%, color-mix(in oklab, var(--color-primary) 13%, transparent), transparent 68%),
+    radial-gradient(30rem 20rem at 2% 94%, color-mix(in oklab, var(--color-accent) 11%, transparent), transparent 68%);
+}
+
+html[data-template="ember"] main :is(#skills, #contact)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 2rem;
+  inset-inline-end: clamp(-4rem, 2vw, 3rem);
+  width: clamp(9rem, 20vw, 15rem);
+  aspect-ratio: 1;
+  border-radius: var(--radius-full);
+  border: 2px dashed color-mix(in oklab, var(--color-primary) 55%, transparent);
+}
+
+html[data-template="ember"] main[data-skin-contact="band"] #contact::after {
+  border-color: color-mix(in oklab, var(--band-text) 45%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-template="ember"]:not([data-motion="off"]) main :is(#skills, #contact)::after {
+    animation: skin-ring-turn 60s linear infinite;
+  }
+}
+
+@keyframes skin-ring-turn {
+  to {
+    rotate: 360deg;
+  }
+}
+
+/* ==========================================================================
+   FLOAT: thin dividers and nothing else
+   ========================================================================== */
+
+html[data-template="float"] main :is(#about, #skills, #experience, #projects, #contact) {
+  border-top: 1px solid var(--ink-border);
+}
+
+html[data-template="float"] main .eyebrow::before {
+  content: counter(skin-section, decimal-leading-zero) "  " / "";
+  color: var(--color-text-subtle);
+}
+
+/* ==========================================================================
+   SHOWCASE: scan lines on the red bands, arcs behind the closing call
+   ========================================================================== */
+
+html[data-template="showcase"] main :is(#skills, #contact)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, rgb(0 0 0 / 0.1) 0 1px, transparent 1px 4px);
+}
+
+html[data-template="showcase"] main #contact::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-radial-gradient(circle at 50% 135%, transparent 0 3.5rem, color-mix(in oklab, var(--band-text) 14%, transparent) 3.5rem calc(3.5rem + 1px));
+}
+
+html[data-template="showcase"] main :is(#about, #projects, #testimonials) .eyebrow::before {
+  content: counter(skin-section, decimal-leading-zero) " / " / "";
+}
+
+/* ==========================================================================
+   SMALL SCREENS: motifs that would crowd the content step back
+   ========================================================================== */
+
+@media (max-width: 640px) {
+  html[data-template] main :is(#about, #skills, #experience, #projects, #testimonials, #contact)::after {
+    opacity: 0.5;
+  }
+
+  html[data-template="canopy"] main :is(#skills, #contact) {
+    margin-inline: 0.5rem;
+  }
+}
+
+@media (forced-colors: active) {
+  html[data-template] main :is(#about, #skills, #experience, #projects, #testimonials, #contact)::before,
+  html[data-template] main :is(#about, #skills, #experience, #projects, #testimonials, #contact)::after {
+    display: none;
+  }
+}

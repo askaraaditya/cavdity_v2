@@ -1,0 +1,27 @@
+
+Running 22 tests using 1 worker
+
+[1/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › classic default
+[2/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › classic brutal
+[3/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › classic aurora
+[4/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › classic editorial
+[5/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › canopy default
+[6/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › sendapp default
+[7/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › pipe default
+[8/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › sketch default
+[9/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › cape default
+[10/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › voltage default
+[11/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › atelier default
+[12/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › cobalt default
+[13/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › crimson default
+[14/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › folio default
+[15/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › ember default
+[16/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › float default
+[17/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › showcase default
+[18/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › arcade default
+[19/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › lineup default
+[20/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › glacier default
+[21/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › meadow default
+[22/22] [chromium] › tests/quality/font-preload.spec.ts:31:11 › the fonts a template needs are preloaded, once each, and nothing else is › voyage default
+  22 passed (3.6m)
+exit=0 seconds=219

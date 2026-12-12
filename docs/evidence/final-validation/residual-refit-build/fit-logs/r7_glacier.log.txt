@@ -1,0 +1,5 @@
+[glacier] web scans 58s, grids ['gate', 'off', 'win'], 1 rounds on 1 pages
+[glacier] r00 title    {"s": 0.9955113818531582, "sp": 1.0, "c_&": 0.8499519076627124, "c_S": 1.1671475900395427} gate: 0 [] | off: 0 [] | win: 0 []
+[glacier] r00 (outside the roles: [])  [124s]
+== best per role (fewest widths on the first grid)
+[glacier] best title    {"s": 0.9955113818531582, "sp": 1.0, "c_&": 0.8499519076627124, "c_S": 1.1671475900395427}: gate 0 | off 0 | win 0

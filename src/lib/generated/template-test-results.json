@@ -1,0 +1,349 @@
+{
+  "generatedAt": "2026-11-24T09:08:44Z",
+  "runner": "Playwright (Chromium) harness run against a local production build",
+  "environment": "Chromium only. Local production build and local Postgres. Test machine fonts for Arial and Times New Roman are metric-compatible stand-ins (Arimo, Tinos). No Firefox, no WebKit, no physical phones or tablets, no screen reader. Contrast that axe reports as needs review (text over gradients or images) is covered by the static contrast gate, not by axe.",
+  "templates": {
+    "classic": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "canopy": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "sendapp": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "pipe": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "sketch": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "cape": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "voltage": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "atelier": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "cobalt": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "crimson": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "folio": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "ember": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "float": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "showcase": {
+      "passed": 288,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "arcade": {
+      "passed": 298,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry and services/process/pricing/FAQ item appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "lineup": {
+      "passed": 298,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry and services/process/pricing/FAQ item appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "glacier": {
+      "passed": 298,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry and services/process/pricing/FAQ item appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "meadow": {
+      "passed": 298,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry and services/process/pricing/FAQ item appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    },
+    "voyage": {
+      "passed": 298,
+      "failed": 0,
+      "failures": [],
+      "covered": [
+        "Public home page with this template live, light and dark, at 1440x900, 1280x800, 768x1024, 390x844 and 360x800",
+        "Section rendering: about, skills, experience, projects, contact, footer",
+        "Content parity: every published project, timeline entry and services/process/pricing/FAQ item appears",
+        "No horizontal overflow, no console error or failed request, layout shift under 0.1",
+        "Scroll reveal completes; reduced motion shows everything with no endless animation",
+        "Scroll reveal after a jump straight to the bottom at 1440x900 and 390x844: nothing stays hidden on screen, everything a jump skipped is revealed when scrolled back to",
+        "In-page links resolve, outside links open safely, LinkedIn, Instagram and e-mail links present",
+        "Menu navigation at 1440x900 and 390x844",
+        "axe-core WCAG 2.0/2.1 A and AA at 1440x900 and 390x844",
+        "Stress: the longest name, role, tagline, project, timeline and item titles at 1440, 768, 390 and 360 wide, no overflow",
+        "Edited copy (skip link, footer line) reaches the page"
+      ]
+    }
+  }
+}

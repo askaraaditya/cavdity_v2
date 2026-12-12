@@ -1,0 +1,38 @@
+atelier | div.mt-8.flex "View projectsStart a project" | is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 408
+canopy | ul.mt-3.flex "Design SystemFigmaNext.jsTailwind CS" | is 22px tall in the web font and 50px in the fallback face at 1 of 200 widths: 1040
+classic | p.mt-6.max-w-xl "I build fast, accessible products an" | is 146.3px tall in the web font and 117px in the fallback face at 1 of 199 widths: 448
+cobalt | p.order-2.max-w-xs "I build fast, accessible products an" | is 45.5px tall in the web font and 68.3px in the fallback face at 3 of 198 widths: 360, 864, 1104
+cobalt | p.order-3.max-w-xs "Focused on Frontend Engineering, Bac" | is 68.3px tall in the web font and 91px in the fallback face at 4 of 198 widths: 824-832, 976-984
+crimson | div.mt-8.flex "View projectsStart a project" | is 128px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416
+ember | div.mt-8.flex "View projectsStart a project" | is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416
+ember | span.block "Mohamad Aditya Subagja" | is 83.2px tall in the web font and 41.6px in the fallback face at 1 of 200 widths: 512
+ember | span.title-highlight.mt-1 "Software Engineer & Visual Designer" | is 124.8px tall in the web font and 166.4px in the fallback face at 24 of 200 widths: 328, 384, 1032-1200
+ember | ul.mt-8.flex "Frontend EngineeringBackend & APIsSy" | is 104px tall in the web font and 162px in the fallback face at 1 of 200 widths: 1056
+float | ul.mx-auto.flex "Frontend Engineering-Backend & APIs-" | is 108px tall in the web font and 148px in the fallback face at 4 of 200 widths: 456, 536-552
+folio | div.mt-8.flex "View projectsStart a project" | is 126px tall in the web font and 58px in the fallback face at 1 of 199 widths: 416
+folio | p.font-display.text-xl "Cavdity Visual: Brand System" | is 28px tall in the web font and 56px in the fallback face at 1 of 199 widths: 440
+folio | p.mt-1.text-sm "Designer & Frontend Engineer · 2025" | is 20px tall in the web font and 40px in the fallback face at 1 of 199 widths: 344
+folio | p.mt-7.max-w-sm "I build fast, accessible products an" | is 38.5px tall in the web font and 57.8px in the fallback face at 2 of 199 widths: 360-368
+glacier | p.text-base.leading-relaxed "I build fast, accessible products an" | is 117px tall in the web font and 87.8px in the fallback face at 1 of 201 widths: 648
+glacier | p.text-sm.font-semibold "Software Engineer & Visual Designer" | is 33px tall in the web font and 52.9px in the fallback face at 1 of 201 widths: 784
+glacier | span.block "MSMohamad Aditya Subagja" | is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 488
+glacier | span.block "Software Engineer & Visual Designer" | is 116.6px tall in the web font and 77.8px in the fallback face at 3 of 201 widths: 336, 744-752
+lineup | li.flex.list-none "DDesign & Visual Systems" | is 88.1px tall in the web font and 104.1px in the fallback face at 1 of 200 widths: 336
+lineup | ul.mt-8.flex "FFrontend EngineeringBBackend & APIs" | is 180px tall in the web font and 244px in the fallback face at 1 of 200 widths: 880
+sendapp | p.text-base.leading-relaxed "I build fast, accessible products an" | is 78px tall in the web font and 104px in the fallback face at 18 of 198 widths: 496-632
+sendapp | span.block.pt-4 "Mohamad Aditya Subagja" | is 80px tall in the web font and 48px in the fallback face at 1 of 198 widths: 336
+sendapp | span.inline-block.rounded-full "Software Engineer" | is 88px tall in the web font and 52px in the fallback face at 3 of 198 widths: 352, 1104-1112
+sendapp | span.inline-block.rounded-full "Visual Designer" | is 52px tall in the web font and 88px in the fallback face at 2 of 198 widths: 344, 1032
+sketch | a.inline-flex.items-center "View projects" | is 56px tall in the web font and 58px in the fallback face at 1 of 201 widths: 384
+voltage | a.font-display.text-lg "Cavdity Visual" | is 56px tall in the web font and 28px in the fallback face at 1 of 200 widths: 784
+voltage | li "About" | is 48px tall in the web font and 24px in the fallback face at 1 of 200 widths: 784
+voltage | li "Contact" | is 48px tall in the web font and 24px in the fallback face at 1 of 200 widths: 784
+voltage | li "Experience" | is 48px tall in the web font and 24px in the fallback face at 1 of 200 widths: 784
+voltage | li "Projects" | is 48px tall in the web font and 24px in the fallback face at 1 of 200 widths: 784
+voltage | li "Skills" | is 48px tall in the web font and 24px in the fallback face at 1 of 200 widths: 784
+voltage | span.block "Mohamad Aditya Subagja" | is 40.4px tall in the web font and 80.8px in the fallback face at 1 of 200 widths: 792
+voltage | span.inline-block.-rotate-2 "Software Engineer" | is 57.9px tall in the web font and 90.5px in the fallback face at 1 of 200 widths: 544
+voltage | span.inline-flex.min-w-0 "Let's talk" | is 40px tall in the web font and 20px in the fallback face at 1 of 200 widths: 784
+voyage | span.block "Mohamad Aditya Subagja" | is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 496
+voyage | span.block "Software Engineer & Visual Designer" | is 116.6px tall in the web font and 155.5px in the fallback face at 2 of 201 widths: 328, 1040
+voyage | ul.mx-auto.flex "Frontend EngineeringBackend & APIsSy" | is 92px tall in the web font and 132px in the fallback face at 1 of 201 widths: 1208

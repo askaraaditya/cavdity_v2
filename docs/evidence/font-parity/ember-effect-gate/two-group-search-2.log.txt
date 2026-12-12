@@ -1,0 +1,62 @@
+group A: AMbdhjmy  group B: &DEVeflnrsw
+sA=None sB=None: win 3 [328, 1080, 1180]
+sA=101.5 sB=98.0: win 3 [320, 375, 1024]
+sA=101.5 sB=98.5: win 1 [375]  gate 7   off 4 
+sA=101.5 sB=98.75: win 1 [375]  gate 9   off 4 
+sA=101.5 sB=99.0: win 1 [375]  gate 9   off 5 
+sA=101.5 sB=99.25: win 1 [375]  gate 10   off 7 
+sA=101.5 sB=99.5: win 2 [375, 1080]
+sA=101.5 sB=100.0: win 4 [320, 375, 720, 1080]
+sA=101.5 sB=100.25: win 2 [320, 1080]
+sA=101.5 sB=100.5: win 2 [320, 1080]
+sA=101.5 sB=100.75: win 2 [320, 1080]
+sA=101.75 sB=98.0: win 2 [375, 1024]
+sA=101.75 sB=98.5: win 1 [375]  gate 6   off 4 
+sA=101.75 sB=98.75: win 1 [375]  gate 8   off 4 
+sA=101.75 sB=99.0: win 1 [375]  gate 8   off 6 
+sA=101.75 sB=99.25: win 1 [375]  gate 9   off 6 
+sA=101.75 sB=99.5: win 2 [375, 1080]
+sA=101.75 sB=100.0: win 2 [375, 1080]
+sA=101.75 sB=100.25: win 1 [1080]  gate 15   off 12 
+sA=101.75 sB=100.5: win 1 [1080]  gate 17   off 13 
+sA=101.75 sB=100.75: win 1 [1080]  gate 18   off 16 
+sA=102.0 sB=98.0: win 2 [375, 1024]
+sA=102.0 sB=98.5: win 1 [375]  gate 6   off 4 
+sA=102.0 sB=98.75: win 1 [375]  gate 8   off 4 
+sA=102.0 sB=99.0: win 1 [375]  gate 8   off 5 
+sA=102.0 sB=99.25: win 1 [375]  gate 9   off 6 
+sA=102.0 sB=99.5: win 2 [375, 1080]
+sA=102.0 sB=100.0: win 2 [375, 1080]
+sA=102.0 sB=100.25: win 1 [1080]  gate 15   off 13 
+sA=102.0 sB=100.5: win 1 [1080]  gate 17   off 14 
+sA=102.0 sB=100.75: win 2 [720, 1080]
+sA=102.25 sB=98.0: win 2 [375, 1024]
+sA=102.25 sB=98.5: win 1 [375]  gate 6   off 4 
+sA=102.25 sB=98.75: win 2 [375, 720]
+sA=102.25 sB=99.0: win 2 [375, 720]
+sA=102.25 sB=99.25: win 1 [375]  gate 9   off 6 
+sA=102.25 sB=99.5: win 3 [375, 720, 1080]
+sA=102.25 sB=100.0: win 3 [375, 720, 1080]
+sA=102.25 sB=100.25: win 1 [1080]  gate 15   off 14 
+sA=102.25 sB=100.5: win 2 [720, 1080]
+sA=102.25 sB=100.75: win 1 [1080]  gate 18   off 15 
+sA=102.5 sB=98.0: win 2 [375, 1024]
+sA=102.5 sB=98.5: win 1 [375]  gate 6   off 4 
+sA=102.5 sB=98.75: win 1 [375]  gate 8   off 4 
+sA=102.5 sB=99.0: win 2 [375, 720]
+sA=102.5 sB=99.25: win 1 [375]  gate 9   off 8 
+sA=102.5 sB=99.5: win 2 [375, 1080]
+sA=102.5 sB=100.0: win 2 [375, 1080]
+sA=102.5 sB=100.25: win 1 [1080]  gate 15   off 13 
+sA=102.5 sB=100.5: win 2 [720, 1080]
+sA=102.5 sB=100.75: win 1 [1080]  gate 18   off 16 
+sA=103.0 sB=98.0: win 2 [375, 1024]
+sA=103.0 sB=98.5: win 1 [375]  gate 6   off 4 
+sA=103.0 sB=98.75: win 1 [375]  gate 8   off 4 
+sA=103.0 sB=99.0: win 1 [375]  gate 8   off 6 
+sA=103.0 sB=99.25: win 1 [375]  gate 9   off 6 
+sA=103.0 sB=99.5: win 2 [375, 1080]
+sA=103.0 sB=100.0: win 2 [375, 1080]
+sA=103.0 sB=100.25: win 1 [1080]  gate 15   off 14 
+sA=103.0 sB=100.5: win 1 [1080]  gate 17   off 13 
+sA=103.0 sB=100.75: win 1 [1080]  gate 18   off 15 

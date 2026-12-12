@@ -1,0 +1,450 @@
+PASS light/1440x900 /admin/templates loads  [200]
+PASS light/1440x900 /admin/templates no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates axe A and AA
+PASS light/1440x900 /admin/templates no console errors
+PASS light/1440x900 /admin/templates/manager loads  [200]
+PASS light/1440x900 /admin/templates/manager no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/manager axe A and AA
+PASS light/1440x900 /admin/templates/manager no console errors
+PASS light/1440x900 /admin/templates/manager?show=built loads  [200]
+PASS light/1440x900 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/manager?show=built axe A and AA
+PASS light/1440x900 /admin/templates/manager?show=built no console errors
+PASS light/1440x900 /admin/templates/manager?show=not-started loads  [200]
+PASS light/1440x900 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/manager?show=not-started axe A and AA
+PASS light/1440x900 /admin/templates/manager?show=not-started no console errors
+PASS light/1440x900 /admin/templates/arcade loads  [200]
+PASS light/1440x900 /admin/templates/arcade no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/arcade axe A and AA
+PASS light/1440x900 /admin/templates/arcade no console errors
+PASS light/1440x900 /admin/templates/meadow loads  [200]
+PASS light/1440x900 /admin/templates/meadow no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/meadow axe A and AA
+PASS light/1440x900 /admin/templates/meadow no console errors
+PASS light/1440x900 /admin/templates/classic loads  [200]
+PASS light/1440x900 /admin/templates/classic no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/classic axe A and AA
+PASS light/1440x900 /admin/templates/classic no console errors
+PASS light/1440x900 /admin/templates/compare loads  [200]
+PASS light/1440x900 /admin/templates/compare no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/compare axe A and AA
+PASS light/1440x900 /admin/templates/compare no console errors
+PASS light/1440x900 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS light/1440x900 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS light/1440x900 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS light/1440x900 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS light/1440x900 /admin/services loads  [200]
+PASS light/1440x900 /admin/services no horizontal overflow  [0px]
+PASS light/1440x900 /admin/services axe A and AA
+PASS light/1440x900 /admin/services no console errors
+PASS light/1440x900 /admin/pricing loads  [200]
+PASS light/1440x900 /admin/pricing no horizontal overflow  [0px]
+PASS light/1440x900 /admin/pricing axe A and AA
+PASS light/1440x900 /admin/pricing no console errors
+PASS light/1440x900 /admin/process loads  [200]
+PASS light/1440x900 /admin/process no horizontal overflow  [0px]
+PASS light/1440x900 /admin/process axe A and AA
+PASS light/1440x900 /admin/process no console errors
+PASS light/1440x900 /admin/faq loads  [200]
+PASS light/1440x900 /admin/faq no horizontal overflow  [0px]
+PASS light/1440x900 /admin/faq axe A and AA
+PASS light/1440x900 /admin/faq no console errors
+PASS light/1440x900 /admin/services/new loads  [200]
+PASS light/1440x900 /admin/services/new no horizontal overflow  [0px]
+PASS light/1440x900 /admin/services/new axe A and AA
+PASS light/1440x900 /admin/services/new no console errors
+PASS light/768x1024 /admin/templates loads  [200]
+PASS light/768x1024 /admin/templates no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates axe A and AA
+PASS light/768x1024 /admin/templates no console errors
+PASS light/768x1024 /admin/templates/manager loads  [200]
+PASS light/768x1024 /admin/templates/manager no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/manager axe A and AA
+PASS light/768x1024 /admin/templates/manager no console errors
+PASS light/768x1024 /admin/templates/manager?show=built loads  [200]
+PASS light/768x1024 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/manager?show=built axe A and AA
+PASS light/768x1024 /admin/templates/manager?show=built no console errors
+PASS light/768x1024 /admin/templates/manager?show=not-started loads  [200]
+PASS light/768x1024 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/manager?show=not-started axe A and AA
+PASS light/768x1024 /admin/templates/manager?show=not-started no console errors
+PASS light/768x1024 /admin/templates/arcade loads  [200]
+PASS light/768x1024 /admin/templates/arcade no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/arcade axe A and AA
+PASS light/768x1024 /admin/templates/arcade no console errors
+PASS light/768x1024 /admin/templates/meadow loads  [200]
+PASS light/768x1024 /admin/templates/meadow no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/meadow axe A and AA
+PASS light/768x1024 /admin/templates/meadow no console errors
+PASS light/768x1024 /admin/templates/classic loads  [200]
+PASS light/768x1024 /admin/templates/classic no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/classic axe A and AA
+PASS light/768x1024 /admin/templates/classic no console errors
+PASS light/768x1024 /admin/templates/compare loads  [200]
+PASS light/768x1024 /admin/templates/compare no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/compare axe A and AA
+PASS light/768x1024 /admin/templates/compare no console errors
+PASS light/768x1024 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS light/768x1024 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS light/768x1024 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS light/768x1024 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS light/768x1024 /admin/services loads  [200]
+PASS light/768x1024 /admin/services no horizontal overflow  [0px]
+PASS light/768x1024 /admin/services axe A and AA
+PASS light/768x1024 /admin/services no console errors
+PASS light/768x1024 /admin/pricing loads  [200]
+PASS light/768x1024 /admin/pricing no horizontal overflow  [0px]
+PASS light/768x1024 /admin/pricing axe A and AA
+PASS light/768x1024 /admin/pricing no console errors
+PASS light/768x1024 /admin/process loads  [200]
+PASS light/768x1024 /admin/process no horizontal overflow  [0px]
+PASS light/768x1024 /admin/process axe A and AA
+PASS light/768x1024 /admin/process no console errors
+PASS light/768x1024 /admin/faq loads  [200]
+PASS light/768x1024 /admin/faq no horizontal overflow  [0px]
+PASS light/768x1024 /admin/faq axe A and AA
+PASS light/768x1024 /admin/faq no console errors
+PASS light/768x1024 /admin/services/new loads  [200]
+PASS light/768x1024 /admin/services/new no horizontal overflow  [0px]
+PASS light/768x1024 /admin/services/new axe A and AA
+PASS light/768x1024 /admin/services/new no console errors
+PASS light/390x844 /admin/templates loads  [200]
+PASS light/390x844 /admin/templates no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates axe A and AA
+PASS light/390x844 /admin/templates no console errors
+PASS light/390x844 /admin/templates/manager loads  [200]
+PASS light/390x844 /admin/templates/manager no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/manager axe A and AA
+PASS light/390x844 /admin/templates/manager no console errors
+PASS light/390x844 /admin/templates/manager?show=built loads  [200]
+PASS light/390x844 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/manager?show=built axe A and AA
+PASS light/390x844 /admin/templates/manager?show=built no console errors
+PASS light/390x844 /admin/templates/manager?show=not-started loads  [200]
+PASS light/390x844 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/manager?show=not-started axe A and AA
+PASS light/390x844 /admin/templates/manager?show=not-started no console errors
+PASS light/390x844 /admin/templates/arcade loads  [200]
+PASS light/390x844 /admin/templates/arcade no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/arcade axe A and AA
+PASS light/390x844 /admin/templates/arcade no console errors
+PASS light/390x844 /admin/templates/meadow loads  [200]
+PASS light/390x844 /admin/templates/meadow no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/meadow axe A and AA
+PASS light/390x844 /admin/templates/meadow no console errors
+PASS light/390x844 /admin/templates/classic loads  [200]
+PASS light/390x844 /admin/templates/classic no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/classic axe A and AA
+PASS light/390x844 /admin/templates/classic no console errors
+PASS light/390x844 /admin/templates/compare loads  [200]
+PASS light/390x844 /admin/templates/compare no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/compare axe A and AA
+PASS light/390x844 /admin/templates/compare no console errors
+PASS light/390x844 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS light/390x844 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS light/390x844 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS light/390x844 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS light/390x844 /admin/services loads  [200]
+PASS light/390x844 /admin/services no horizontal overflow  [0px]
+PASS light/390x844 /admin/services axe A and AA
+PASS light/390x844 /admin/services no console errors
+PASS light/390x844 /admin/pricing loads  [200]
+PASS light/390x844 /admin/pricing no horizontal overflow  [0px]
+PASS light/390x844 /admin/pricing axe A and AA
+PASS light/390x844 /admin/pricing no console errors
+PASS light/390x844 /admin/process loads  [200]
+PASS light/390x844 /admin/process no horizontal overflow  [0px]
+PASS light/390x844 /admin/process axe A and AA
+PASS light/390x844 /admin/process no console errors
+PASS light/390x844 /admin/faq loads  [200]
+PASS light/390x844 /admin/faq no horizontal overflow  [0px]
+PASS light/390x844 /admin/faq axe A and AA
+PASS light/390x844 /admin/faq no console errors
+PASS light/390x844 /admin/services/new loads  [200]
+PASS light/390x844 /admin/services/new no horizontal overflow  [0px]
+PASS light/390x844 /admin/services/new axe A and AA
+PASS light/390x844 /admin/services/new no console errors
+PASS light/360x800 /admin/templates loads  [200]
+PASS light/360x800 /admin/templates no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates axe A and AA
+PASS light/360x800 /admin/templates no console errors
+PASS light/360x800 /admin/templates/manager loads  [200]
+PASS light/360x800 /admin/templates/manager no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/manager axe A and AA
+PASS light/360x800 /admin/templates/manager no console errors
+PASS light/360x800 /admin/templates/manager?show=built loads  [200]
+PASS light/360x800 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/manager?show=built axe A and AA
+PASS light/360x800 /admin/templates/manager?show=built no console errors
+PASS light/360x800 /admin/templates/manager?show=not-started loads  [200]
+PASS light/360x800 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/manager?show=not-started axe A and AA
+PASS light/360x800 /admin/templates/manager?show=not-started no console errors
+PASS light/360x800 /admin/templates/arcade loads  [200]
+PASS light/360x800 /admin/templates/arcade no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/arcade axe A and AA
+PASS light/360x800 /admin/templates/arcade no console errors
+PASS light/360x800 /admin/templates/meadow loads  [200]
+PASS light/360x800 /admin/templates/meadow no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/meadow axe A and AA
+PASS light/360x800 /admin/templates/meadow no console errors
+PASS light/360x800 /admin/templates/classic loads  [200]
+PASS light/360x800 /admin/templates/classic no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/classic axe A and AA
+PASS light/360x800 /admin/templates/classic no console errors
+PASS light/360x800 /admin/templates/compare loads  [200]
+PASS light/360x800 /admin/templates/compare no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/compare axe A and AA
+PASS light/360x800 /admin/templates/compare no console errors
+PASS light/360x800 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS light/360x800 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS light/360x800 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS light/360x800 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS light/360x800 /admin/services loads  [200]
+PASS light/360x800 /admin/services no horizontal overflow  [0px]
+PASS light/360x800 /admin/services axe A and AA
+PASS light/360x800 /admin/services no console errors
+PASS light/360x800 /admin/pricing loads  [200]
+PASS light/360x800 /admin/pricing no horizontal overflow  [0px]
+PASS light/360x800 /admin/pricing axe A and AA
+PASS light/360x800 /admin/pricing no console errors
+PASS light/360x800 /admin/process loads  [200]
+PASS light/360x800 /admin/process no horizontal overflow  [0px]
+PASS light/360x800 /admin/process axe A and AA
+PASS light/360x800 /admin/process no console errors
+PASS light/360x800 /admin/faq loads  [200]
+PASS light/360x800 /admin/faq no horizontal overflow  [0px]
+PASS light/360x800 /admin/faq axe A and AA
+PASS light/360x800 /admin/faq no console errors
+PASS light/360x800 /admin/services/new loads  [200]
+PASS light/360x800 /admin/services/new no horizontal overflow  [0px]
+PASS light/360x800 /admin/services/new axe A and AA
+PASS light/360x800 /admin/services/new no console errors
+PASS dark/1440x900 /admin/templates loads  [200]
+PASS dark/1440x900 /admin/templates no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates axe A and AA
+PASS dark/1440x900 /admin/templates no console errors
+PASS dark/1440x900 /admin/templates/manager loads  [200]
+PASS dark/1440x900 /admin/templates/manager no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/manager axe A and AA
+PASS dark/1440x900 /admin/templates/manager no console errors
+PASS dark/1440x900 /admin/templates/manager?show=built loads  [200]
+PASS dark/1440x900 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/manager?show=built axe A and AA
+PASS dark/1440x900 /admin/templates/manager?show=built no console errors
+PASS dark/1440x900 /admin/templates/manager?show=not-started loads  [200]
+PASS dark/1440x900 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/manager?show=not-started axe A and AA
+PASS dark/1440x900 /admin/templates/manager?show=not-started no console errors
+PASS dark/1440x900 /admin/templates/arcade loads  [200]
+PASS dark/1440x900 /admin/templates/arcade no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/arcade axe A and AA
+PASS dark/1440x900 /admin/templates/arcade no console errors
+PASS dark/1440x900 /admin/templates/meadow loads  [200]
+PASS dark/1440x900 /admin/templates/meadow no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/meadow axe A and AA
+PASS dark/1440x900 /admin/templates/meadow no console errors
+PASS dark/1440x900 /admin/templates/classic loads  [200]
+PASS dark/1440x900 /admin/templates/classic no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/classic axe A and AA
+PASS dark/1440x900 /admin/templates/classic no console errors
+PASS dark/1440x900 /admin/templates/compare loads  [200]
+PASS dark/1440x900 /admin/templates/compare no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/compare axe A and AA
+PASS dark/1440x900 /admin/templates/compare no console errors
+PASS dark/1440x900 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS dark/1440x900 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS dark/1440x900 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS dark/1440x900 /admin/services loads  [200]
+PASS dark/1440x900 /admin/services no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/services axe A and AA
+PASS dark/1440x900 /admin/services no console errors
+PASS dark/1440x900 /admin/pricing loads  [200]
+PASS dark/1440x900 /admin/pricing no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/pricing axe A and AA
+PASS dark/1440x900 /admin/pricing no console errors
+PASS dark/1440x900 /admin/process loads  [200]
+PASS dark/1440x900 /admin/process no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/process axe A and AA
+PASS dark/1440x900 /admin/process no console errors
+PASS dark/1440x900 /admin/faq loads  [200]
+PASS dark/1440x900 /admin/faq no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/faq axe A and AA
+PASS dark/1440x900 /admin/faq no console errors
+PASS dark/1440x900 /admin/services/new loads  [200]
+PASS dark/1440x900 /admin/services/new no horizontal overflow  [0px]
+PASS dark/1440x900 /admin/services/new axe A and AA
+PASS dark/1440x900 /admin/services/new no console errors
+PASS dark/768x1024 /admin/templates loads  [200]
+PASS dark/768x1024 /admin/templates no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates axe A and AA
+PASS dark/768x1024 /admin/templates no console errors
+PASS dark/768x1024 /admin/templates/manager loads  [200]
+PASS dark/768x1024 /admin/templates/manager no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/manager axe A and AA
+PASS dark/768x1024 /admin/templates/manager no console errors
+PASS dark/768x1024 /admin/templates/manager?show=built loads  [200]
+PASS dark/768x1024 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/manager?show=built axe A and AA
+PASS dark/768x1024 /admin/templates/manager?show=built no console errors
+PASS dark/768x1024 /admin/templates/manager?show=not-started loads  [200]
+PASS dark/768x1024 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/manager?show=not-started axe A and AA
+PASS dark/768x1024 /admin/templates/manager?show=not-started no console errors
+PASS dark/768x1024 /admin/templates/arcade loads  [200]
+PASS dark/768x1024 /admin/templates/arcade no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/arcade axe A and AA
+PASS dark/768x1024 /admin/templates/arcade no console errors
+PASS dark/768x1024 /admin/templates/meadow loads  [200]
+PASS dark/768x1024 /admin/templates/meadow no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/meadow axe A and AA
+PASS dark/768x1024 /admin/templates/meadow no console errors
+PASS dark/768x1024 /admin/templates/classic loads  [200]
+PASS dark/768x1024 /admin/templates/classic no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/classic axe A and AA
+PASS dark/768x1024 /admin/templates/classic no console errors
+PASS dark/768x1024 /admin/templates/compare loads  [200]
+PASS dark/768x1024 /admin/templates/compare no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/compare axe A and AA
+PASS dark/768x1024 /admin/templates/compare no console errors
+PASS dark/768x1024 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS dark/768x1024 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS dark/768x1024 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS dark/768x1024 /admin/services loads  [200]
+PASS dark/768x1024 /admin/services no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/services axe A and AA
+PASS dark/768x1024 /admin/services no console errors
+PASS dark/768x1024 /admin/pricing loads  [200]
+PASS dark/768x1024 /admin/pricing no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/pricing axe A and AA
+PASS dark/768x1024 /admin/pricing no console errors
+PASS dark/768x1024 /admin/process loads  [200]
+PASS dark/768x1024 /admin/process no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/process axe A and AA
+PASS dark/768x1024 /admin/process no console errors
+PASS dark/768x1024 /admin/faq loads  [200]
+PASS dark/768x1024 /admin/faq no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/faq axe A and AA
+PASS dark/768x1024 /admin/faq no console errors
+PASS dark/768x1024 /admin/services/new loads  [200]
+PASS dark/768x1024 /admin/services/new no horizontal overflow  [0px]
+PASS dark/768x1024 /admin/services/new axe A and AA
+PASS dark/768x1024 /admin/services/new no console errors
+PASS dark/390x844 /admin/templates loads  [200]
+PASS dark/390x844 /admin/templates no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates axe A and AA
+PASS dark/390x844 /admin/templates no console errors
+PASS dark/390x844 /admin/templates/manager loads  [200]
+PASS dark/390x844 /admin/templates/manager no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/manager axe A and AA
+PASS dark/390x844 /admin/templates/manager no console errors
+PASS dark/390x844 /admin/templates/manager?show=built loads  [200]
+PASS dark/390x844 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/manager?show=built axe A and AA
+PASS dark/390x844 /admin/templates/manager?show=built no console errors
+PASS dark/390x844 /admin/templates/manager?show=not-started loads  [200]
+PASS dark/390x844 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/manager?show=not-started axe A and AA
+PASS dark/390x844 /admin/templates/manager?show=not-started no console errors
+PASS dark/390x844 /admin/templates/arcade loads  [200]
+PASS dark/390x844 /admin/templates/arcade no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/arcade axe A and AA
+PASS dark/390x844 /admin/templates/arcade no console errors
+PASS dark/390x844 /admin/templates/meadow loads  [200]
+PASS dark/390x844 /admin/templates/meadow no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/meadow axe A and AA
+PASS dark/390x844 /admin/templates/meadow no console errors
+PASS dark/390x844 /admin/templates/classic loads  [200]
+PASS dark/390x844 /admin/templates/classic no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/classic axe A and AA
+PASS dark/390x844 /admin/templates/classic no console errors
+PASS dark/390x844 /admin/templates/compare loads  [200]
+PASS dark/390x844 /admin/templates/compare no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/compare axe A and AA
+PASS dark/390x844 /admin/templates/compare no console errors
+PASS dark/390x844 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS dark/390x844 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS dark/390x844 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS dark/390x844 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS dark/390x844 /admin/services loads  [200]
+PASS dark/390x844 /admin/services no horizontal overflow  [0px]
+PASS dark/390x844 /admin/services axe A and AA
+PASS dark/390x844 /admin/services no console errors
+PASS dark/390x844 /admin/pricing loads  [200]
+PASS dark/390x844 /admin/pricing no horizontal overflow  [0px]
+PASS dark/390x844 /admin/pricing axe A and AA
+PASS dark/390x844 /admin/pricing no console errors
+PASS dark/390x844 /admin/process loads  [200]
+PASS dark/390x844 /admin/process no horizontal overflow  [0px]
+PASS dark/390x844 /admin/process axe A and AA
+PASS dark/390x844 /admin/process no console errors
+PASS dark/390x844 /admin/faq loads  [200]
+PASS dark/390x844 /admin/faq no horizontal overflow  [0px]
+PASS dark/390x844 /admin/faq axe A and AA
+PASS dark/390x844 /admin/faq no console errors
+PASS dark/390x844 /admin/services/new loads  [200]
+PASS dark/390x844 /admin/services/new no horizontal overflow  [0px]
+PASS dark/390x844 /admin/services/new axe A and AA
+PASS dark/390x844 /admin/services/new no console errors
+PASS dark/360x800 /admin/templates loads  [200]
+PASS dark/360x800 /admin/templates no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates axe A and AA
+PASS dark/360x800 /admin/templates no console errors
+PASS dark/360x800 /admin/templates/manager loads  [200]
+PASS dark/360x800 /admin/templates/manager no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/manager axe A and AA
+PASS dark/360x800 /admin/templates/manager no console errors
+PASS dark/360x800 /admin/templates/manager?show=built loads  [200]
+PASS dark/360x800 /admin/templates/manager?show=built no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/manager?show=built axe A and AA
+PASS dark/360x800 /admin/templates/manager?show=built no console errors
+PASS dark/360x800 /admin/templates/manager?show=not-started loads  [200]
+PASS dark/360x800 /admin/templates/manager?show=not-started no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/manager?show=not-started axe A and AA
+PASS dark/360x800 /admin/templates/manager?show=not-started no console errors
+PASS dark/360x800 /admin/templates/arcade loads  [200]
+PASS dark/360x800 /admin/templates/arcade no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/arcade axe A and AA
+PASS dark/360x800 /admin/templates/arcade no console errors
+PASS dark/360x800 /admin/templates/meadow loads  [200]
+PASS dark/360x800 /admin/templates/meadow no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/meadow axe A and AA
+PASS dark/360x800 /admin/templates/meadow no console errors
+PASS dark/360x800 /admin/templates/classic loads  [200]
+PASS dark/360x800 /admin/templates/classic no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/classic axe A and AA
+PASS dark/360x800 /admin/templates/classic no console errors
+PASS dark/360x800 /admin/templates/compare loads  [200]
+PASS dark/360x800 /admin/templates/compare no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/compare axe A and AA
+PASS dark/360x800 /admin/templates/compare no console errors
+PASS dark/360x800 /admin/templates/compare?a=arcade&b=voyage loads  [200]
+PASS dark/360x800 /admin/templates/compare?a=arcade&b=voyage no horizontal overflow  [0px]
+PASS dark/360x800 /admin/templates/compare?a=arcade&b=voyage axe A and AA
+PASS dark/360x800 /admin/templates/compare?a=arcade&b=voyage no console errors
+PASS dark/360x800 /admin/services loads  [200]
+PASS dark/360x800 /admin/services no horizontal overflow  [0px]
+PASS dark/360x800 /admin/services axe A and AA
+PASS dark/360x800 /admin/services no console errors
+PASS dark/360x800 /admin/pricing loads  [200]
+PASS dark/360x800 /admin/pricing no horizontal overflow  [0px]
+PASS dark/360x800 /admin/pricing axe A and AA
+PASS dark/360x800 /admin/pricing no console errors
+PASS dark/360x800 /admin/process loads  [200]
+PASS dark/360x800 /admin/process no horizontal overflow  [0px]
+PASS dark/360x800 /admin/process axe A and AA
+PASS dark/360x800 /admin/process no console errors
+PASS dark/360x800 /admin/faq loads  [200]
+PASS dark/360x800 /admin/faq no horizontal overflow  [0px]
+PASS dark/360x800 /admin/faq axe A and AA
+PASS dark/360x800 /admin/faq no console errors
+PASS dark/360x800 /admin/services/new loads  [200]
+PASS dark/360x800 /admin/services/new no horizontal overflow  [0px]
+PASS dark/360x800 /admin/services/new axe A and AA
+PASS dark/360x800 /admin/services/new no console errors
+
+448 passed, 0 failed

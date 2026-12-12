@@ -1,0 +1,18 @@
+[classic] web scans 65s, grids ['gate', 'off', 'win'], 6 rounds on 3 pages
+[classic] r00 intro    {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 1 [356] | win: 0 []
+[classic] r00 (outside the roles: [])  [179s]
+[classic] r01 intro    {"s": 0.99, "sp": 1.1}                               gate: 1 [448] | off: 1 [572] | win: 0 []
+[classic] r01 (outside the roles: [])  [179s]
+[classic] r02 intro    {"s": 0.995, "sp": 1.1}                              gate: 0 [] | off: 0 [] | win: 0 []
+[classic] r02 (outside the roles: [])  [179s]
+[classic] r03 intro    {"s": 1.005, "sp": 1.1}                              gate: 1 [576] | off: 2 [356, 452] | win: 0 []
+[classic] r03 (outside the roles: [])  [294s]
+[classic] r04 intro    {"s": 1.01, "sp": 1.1}                               gate: 2 [320, 576] | off: 3 [356, 452, 580] | win: 1 [320]
+[classic] r04 (outside the roles: [])  [294s]
+[classic] r05 intro    {"s": 1.0, "sp": 1.05}                               gate: 0 [] | off: 0 [] | win: 0 []
+[classic] r05 (outside the roles: [])  [294s]
+== best per role (fewest widths on the first grid)
+[classic] best intro    {"s": 1.0, "sp": 1.1}: gate 0 | off 1 | win 0
+[classic] best intro    {"s": 1.0, "sp": 1.05}: gate 0 | off 0 | win 0
+[classic] best intro    {"s": 0.995, "sp": 1.1}: gate 0 | off 0 | win 0
+[classic] best intro    {"s": 1.005, "sp": 1.1}: gate 1 | off 2 | win 0

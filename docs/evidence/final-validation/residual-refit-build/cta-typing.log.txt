@@ -1,0 +1,13 @@
+
+Running 8 tests using 1 worker
+
+[1/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voltage light
+[2/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voltage dark
+[3/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › folio light
+[4/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › folio dark
+[5/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › glacier light
+[6/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › glacier dark
+[7/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voyage light
+[8/8] [chromium] › tests/quality/cta-typing.spec.ts:97:11 › call-to-action band: typing the words changes nothing in the layout › voyage dark
+  8 passed (4.7m)
+exit=0 seconds=284

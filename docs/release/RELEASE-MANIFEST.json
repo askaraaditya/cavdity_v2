@@ -1,0 +1,583 @@
+{
+  "schema": 1,
+  "name": "cavdity-portfolio",
+  "packageVersion": "0.1.0",
+  "date": "2026-12-11",
+  "verdict": "PRODUCTION READY",
+  "verdictRule": "PRODUCTION READY only when every mandatory step PASSED; any failed mandatory step makes the verdict NOT PRODUCTION READY",
+  "blockingSteps": [],
+  "notTested": [
+    "browser engine: firefox",
+    "browser engine: webkit",
+    "cypress",
+    "real devices",
+    "field metrics (CrUX, RUM: LCP, INP, CLS)"
+  ],
+  "archive": {
+    "topLevelFolder": "cavdity-portfolio",
+    "fileCount": 950,
+    "excludes": [
+      "node_modules",
+      ".next",
+      "out",
+      "build",
+      "coverage",
+      "quality-report",
+      "test-results",
+      "playwright-report",
+      ".vercel",
+      ".git",
+      ".env",
+      ".env.local",
+      ".env.production",
+      ".env.development",
+      ".env.test",
+      "*.log",
+      "*.pem",
+      "*.tsbuildinfo",
+      "*__pycache__",
+      "*.pyc",
+      "*/.DS_Store",
+      ".DS_Store"
+    ],
+    "checkedBy": "scripts/check-archive.mjs",
+    "checksums": "docs/release/SHA256SUMS.txt lists the SHA-256 of every other file; the SHA-256 of the archive file itself is given with the delivery because a file cannot contain its own hash"
+  },
+  "toolchain": {
+    "node": "22.23.4",
+    "npm": "10.9.9",
+    "next": "16.4.6",
+    "react": "19.2.4",
+    "playwright": "1.63.0 (chromium-1243)",
+    "cypressInstalled": false
+  },
+  "totals": {
+    "steps": 50,
+    "passed": 45,
+    "failed": 0,
+    "notTested": 5,
+    "tests": {
+      "total": 8913,
+      "passed": 8913,
+      "failed": 0,
+      "skipped": 0
+    },
+    "seconds": 14040
+  },
+  "steps": [
+    {
+      "name": "typecheck (tsc --noEmit)",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "lint (eslint)",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:design",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:contrast",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:svg",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:assets",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:fonts",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:font-registry",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "check:font-display",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "unit tests (node --test)",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 58,
+        "passed": 58,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "npm audit --omit=dev",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "build (next build)",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": null
+    },
+    {
+      "name": "browser engine: firefox",
+      "status": "NOT TESTED",
+      "mandatory": false,
+      "tests": null
+    },
+    {
+      "name": "browser engine: webkit",
+      "status": "NOT TESTED",
+      "mandatory": false,
+      "tests": null
+    },
+    {
+      "name": "cypress",
+      "status": "NOT TESTED",
+      "mandatory": false,
+      "tests": null
+    },
+    {
+      "name": "browser: sweep",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 38,
+        "passed": 38,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: fonts-delayed",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 38,
+        "passed": 38,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: font-windows",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 19,
+        "passed": 19,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: font-parity",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 19,
+        "passed": 19,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: font-exceptions",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 19,
+        "passed": 19,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: font-preload",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 22,
+        "passed": 22,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: cta-typing",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 34,
+        "passed": 34,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: reveal",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 38,
+        "passed": 38,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: links",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser: visual",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 38,
+        "passed": 38,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: regression",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 4762,
+        "passed": 4762,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: stress",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 760,
+        "passed": 760,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: empty-projects",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 266,
+        "passed": 266,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: admin-sections",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 85,
+        "passed": 85,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: manager-actions",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 35,
+        "passed": 35,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: manager-mobile",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 480,
+        "passed": 480,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: admin-sections, dark",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 85,
+        "passed": 85,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: manager-mobile, dark",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 480,
+        "passed": 480,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: account-security",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 68,
+        "passed": 68,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: sidebar-reach",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: reset-password-cli",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite: admin-flow: upload-guard",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): font-parity",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): font-windows, run 1",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): font-windows, run 2",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): fonts-delayed",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): font-exceptions",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): sweep",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): cta-typing",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): reveal",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "browser (final build, 5 templates): visual",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite (final build, 5 templates): regression",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 1260,
+        "passed": 1260,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "suite (final build, 5 templates): stress",
+      "status": "PASSED",
+      "mandatory": true,
+      "tests": {
+        "total": 200,
+        "passed": 200,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "real devices",
+      "status": "NOT TESTED",
+      "mandatory": false,
+      "tests": null
+    },
+    {
+      "name": "field metrics (CrUX, RUM: LCP, INP, CLS)",
+      "status": "NOT TESTED",
+      "mandatory": false,
+      "tests": null
+    }
+  ],
+  "documents": [
+    "docs/release/QUALITY-REPORT.md",
+    "docs/release/gate-report.json",
+    "docs/release/SECURITY-AUDIT.md",
+    "docs/QUALITY-GATE.md",
+    "docs/ARCHITECTURE.md",
+    "docs/SECURITY.md",
+    "docs/evidence/final-validation/README.md",
+    "docs/evidence/final-validation/account-security-build/README.md",
+    "DEPLOYMENT.md",
+    "README.md"
+  ],
+  "verdictScope": "Chromium (Playwright chromium-1243), lab conditions, one machine; Firefox, WebKit, Cypress, real devices, other operating systems and field metrics are NOT TESTED and not counted as passed; the static gate, the production build, the empty first-run state and the admin flows (including account security, the password reset command, the upload check and the sidebar) ran on the final build of this release; the 19-template browser, regression, stress and font steps are carried from the release of 2026-12-09 because no public file changed (recursive comparison); real HTTPS, a real media upload and the CI workflow are NOT VERIFIED",
+  "previousRelease": {
+    "date": "2026-12-09",
+    "verdict": "PRODUCTION READY",
+    "blockingSteps": [],
+    "sha256": "c9e50cf42779d86dc4a15c79866712b53d0b9b628afd626543eea73fddc6f96b",
+    "files": 910,
+    "earlierRelease": {
+      "date": "2026-12-07",
+      "verdict": "PRODUCTION READY",
+      "blockingSteps": [],
+      "sha256": "e23c3d77d87c2e4ead3ddc24d046944d9cff666dbb541020b0ed5f73fd4b1c82",
+      "files": 862,
+      "earlierRelease": {
+        "date": "2026-12-07",
+        "verdict": "PRODUCTION READY",
+        "blockingSteps": [],
+        "sha256": "e23c3d77d87c2e4ead3ddc24d046944d9cff666dbb541020b0ed5f73fd4b1c82",
+        "files": 862,
+        "earlierRelease": {
+          "date": "2026-12-03",
+          "verdict": "NOT PRODUCTION READY",
+          "blockingSteps": [
+            "browser: font-windows",
+            "browser: font-parity"
+          ],
+          "sha256": "f788699dc89baab680d41b2b11e3305c35e00bd63ca86bc7620b0a6ca4fb662e",
+          "files": 761
+        }
+      }
+    }
+  }
+}

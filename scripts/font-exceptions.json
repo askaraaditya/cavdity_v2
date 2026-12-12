@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "syntheticItalic": {
+    "policy": "A synthetic italic is text set in font-style: italic in a family that has no italic face, so the browser slants the upright letters itself. The quality gate fails on every one that is not listed here. A listed entry covers one template, one family, one weight, one element and one text; it is not a pattern. Adding an entry needs the approval of the site owner, and the entry must say why the look is wanted.",
+    "approval": {
+      "by": "Mohamad Aditya Subagja (site owner)",
+      "on": "2026-11-25",
+      "decision": "Keep the approved italic look. Do not change these three to font-style: normal."
+    },
+    "exceptions": [
+      {
+        "id": "SI-001",
+        "template": "crimson",
+        "family": "Yellowtail",
+        "fontStyle": "italic",
+        "fontWeight": 400,
+        "element": "p.font-accent",
+        "textStartsWith": "Hello, I",
+        "reason": "The greeting above the name is a brush script (Yellowtail, one upright face of weight 400). The extra slant is part of the signature look of the Crimson source page that was approved.",
+        "evidence": "docs/QUALITY-GATE.md, Synthetic italic; before and after pictures (current drawing and font-style: normal) in the evidence archive, italic/crimson-current-italic.png and italic/crimson-normal.png"
+      },
+      {
+        "id": "SI-002",
+        "template": "glacier",
+        "family": "Yellowtail",
+        "fontStyle": "italic",
+        "fontWeight": 400,
+        "element": "p.mt-6",
+        "textStartsWith": "Mohamad Aditya Subagja",
+        "reason": "The name in the About section is set in the Yellowtail script with the same slant as the rest of the Glacier accents.",
+        "evidence": "docs/QUALITY-GATE.md, Synthetic italic; evidence archive, italic/glacier-current-italic.png and italic/glacier-normal.png"
+      },
+      {
+        "id": "SI-003",
+        "template": "sendapp",
+        "family": "Bricolage Grotesque Variable",
+        "fontStyle": "italic",
+        "fontWeight": 700,
+        "element": "span.inline-block",
+        "textStartsWith": "&",
+        "reason": "The ampersand in the heading leans on purpose, as in the approved Sendapp design. Bricolage Grotesque has no italic face, so the browser slants it.",
+        "evidence": "docs/QUALITY-GATE.md, Synthetic italic; evidence archive, italic/sendapp-current-italic.png and italic/sendapp-normal.png"
+      }
+    ]
+  }
+}

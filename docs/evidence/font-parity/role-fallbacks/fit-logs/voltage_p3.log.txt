@@ -1,0 +1,46 @@
+[voltage] web scans 42s, grids ['gate', 'off', 'win'], 18 rounds on 3 pages
+[voltage] r00 name     {"s": 1.0087, "sp": 1.0, "c_B": 0.9402}              gate: 8 [408, 792, 800, 808, 824, 832, 840, 848] | off: 8 [788, 796, 804, 812, 820, 828, 836, 844] | win: 1 [820]
+[voltage] r00 pill     {"s": 0.97, "sp": null}                              gate: 1 [536] | off: 2 [532, 540] | win: 1 [540]
+[voltage] r00 (outside the roles: [452, 456, 460, 788, 1092])  [143s]
+[voltage] r01 name     {"s": 1.0116, "sp": 1.12, "c_B": 0.88}               gate: 14 [408, 792, 800, 808, 824, 832, 840, 848] | off: 14 [788, 796, 804, 812, 820, 828, 836, 844] | win: 1 [820]
+[voltage] r01 pill     {"s": 0.97, "sp": 0.9}                               gate: 2 [536, 648] | off: 2 [532, 540] | win: 1 [540]
+[voltage] r01 (outside the roles: [452, 456, 460, 648, 788, 1092])  [143s]
+[voltage] r02 pill     {"s": 0.97, "sp": 1.1}                               gate: 1 [536] | off: 2 [532, 540] | win: 1 [540]
+[voltage] r02 (outside the roles: [452, 456, 460, 788, 1092])  [143s]
+[voltage] r03 pill     {"s": 0.98, "sp": null}                              gate: 1 [536] | off: 1 [540] | win: 1 [540]
+[voltage] r03 (outside the roles: [456, 460, 788, 1092])  [241s]
+[voltage] r04 pill     {"s": 0.98, "sp": 0.9}                               gate: 1 [536] | off: 1 [540] | win: 1 [540]
+[voltage] r04 (outside the roles: [456, 460, 788, 1092])  [241s]
+[voltage] r05 pill     {"s": 0.98, "sp": 1.1}                               gate: 0 [] | off: 1 [540] | win: 1 [540]
+[voltage] r05 (outside the roles: [456, 460, 788, 1092])  [241s]
+[voltage] r06 pill     {"s": 0.99, "sp": null}                              gate: 0 [] | off: 1 [540] | win: 1 [540]
+[voltage] r06 (outside the roles: [460, 788, 1092])  [346s]
+[voltage] r07 pill     {"s": 0.99, "sp": 0.9}                               gate: 0 [] | off: 1 [540] | win: 1 [540]
+[voltage] r07 (outside the roles: [460, 788, 1092])  [346s]
+[voltage] r08 pill     {"s": 0.99, "sp": 1.1}                               gate: 0 [] | off: 0 [] | win: 0 []
+[voltage] r08 (outside the roles: [460, 788, 1092])  [346s]
+[voltage] r09 pill     {"s": 1.0, "sp": null}                               gate: 1 [544] | off: 0 [] | win: 0 []
+[voltage] r09 (outside the roles: [788, 1092])  [451s]
+[voltage] r10 pill     {"s": 1.0, "sp": 0.9}                                gate: 0 [] | off: 0 [] | win: 0 []
+[voltage] r10 (outside the roles: [788, 1092])  [451s]
+[voltage] r11 pill     {"s": 1.0, "sp": 1.1}                                gate: 1 [544] | off: 0 [] | win: 0 []
+[voltage] r11 (outside the roles: [788, 1092])  [451s]
+[voltage] r12 pill     {"s": 1.01, "sp": null}                              gate: 1 [544] | off: 1 [548] | win: 0 []
+[voltage] r12 (outside the roles: [320, 464, 788, 1092])  [553s]
+[voltage] r13 pill     {"s": 1.01, "sp": 0.9}                               gate: 1 [544] | off: 0 [] | win: 0 []
+[voltage] r13 (outside the roles: [320, 464, 788, 1092])  [553s]
+[voltage] r14 pill     {"s": 1.01, "sp": 1.1}                               gate: 1 [544] | off: 1 [548] | win: 0 []
+[voltage] r14 (outside the roles: [320, 464, 788, 1092])  [553s]
+[voltage] r15 pill     {"s": 1.02, "sp": null}                              gate: 2 [544, 552] | off: 1 [548] | win: 0 []
+[voltage] r15 (outside the roles: [320, 324, 464, 468, 788, 1092])  [660s]
+[voltage] r16 pill     {"s": 1.02, "sp": 0.9}                               gate: 2 [544, 552] | off: 1 [548] | win: 0 []
+[voltage] r16 (outside the roles: [320, 324, 464, 468, 788, 1092])  [660s]
+[voltage] r17 pill     {"s": 1.02, "sp": 1.1}                               gate: 2 [544, 552] | off: 1 [548] | win: 0 []
+[voltage] r17 (outside the roles: [320, 324, 464, 468, 788, 1092])  [660s]
+== best per role (fewest widths on the first grid)
+[voltage] best name     {"s": 1.0087, "sp": 1.0, "c_B": 0.9402}: gate 8 | off 8 | win 1
+[voltage] best name     {"s": 1.0116, "sp": 1.12, "c_B": 0.88}: gate 14 | off 14 | win 1
+[voltage] best pill     {"s": 1.0, "sp": 0.9}: gate 0 | off 0 | win 0
+[voltage] best pill     {"s": 0.99, "sp": null}: gate 0 | off 1 | win 1
+[voltage] best pill     {"s": 0.99, "sp": 0.9}: gate 0 | off 1 | win 1
+[voltage] best pill     {"s": 0.99, "sp": 1.1}: gate 0 | off 0 | win 0

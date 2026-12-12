@@ -1,0 +1,126 @@
+226,227c226,227
+<   ascent-override: 104.16%;
+<   descent-override: 25.93%;
+---
+>   ascent-override: 104.10%;
+>   descent-override: 25.92%;
+229c229
+<   size-adjust: 93.10%;
+---
+>   size-adjust: 93.15%;
+248,249c248,249
+<   ascent-override: 117.73%;
+<   descent-override: 29.31%;
+---
+>   ascent-override: 121.93%;
+>   descent-override: 30.36%;
+251c251
+<   size-adjust: 82.37%;
+---
+>   size-adjust: 79.53%;
+259,260c259,260
+<   ascent-override: 89.36%;
+<   descent-override: 22.25%;
+---
+>   ascent-override: 88.79%;
+>   descent-override: 22.11%;
+262c262
+<   size-adjust: 108.52%;
+---
+>   size-adjust: 109.21%;
+273,274c273,274
+<   ascent-override: 66.78%;
+<   descent-override: 15.97%;
+---
+>   ascent-override: 66.83%;
+>   descent-override: 15.98%;
+276c276
+<   size-adjust: 131.60%;
+---
+>   size-adjust: 131.51%;
+284,285c284,285
+<   ascent-override: 67.20%;
+<   descent-override: 16.07%;
+---
+>   ascent-override: 66.37%;
+>   descent-override: 15.87%;
+287c287
+<   size-adjust: 130.79%;
+---
+>   size-adjust: 132.42%;
+295,296c295,296
+<   ascent-override: 78.00%;
+<   descent-override: 18.66%;
+---
+>   ascent-override: 77.80%;
+>   descent-override: 18.61%;
+298c298
+<   size-adjust: 112.68%;
+---
+>   size-adjust: 112.96%;
+405a406,416
+>   ascent-override: 99.01%;
+>   descent-override: 30.94%;
+>   line-gap-override: 0.00%;
+>   size-adjust: 100.29%;
+> }
+> 
+> @font-face {
+>   font-family: "DM Sans Variable Voyage Chips Fallback";
+>   font-weight: 600 900;
+>   unicode-range: U+0020, U+00A0;
+>   src: local("Arial Bold");
+415c426
+<   unicode-range: U+0020, U+00A0;
+---
+>   unicode-range: U+006D;
+417,418c428,429
+<   ascent-override: 108.33%;
+<   descent-override: 33.85%;
+---
+>   ascent-override: 85.96%;
+>   descent-override: 26.86%;
+420c431
+<   size-adjust: 91.66%;
+---
+>   size-adjust: 115.52%;
+456,457c467,468
+<   ascent-override: 97.92%;
+<   descent-override: 24.38%;
+---
+>   ascent-override: 99.51%;
+>   descent-override: 24.78%;
+459c470
+<   size-adjust: 99.03%;
+---
+>   size-adjust: 97.45%;
+467,468c478,479
+<   ascent-override: 75.44%;
+<   descent-override: 18.78%;
+---
+>   ascent-override: 71.02%;
+>   descent-override: 17.68%;
+470c481
+<   size-adjust: 128.55%;
+---
+>   size-adjust: 136.54%;
+531,532c542,543
+<   ascent-override: 90.55%;
+<   descent-override: 22.55%;
+---
+>   ascent-override: 93.38%;
+>   descent-override: 23.25%;
+534c545
+<   size-adjust: 107.09%;
+---
+>   size-adjust: 103.85%;
+542,543c553,554
+<   ascent-override: 100.61%;
+<   descent-override: 25.05%;
+---
+>   ascent-override: 90.55%;
+>   descent-override: 22.55%;
+545c556
+<   size-adjust: 96.38%;
+---
+>   size-adjust: 107.09%;

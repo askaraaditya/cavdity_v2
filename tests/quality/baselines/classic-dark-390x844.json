@@ -1,0 +1,65 @@
+[
+  {
+    "id": "header",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64
+  },
+  {
+    "id": "h1",
+    "x": 24,
+    "y": 364,
+    "width": 342,
+    "height": 164
+  },
+  {
+    "id": "section#top",
+    "x": 0,
+    "y": 64,
+    "width": 390,
+    "height": 1130
+  },
+  {
+    "id": "section#about",
+    "x": 0,
+    "y": 1280,
+    "width": 390,
+    "height": 1221
+  },
+  {
+    "id": "section#skills",
+    "x": 0,
+    "y": 2501,
+    "width": 390,
+    "height": 2287
+  },
+  {
+    "id": "section#experience",
+    "x": 0,
+    "y": 4788,
+    "width": 390,
+    "height": 1212
+  },
+  {
+    "id": "section#projects",
+    "x": 0,
+    "y": 6000,
+    "width": 390,
+    "height": 1913
+  },
+  {
+    "id": "section#contact",
+    "x": 0,
+    "y": 7913,
+    "width": 390,
+    "height": 1203
+  },
+  {
+    "id": "footer",
+    "x": 0,
+    "y": 9116,
+    "width": 390,
+    "height": 446
+  }
+]

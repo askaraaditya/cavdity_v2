@@ -1,0 +1,45 @@
+
+Running 38 tests using 1 worker
+
+[1/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › classic light
+[2/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › classic dark
+[3/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › canopy light
+[4/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › canopy dark
+[5/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › sendapp light
+[6/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › sendapp dark
+[7/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › pipe light
+[8/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › pipe dark
+[9/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › sketch light
+[10/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › sketch dark
+[11/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › cape light
+[12/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › cape dark
+[13/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voltage light
+[14/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voltage dark
+[15/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › atelier light
+[16/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › atelier dark
+[17/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › cobalt light
+[18/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › cobalt dark
+[19/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › crimson light
+[20/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › crimson dark
+[21/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › folio light
+[22/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › folio dark
+[23/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › ember light
+[24/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › ember dark
+[25/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › float light
+[26/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › float dark
+[27/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › showcase light
+[28/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › showcase dark
+[29/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › arcade light
+[30/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › arcade dark
+[31/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › lineup light
+[32/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › lineup dark
+[33/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › glacier light
+[34/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › glacier dark
+[35/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › meadow light
+[36/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › meadow dark
+[37/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voyage light
+[38/38] [chromium] › tests/quality/fonts-delayed.spec.ts:20:11 › web fonts held back, late or blocked: the page must not jump and must stay whole › voyage dark
+  Slow test file: [chromium] › tests/quality/fonts-delayed.spec.ts (28.5m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  38 passed (28.6m)
+exit=0 seconds=1716

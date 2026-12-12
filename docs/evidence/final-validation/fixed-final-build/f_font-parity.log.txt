@@ -1,0 +1,562 @@
+
+Running 19 tests using 1 worker
+
+[1/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › classic
+  1) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › classic 
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=classic mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-6.max-w-xl \"I build fast, accessible products an\"
+    +     is 146.3px tall in the web font and 117px in the fallback face at 1 of 199 widths: 448",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-310dd-s-against-web-fonts-classic-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-310dd-s-against-web-fonts-classic-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-310dd-s-against-web-fonts-classic-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › canopy
+  2) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › canopy 
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=canopy mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-3.flex \"Design SystemFigmaNext.jsTailwind CS\"
+    +     is 22px tall in the web font and 50px in the fallback face at 1 of 200 widths: 1040",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-d9e8f-es-against-web-fonts-canopy-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-d9e8f-es-against-web-fonts-canopy-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-d9e8f-es-against-web-fonts-canopy-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[3/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sendapp
+  3) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sendapp 
+
+    Error: 3 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 8
+
+    - Array []
+    + Array [
+    +   "template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.block.pt-4 \"Mohamad Aditya Subagja\"
+    +     is 80px tall in the web font and 48px in the fallback face at 1 of 197 widths: 336",
+    +   "template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \"Visual Designer\"
+    +     is 52px tall in the web font and 88px in the fallback face at 2 of 197 widths: 344, 1032",
+    +   "template=sendapp mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.rounded-full \"Software Engineer\"
+    +     is 88px tall in the web font and 52px in the fallback face at 3 of 197 widths: 352, 1104-1112",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-67e6b-s-against-web-fonts-sendapp-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-67e6b-s-against-web-fonts-sendapp-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-67e6b-s-against-web-fonts-sendapp-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[4/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › pipe
+[5/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sketch
+  4) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sketch 
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=sketch mode=light viewport=320-1920 step 8 test=font-parity component=a.inline-flex.items-center \"View projects\"
+    +     is 56px tall in the web font and 58px in the fallback face at 1 of 201 widths: 384",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-d9a3b-es-against-web-fonts-sketch-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-d9a3b-es-against-web-fonts-sketch-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-d9a3b-es-against-web-fonts-sketch-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[6/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › cape
+[7/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voltage
+  5) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voltage 
+
+    Error: 2 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   "template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.inline-block.-rotate-2 \"Software Engineer\"
+    +     is 57.9px tall in the web font and 90.5px in the fallback face at 1 of 200 widths: 544",
+    +   "template=voltage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \"Mohamad Aditya Subagja\"
+    +     is 40.4px tall in the web font and 80.8px in the fallback face at 1 of 200 widths: 792",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-0ab17-s-against-web-fonts-voltage-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-0ab17-s-against-web-fonts-voltage-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-0ab17-s-against-web-fonts-voltage-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[8/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › atelier
+  6) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › atelier 
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=atelier mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \"View projectsStart a project\"
+    +     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 408",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-a15a3-s-against-web-fonts-atelier-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-a15a3-s-against-web-fonts-atelier-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-a15a3-s-against-web-fonts-atelier-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[9/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › cobalt
+  7) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › cobalt 
+
+    Error: 2 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   "template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-3.max-w-xs \"Focused on Frontend Engineering, Bac\"
+    +     is 68.3px tall in the web font and 91px in the fallback face at 2 of 197 widths: 824, 976",
+    +   "template=cobalt mode=light viewport=320-1920 step 8 test=font-parity component=p.order-2.max-w-xs \"I build fast, accessible products an\"
+    +     is 91px tall in the web font and 68.3px in the fallback face at 1 of 197 widths: 864",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-8f619-es-against-web-fonts-cobalt-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-8f619-es-against-web-fonts-cobalt-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-8f619-es-against-web-fonts-cobalt-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[10/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › crimson
+  8) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › crimson 
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=crimson mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \"View projectsStart a project\"
+    +     is 128px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-1a6b2-s-against-web-fonts-crimson-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-1a6b2-s-against-web-fonts-crimson-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-1a6b2-s-against-web-fonts-crimson-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[11/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › folio
+  9) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › folio 
+
+    Error: 4 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   "template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-1.text-sm \"Designer & Frontend Engineer · 2025\"
+    +     is 20px tall in the web font and 40px in the fallback face at 1 of 199 widths: 344",
+    +   "template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.mt-7.max-w-sm \"I build fast, accessible products an\"
+    +     is 38.5px tall in the web font and 57.8px in the fallback face at 2 of 199 widths: 360-368",
+    +   "template=folio mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \"View projectsStart a project\"
+    +     is 126px tall in the web font and 58px in the fallback face at 1 of 199 widths: 416",
+    +   "template=folio mode=light viewport=320-1920 step 8 test=font-parity component=p.font-display.text-xl \"Cavdity Visual: Brand System\"
+    +     is 28px tall in the web font and 56px in the fallback face at 1 of 199 widths: 440",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-64d0b-ces-against-web-fonts-folio-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-64d0b-ces-against-web-fonts-folio-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-64d0b-ces-against-web-fonts-folio-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[12/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › ember
+  10) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › ember 
+
+    Error: 4 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   "template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.title-highlight.mt-1 \"Software Engineer & Visual Designer\"
+    +     is 124.8px tall in the web font and 166.4px in the fallback face at 24 of 200 widths: 328, 384, 1032-1200",
+    +   "template=ember mode=light viewport=320-1920 step 8 test=font-parity component=div.mt-8.flex \"View projectsStart a project\"
+    +     is 126px tall in the web font and 58px in the fallback face at 1 of 200 widths: 416",
+    +   "template=ember mode=light viewport=320-1920 step 8 test=font-parity component=span.block \"Mohamad Aditya Subagja\"
+    +     is 83.2px tall in the web font and 41.6px in the fallback face at 1 of 200 widths: 512",
+    +   "template=ember mode=light viewport=320-1920 step 8 test=font-parity component=ul.mt-8.flex \"Frontend EngineeringBackend & APIsSy\"
+    +     is 104px tall in the web font and 162px in the fallback face at 1 of 200 widths: 1056",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-27891-ces-against-web-fonts-ember-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-27891-ces-against-web-fonts-ember-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-27891-ces-against-web-fonts-ember-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › float
+  11) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › float 
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=float mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \"Frontend Engineering-Backend & APIs-\"
+    +     is 108px tall in the web font and 148px in the fallback face at 4 of 200 widths: 456, 536-552",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-143bf-ces-against-web-fonts-float-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-143bf-ces-against-web-fonts-float-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-143bf-ces-against-web-fonts-float-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[14/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › showcase
+[15/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › arcade
+[16/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › lineup
+[17/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › glacier
+  12) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › glacier 
+
+    Error: 4 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   "template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \"Software Engineer & Visual Designer\"
+    +     is 116.6px tall in the web font and 77.8px in the fallback face at 3 of 201 widths: 336, 744-752",
+    +   "template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=span.block \"MSMohamad Aditya Subagja\"
+    +     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 488",
+    +   "template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-base.leading-relaxed \"I build fast, accessible products an\"
+    +     is 117px tall in the web font and 87.8px in the fallback face at 1 of 201 widths: 648",
+    +   "template=glacier mode=light viewport=320-1920 step 8 test=font-parity component=p.text-sm.font-semibold \"Software Engineer & Visual Designer\"
+    +     is 33px tall in the web font and 52.9px in the fallback face at 1 of 201 widths: 784",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-18f7e-s-against-web-fonts-glacier-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-18f7e-s-against-web-fonts-glacier-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-18f7e-s-against-web-fonts-glacier-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[18/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › meadow
+[19/19] [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voyage
+  13) [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voyage 
+
+    Error: 3 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 8
+
+    - Array []
+    + Array [
+    +   "template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \"Software Engineer & Visual Designer\"
+    +     is 116.6px tall in the web font and 155.5px in the fallback face at 2 of 201 widths: 328, 1040",
+    +   "template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=span.block \"Mohamad Aditya Subagja\"
+    +     is 77.8px tall in the web font and 38.9px in the fallback face at 1 of 201 widths: 496",
+    +   "template=voyage mode=light viewport=320-1920 step 8 test=font-parity component=ul.mx-auto.flex \"Frontend EngineeringBackend & APIsSy\"
+    +     is 92px tall in the web font and 132px in the fallback face at 1 of 201 widths: 1208",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-parity.spec.ts:146:7
+
+    Error Context: quality-report/artifacts/font-parity-first-screen-l-0ce57-es-against-web-fonts-voyage-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-parity-first-screen-l-0ce57-es-against-web-fonts-voyage-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-parity-first-screen-l-0ce57-es-against-web-fonts-voyage-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  13 failed
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › classic 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › canopy 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sendapp 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › sketch 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voltage 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › atelier 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › cobalt 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › crimson 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › folio 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › ember 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › float 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › glacier 
+    [chromium] › tests/quality/font-parity.spec.ts:101:9 › first-screen layout parity, fallback faces against web fonts › voyage 
+  6 passed (33.7m)
+exit=1 seconds=2023

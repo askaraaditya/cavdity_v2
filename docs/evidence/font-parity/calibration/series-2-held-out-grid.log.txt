@@ -1,0 +1,19 @@
+[lineup] web scan 13s, grid held-out 324..1916
+[lineup] baseline                     widths broken   1  scanned 199  h1.font-display.text-[clamp(3.75re x1  (13s)
+[lineup] Albert600-900=95.4           widths broken   3  scanned 199  p.[overflow-wrap:anywhere].band-mu x1; ul.mt-8.flex "FFrontend Engineerin x2  (13s)
+[lineup] Albert600-900=95.8           widths broken   3  scanned 198  p.[overflow-wrap:anywhere].band-mu x1; ul.mt-8.flex "FFrontend Engineerin x2  (14s)
+[lineup] Albert600-900=96.0           widths broken   1  scanned 198  p.[overflow-wrap:anywhere].band-mu x1  (14s)
+[lineup] Albert600-900=96.3           widths broken   0  scanned 199    (13s)
+[cobalt] web scan 18s, grid held-out 324..1916
+[cobalt] baseline                     widths broken   4  scanned 198  p.order-2.max-w-xs "I build fast,  x2; p.order-3.max-w-xs "Focused on Fro x3  (17s)
+[cobalt] InterCobalt100-400=105.8     widths broken   3  scanned 196  p.order-2.max-w-xs "I build fast,  x2; p.order-3.max-w-xs "Focused on Fro x1  (18s)
+[cobalt] InterCobalt100-400=106.2     widths broken   3  scanned 196  p.order-2.max-w-xs "I build fast,  x2; p.order-3.max-w-xs "Focused on Fro x2  (19s)
+[cobalt] InterCobalt100-400=106.6     widths broken   4  scanned 196  p.order-2.max-w-xs "I build fast,  x2; p.order-3.max-w-xs "Focused on Fro x3  (19s)
+[cobalt] IC400=106.2 +600=98.4        widths broken   3  scanned 196  p.order-3.max-w-xs "Focused on Fro x2; p.order-2.max-w-xs "I build fast,  x1  (19s)
+[voltage] web scan 19s, grid held-out 324..1916
+[voltage] baseline                     widths broken   4  scanned 198  a.font-display.text-lg "Cavdity Vi x2; li "About" x2; li "Skills" x2; li "Experience" x2; li "Projects" x2; li "Contact" x2; span.inline-flex.min-w-0 "Let's ta x2; span.block "Mohamad Aditya Subagja x2; p.text-base.leading-relaxed "I bui x1  (20s)
+[voltage] InterVolt500=106.0           widths broken   3  scanned 198  a.font-display.text-lg "Cavdity Vi x1; li "About" x1; li "Skills" x1; li "Experience" x1; li "Projects" x1; li "Contact" x1; span.inline-flex.min-w-0 "Let's ta x1; span.block "Mohamad Aditya Subagja x2; p.text-base.leading-relaxed "I bui x1  (18s)
+[voltage] InterVolt500=106.5           widths broken   3  scanned 198  a.font-display.text-lg "Cavdity Vi x1; li "About" x1; li "Skills" x1; li "Experience" x1; li "Projects" x1; li "Contact" x1; span.inline-flex.min-w-0 "Let's ta x1; span.block "Mohamad Aditya Subagja x2; p.text-base.leading-relaxed "I bui x1  (21s)
+[voltage] InterVolt500=107.0           widths broken   3  scanned 198  a.font-display.text-lg "Cavdity Vi x1; li "About" x1; li "Skills" x1; li "Experience" x1; li "Projects" x1; li "Contact" x1; span.inline-flex.min-w-0 "Let's ta x1; span.block "Mohamad Aditya Subagja x2; p.text-base.leading-relaxed "I bui x1  (19s)
+[voltage] InterVolt500=107.5           widths broken   3  scanned 198  a.font-display.text-lg "Cavdity Vi x1; li "About" x1; li "Skills" x1; li "Experience" x1; li "Projects" x1; li "Contact" x1; span.inline-flex.min-w-0 "Let's ta x1; span.block "Mohamad Aditya Subagja x2; p.text-base.leading-relaxed "I bui x1  (20s)
+BATCH DONE

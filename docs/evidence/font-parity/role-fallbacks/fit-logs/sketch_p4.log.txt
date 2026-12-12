@@ -1,0 +1,8 @@
+[sketch] web scans 28s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[sketch] r00 cta      {"s": 1.0335, "sp": 1.0}                             gate: 0 [] | off: 0 [] | win: 0 []
+[sketch] r00 (outside the roles: [])  [65s]
+[sketch] r01 cta      {"s": 1.0524, "sp": 0.8}                             gate: 0 [] | off: 0 [] | win: 0 []
+[sketch] r01 (outside the roles: [])  [65s]
+== best per role (fewest widths on the first grid)
+[sketch] best cta      {"s": 1.0335, "sp": 1.0}: gate 0 | off 0 | win 0
+[sketch] best cta      {"s": 1.0524, "sp": 0.8}: gate 0 | off 0 | win 0

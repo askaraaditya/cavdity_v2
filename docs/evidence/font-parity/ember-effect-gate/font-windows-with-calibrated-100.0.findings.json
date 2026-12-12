@@ -1,0 +1,11 @@
+[
+  {
+    "template": "ember",
+    "mode": "light",
+    "viewport": "375x900",
+    "test": "font-swap-scan",
+    "component": "a.glass | div.mt-8",
+    "message": "layout shift 0.2118 is above 0.1 when the web fonts arrive late; largest single shift 0.2118",
+    "screenshot": "quality-report/screenshots/ember-light-375-font-swap.png"
+  }
+]

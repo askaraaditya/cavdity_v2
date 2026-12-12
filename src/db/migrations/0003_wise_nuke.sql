@@ -1,0 +1,1 @@
+ALTER TABLE "testimonials" ADD COLUMN "author_photo_url" text;

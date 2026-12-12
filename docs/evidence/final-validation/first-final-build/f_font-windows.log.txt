@@ -1,0 +1,64 @@
+
+Running 19 tests using 1 worker
+
+[1/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › classic
+[2/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › canopy
+[3/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › sendapp
+[4/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › pipe
+[5/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › sketch
+[6/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › cape
+[7/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › voltage
+[8/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › atelier
+[9/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › cobalt
+[10/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › crimson
+[11/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › folio
+[12/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › ember
+  1) [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › ember ───
+
+    Error: 1 problem(s) found
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "template=ember mode=light viewport=1180x900 test=font-swap-scan component=svg | div.relative screenshot=quality-report/screenshots/ember-light-1180-font-swap.png
+    +     layout shift 0.1313 is above 0.1 when the web fonts arrive late; largest single shift 0.1313",
+    + ]
+
+       at support/findings.ts:38
+
+      36 |     await testInfo.attach("findings.json", { body: JSON.stringify(findings, null, 2), contentType: "application/json" });
+      37 |   }
+    > 38 |   expect(findings.map(describeFinding), `${findings.length} problem(s) found`).toEqual([]);
+         |                                                                                ^
+      39 | }
+      40 |
+      41 | const METRICS_PATH = join("quality-report", "metrics.jsonl");
+        at expectNoFindings (/home/claude/cavdity-portfolio/tests/quality/support/findings.ts:38:80)
+        at /home/claude/cavdity-portfolio/tests/quality/font-windows.spec.ts:52:7
+
+    Error Context: quality-report/artifacts/font-windows-font-swap-scan-across-widths-ember-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    quality-report/artifacts/font-windows-font-swap-scan-across-widths-ember-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace quality-report/artifacts/font-windows-font-swap-scan-across-widths-ember-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[13/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › float
+[14/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › showcase
+[15/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › arcade
+[16/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › lineup
+[17/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › glacier
+[18/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › meadow
+[19/19] [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › voyage
+  1 failed
+    [chromium] › tests/quality/font-windows.spec.ts:18:9 › font swap scan across widths › ember ────
+  18 passed (9.3m)
+exit=1 seconds=559

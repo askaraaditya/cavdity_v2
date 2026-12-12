@@ -1,0 +1,16 @@
+[voyage] web scans 37s, grids ['gate', 'off', 'win'], 2 rounds on 3 pages
+[voyage] r00 name     {"s": 1.0, "sp": 1.1}                                gate: 0 [] | off: 0 [] | win: 0 []
+[voyage] r00 title    {"s": 0.9997, "sp": 0.9992, "c_V": 0.8816, "c_&": 0.9535} gate: 0 [] | off: 0 [] | win: 0 []
+[voyage] r00 chips    {"s": 1.0, "sp": 0.9}                                gate: 0 [] | off: 1 [468] | win: 0 []
+[voyage] r00 (outside the roles: [])  [90s]
+[voyage] r01 name     {"s": 1.01, "sp": null}                              gate: 0 [] | off: 1 [324] | win: 0 []
+[voyage] r01 title    {"s": 1.0042, "sp": 0.88, "c_V": 0.88, "c_&": 1.0326} gate: 0 [] | off: 0 [] | win: 0 []
+[voyage] r01 chips    {"s": 0.99, "sp": 1.1}                               gate: 0 [] | off: 1 [468] | win: 0 []
+[voyage] r01 (outside the roles: [])  [90s]
+== best per role (fewest widths on the first grid)
+[voyage] best name     {"s": 1.0, "sp": 1.1}: gate 0 | off 0 | win 0
+[voyage] best name     {"s": 1.01, "sp": null}: gate 0 | off 1 | win 0
+[voyage] best title    {"s": 0.9997, "sp": 0.9992, "c_V": 0.8816, "c_&": 0.9535}: gate 0 | off 0 | win 0
+[voyage] best title    {"s": 1.0042, "sp": 0.88, "c_V": 0.88, "c_&": 1.0326}: gate 0 | off 0 | win 0
+[voyage] best chips    {"s": 1.0, "sp": 0.9}: gate 0 | off 1 | win 0
+[voyage] best chips    {"s": 0.99, "sp": 1.1}: gate 0 | off 1 | win 0
